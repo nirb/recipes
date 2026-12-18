@@ -5145,3 +5145,21 @@ a {
   border-radius: 12px;
 }
 /*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/
+
+/* category header on one line: back link + title + count */
+main.file-card:has(> .rcp-recipes) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+}
+main.file-card:has(> .rcp-recipes) > .rcp-back { margin: 0; }
+main.file-card:has(> .rcp-recipes) > .file-header {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0;
+}
+main.file-card:has(> .rcp-recipes) .file-title,
+main.file-card:has(> .rcp-recipes) .file-fact { margin: 0; }
+main.file-card:has(> .rcp-recipes) > .rcp-recipes { flex-basis: 100%; }
