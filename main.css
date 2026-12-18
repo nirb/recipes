@@ -5163,3 +5163,22 @@ main.file-card:has(> .rcp-recipes) > .file-header {
 main.file-card:has(> .rcp-recipes) .file-title,
 main.file-card:has(> .rcp-recipes) .file-fact { margin: 0; }
 main.file-card:has(> .rcp-recipes) > .rcp-recipes { flex-basis: 100%; }
+
+/* category header one line v2 */
+main.file-card:has(.rcp-recipes) {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 14px;
+}
+main.file-card:has(.rcp-recipes) .rcp-back { margin: 0 !important; }
+main.file-card:has(.rcp-recipes) .file-header {
+  display: flex !important;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 !important;
+  text-align: start;
+}
+main.file-card:has(.rcp-recipes) .file-title { font-size: 28px; margin: 0 !important; }
+main.file-card:has(.rcp-recipes) .file-fact { margin: 0 !important; }
+main.file-card:has(.rcp-recipes) .rcp-recipes { flex-basis: 100%; }
