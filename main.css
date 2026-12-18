@@ -5007,9 +5007,8 @@ a {
 }
 .rcp-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  grid-template-rows: repeat(3, 112px);
-  gap: 12px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
   margin: 8px 0 16px;
 }
 .rcp-tile {
@@ -5019,8 +5018,8 @@ a {
   align-items: center;
   justify-content: center;
   gap: 2px;
-  min-height: 112px;
-  padding: 12px 8px;
+  min-height: 76px;
+  padding: 8px 4px;
   border-radius: 18px;
   background: var(--ds-surface,#f6f3ee);
   border: 1px solid rgba(0, 0, 0, .08);
@@ -5028,15 +5027,15 @@ a {
   color: inherit;
 }
 .rcp-icon {
-  font-size: 34px;
+  font-size: 24px;
   line-height: 1.1;
 }
 .rcp-name {
-  font-size: 22px;
+  font-size: 15px;
   font-weight: 700;
 }
 .rcp-count {
-  font-size: 13px;
+  font-size: 11px;
   opacity: .65;
 }
 .rcp-back {
