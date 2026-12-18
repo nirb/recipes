@@ -14656,54 +14656,13 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     { id: "sides", name: "\u05EA\u05D5\u05E1\u05E4\u05D5\u05EA" }
   ];
   var LEGACY_RECIPES = [
-    {
-      id: "butter-chicken",
-      category: "stews",
-      title: "Butter Chicken",
-      photo: butter_chicken_default,
-      alt: "Butter Chicken \u05D1\u05EA\u05DE\u05D5\u05E0\u05EA \u05D4\u05DE\u05EA\u05DB\u05D5\u05DF \u05D4\u05DE\u05E7\u05D5\u05E8\u05D9",
-      credit: "\u05E6\u05D9\u05DC\u05D5\u05DD: Gimme Delicious",
-      lines: ["\u05E2\u05D5\u05E3 \u05D1\u05E8\u05D5\u05D8\u05D1 \u05D7\u05DE\u05D0\u05D4 \u05D5\u05E2\u05D2\u05D1\u05E0\u05D9\u05D5\u05EA. 4 \u05DE\u05E0\u05D5\u05EA, \u05D1\u05DE\u05D7\u05D1\u05EA \u05D0\u05D7\u05EA \u05D5\u05DC\u05DC\u05D0 \u05D4\u05E9\u05E8\u05D9\u05D4.", "\u05DB\u05D3\u05D0\u05D9 \u05DC\u05D4\u05E7\u05E6\u05D5\u05EA 25 \u05E2\u05D3 30 \u05D3\u05E7\u05D5\u05EA \u05DB\u05D5\u05DC\u05DC \u05D4\u05D7\u05D9\u05EA\u05D5\u05DA. \u05D4\u05DE\u05E7\u05D5\u05E8 \u05DE\u05E6\u05D9\u05D9\u05DF 20 \u05D3\u05E7\u05D5\u05EA. \u05D4\u05DB\u05DE\u05D5\u05D9\u05D5\u05EA \u05D1\u05D2\u05E8\u05DE\u05D9\u05DD \u05D4\u05DF \u05D4\u05DE\u05E8\u05D5\u05EA \u05DE\u05E9\u05D5\u05E2\u05E8\u05D5\u05EA."],
-      link: "https://files.instinct.com/fg4o9oepcky4-butter-chicken",
-      source: { href: "https://gimmedelicious.com/easy-20-minute-butter-chicken/", label: "\u05D4\u05DE\u05EA\u05DB\u05D5\u05DF \u05D4\u05DE\u05E7\u05D5\u05E8\u05D9 \xB7 Gimme Delicious" },
-      note: { title: "\u05E1\u05D9\u05DE\u05D5\u05DF \u05EA\u05D5\u05DA \u05DB\u05D3\u05D9 \u05D4\u05D1\u05D9\u05E9\u05D5\u05DC", text: "\u05DE\u05E6\u05E8\u05DB\u05D9\u05DD \u05D5\u05E9\u05DC\u05D1\u05D9\u05DD \u05DE\u05E1\u05D5\u05DE\u05E0\u05D9\u05DD \u05E2\u05D5\u05D1\u05E8\u05D9\u05DD \u05DC\u05E1\u05D5\u05E3 \u05D4\u05E8\u05E9\u05D9\u05DE\u05D4 \u05E9\u05DC\u05D4\u05DD. \u05D0\u05E4\u05E9\u05E8 \u05DC\u05E1\u05DE\u05DF \u05D2\u05DD \u05DC\u05DC\u05D0 \u05DB\u05E0\u05D9\u05E1\u05D4. \u05DC\u05DE\u05D1\u05E7\u05E8\u05D9\u05DD \u05DC\u05DC\u05D0 \u05D7\u05E9\u05D1\u05D5\u05DF \u05D4\u05E1\u05D9\u05DE\u05D5\u05E0\u05D9\u05DD \u05D6\u05DE\u05E0\u05D9\u05D9\u05DD \u05D5\u05E0\u05DE\u05D7\u05E7\u05D9\u05DD \u05DB\u05E9\u05E4\u05D5\u05EA\u05D7\u05D9\u05DD \u05D0\u05EA \u05D4\u05E2\u05DE\u05D5\u05D3 \u05DE\u05D7\u05D3\u05E9. \u05E9\u05DE\u05D9\u05E8\u05D4 \u05D1\u05D9\u05DF \u05E4\u05EA\u05D9\u05D7\u05D5\u05EA \u05D3\u05D5\u05E8\u05E9\u05EA \u05DB\u05E0\u05D9\u05E1\u05D4 \u05D5\u05E1\u05D8\u05D8\u05D5\u05E1 \u05E9\u05DE\u05D0\u05E9\u05E8 \u05E9\u05D4\u05E1\u05D9\u05DE\u05D5\u05E0\u05D9\u05DD \u05E0\u05E9\u05DE\u05E8\u05D5." },
-      extra: "\u05D4\u05DE\u05EA\u05DB\u05D5\u05DF \u05D5\u05D4\u05E6'\u05E7 \u05DC\u05D9\u05E1\u05D8 \u05D1\u05BEPDF \u05DB\u05D1\u05E8 \u05E0\u05E9\u05DC\u05D7\u05D5 \u05DC\u05DA \u05D1\u05BEWhatsApp, \u05DC\u05E1\u05D9\u05DE\u05D5\u05DF \u05D9\u05D3\u05E0\u05D9 \u05D0\u05D5 \u05DC\u05D4\u05D3\u05E4\u05E1\u05D4."
-    },
-    {
-      id: "french-onion-soup",
-      category: "soups",
-      title: "\u05DE\u05E8\u05E7 \u05D1\u05E6\u05DC \u05E6\u05E8\u05E4\u05EA\u05D9",
-      photo: soup_default,
-      alt: "\u05DE\u05E8\u05E7 \u05D1\u05E6\u05DC \u05E6\u05E8\u05E4\u05EA\u05D9 \u05D1\u05E7\u05E2\u05E8\u05D4 \u05E2\u05DD \u05DC\u05D7\u05DD \u05D5\u05D2\u05D1\u05D9\u05E0\u05D4",
-      credit: "\u05E6\u05D9\u05DC\u05D5\u05DD: Pita & Chocolat",
-      lines: ["\u05DE\u05E8\u05E7 \u05D1\u05E6\u05DC \u05E6\u05E8\u05E4\u05EA\u05D9 \u05DE\u05E1\u05D5\u05E8\u05EA\u05D9, \u05D2\u05E8\u05D8\u05DF \u05E2\u05DD \u05DC\u05D7\u05DD \u05D5\u05D2\u05D1\u05D9\u05E0\u05D4. 6 \u05E7\u05E2\u05E8\u05D5\u05EA \u05D2\u05D3\u05D5\u05DC\u05D5\u05EA.", "\u05D1\u05D9\u05E9\u05D5\u05DC \u05E9\u05DC \u05DB\u05BE50 \u05D3\u05E7\u05D5\u05EA \u05D5\u05E2\u05D5\u05D3 5 \u05D3\u05E7\u05D5\u05EA \u05D2\u05E8\u05D9\u05DC, \u05DC\u05D0 \u05DB\u05D5\u05DC\u05DC \u05D7\u05D9\u05EA\u05D5\u05DA. \u05D0\u05E4\u05E9\u05E8 \u05DC\u05D4\u05DB\u05D9\u05DF \u05D9\u05D5\u05DD \u05E7\u05D5\u05D3\u05DD."],
-      link: "https://files.instinct.com/nnkgky982e9k",
-      source: { href: "https://pitaetchocolat.com/he/%D7%9E%D7%AA%D7%9B%D7%95%D7%A0%D7%99%D7%9D/%D7%9E%D7%A8%D7%A7-%D7%91%D7%A6%D7%9C-%D7%A6%D7%A8%D7%A4%D7%AA%D7%99-%D7%9E%D7%A1%D7%95%D7%A8%D7%AA%D7%99-%D7%92%D7%A8%D7%98%D7%9F-%D7%A2%D7%9D-%D7%9C%D7%97%D7%9D-%D7%95%D7%92%D7%91%D7%99%D7%A0%D7%94/", label: "\u05D4\u05DE\u05EA\u05DB\u05D5\u05DF \u05D4\u05DE\u05E7\u05D5\u05E8\u05D9 \xB7 Pita & Chocolat" }
-    },
-    {
-      id: "egg-salad",
-      category: "salads",
-      title: "\u05E1\u05DC\u05D8 \u05D4\u05D1\u05D9\u05E6\u05D9\u05DD \u05E9\u05DC \u05E8\u05D5\u05EA\u05DD \u05D2\u05D5\u05E8",
-      photo: egg_salad_default,
-      alt: "\u05E1\u05DC\u05D8 \u05D1\u05D9\u05E6\u05D9\u05DD \u05E7\u05E6\u05D5\u05E6\u05D5\u05EA \u05E2\u05DD \u05D1\u05E6\u05DC \u05DE\u05E7\u05D5\u05E8\u05DE\u05DC \u05D1\u05E7\u05E2\u05E8\u05D4",
-      credit: "\u05D0\u05D9\u05D5\u05E8: Instinct",
-      lines: ["\u05E1\u05DC\u05D8 \u05D1\u05D9\u05E6\u05D9\u05DD \u05E7\u05E6\u05D5\u05E6\u05D5\u05EA \u05E2\u05DD \u05D1\u05E6\u05DC \u05DC\u05D1\u05DF \u05DE\u05D8\u05D5\u05D2\u05DF \u05E2\u05D3 \u05E7\u05E8\u05DE\u05DC\u05D9\u05D6\u05E6\u05D9\u05D4 \u05E2\u05DE\u05D5\u05E7\u05D4, \u05E9\u05DE\u05DF \u05D4\u05D8\u05D9\u05D2\u05D5\u05DF \u05D5\u05DE\u05D9\u05D5\u05E0\u05D6.", "\u05DE\u05D5\u05DE\u05DC\u05E5 \u05DC\u05D4\u05D2\u05D9\u05E9 \u05D7\u05DE\u05D9\u05DD. \u05D4\u05DE\u05EA\u05DB\u05D5\u05DF \u05DB\u05E4\u05D9 \u05E9\u05E4\u05D5\u05E8\u05E1\u05DD, \u05D1\u05DC\u05D9 \u05E9\u05D9\u05E0\u05D5\u05D9\u05D9\u05DD."],
-      link: "https://files.instinct.com/p3i6efl8by35",
-      sourceText: "\u05DE\u05E7\u05D5\u05E8: \u05E8\u05D5\u05EA\u05DD \u05D2\u05D5\u05E8 / \u05E0\u05D5\u05E2\u05D4 \u05E8\u05D5\u05D6\u05D9\u05DF"
-    },
-    {
-      id: "potato-gratin",
-      category: "sides",
-      title: "\u05D2\u05E8\u05D0\u05D8\u05DF \u05EA\u05E4\u05D5\u05D7\u05D9 \u05D0\u05D3\u05DE\u05D4 \u05E2\u05DD \u05E9\u05DE\u05E0\u05EA \u05D5\u05E4\u05E8\u05DE\u05D6\u05DF",
-      photo: potato_gratin_default,
-      alt: "\u05E4\u05E8\u05D5\u05E1\u05EA \u05D2\u05E8\u05D0\u05D8\u05DF \u05D6\u05D4\u05D5\u05D1\u05D4 \u05E2\u05DC \u05DE\u05E8\u05D9\u05EA \u05DE\u05E2\u05DC \u05EA\u05D1\u05E0\u05D9\u05EA \u05D4\u05D0\u05E4\u05D9\u05D9\u05D4",
-      credit: "\u05E6\u05D9\u05DC\u05D5\u05DD: \u05D2\u05D9\u05D0 \u05D0\u05E9\u05DB\u05E0\u05D6\u05D9, Karela Agency",
-      lines: ["\u05E9\u05DB\u05D1\u05D5\u05EA \u05E9\u05DC \u05EA\u05E4\u05D5\u05D7\u05D9 \u05D0\u05D3\u05DE\u05D4 \u05D3\u05E7\u05D9\u05DD \u05D1\u05E9\u05DE\u05E0\u05EA \u05E2\u05DD \u05E9\u05D5\u05DD \u05D5\u05D8\u05D9\u05DE\u05D9\u05DF, \u05D1\u05E6\u05D9\u05E4\u05D5\u05D9 \u05E4\u05E8\u05DE\u05D6\u05DF \u05D6\u05D4\u05D5\u05D1."],
-      link: "https://files.instinct.com/80k52g3ylbwi",
-      source: { href: "https://www.makorrishon.co.il/recipe/sidesdish/article/330683", label: "\u05D4\u05DE\u05EA\u05DB\u05D5\u05DF \u05D4\u05DE\u05E7\u05D5\u05E8\u05D9 \u05DE\u05D0\u05EA \u05EA\u05DE\u05E8\u05D4 \u05D0\u05D4\u05E8\u05D5\u05E0\u05D9 \xB7 \u05DE\u05E7\u05D5\u05E8 \u05E8\u05D0\u05E9\u05D5\u05DF" }
-    }
+    
+    
+    
+    
   ];
-  var INTERACTIVE_RECIPES = [...BOOK_RECIPES, ...CAKE_RECIPES];
+  var EMBEDDED_RECIPES = [{"id": "butter-chicken", "category": "stews", "title": "Butter Chicken", "fact": "עוף ברוטב חמאה ועגבניות. 4 מנות, במחבת אחת וללא השריה.", "ingredients": [{"label": "מצרכים", "items": ["כף שמן (כ־14 גרם)", "כף חמאה (כ־14 גרם)", "בצל בינוני אחד, קצוץ (כ־150 גרם)", "כפית ג'ינג'ר טרי קצוץ דק או מגורר (כ־5 גרם), או משחה", "2 עד 3 שיני שום קצוצות דק או כתושות", "כ־680 גרם חזה עוף בלי עור ובלי עצמות (2 עד 3 חזות), חתוכים לקוביות של כ־2 ס״מ", "4 כפות רסק עגבניות (כ־60 גרם), או קופסה של כ־225 גרם רוטב עגבניות", "כף גראם מסאלה (כ־7 גרם)", "כפית אבקת צ'ילי או פפריקה (כ־2.5 גרם), לפי העדפה", "כפית חילבה, רשות (כ־3 גרם). באתר: אפשר גם זרעי חילבה או חרדל", "כפית כמון (כ־2 גרם)", "כפית מלח (כ־6 גרם)", "רבע כפית פלפל שחור (כ־0.5 גרם)", "כוס שמנת מתוקה לבישול (כ־240 מ״ל). לגרסה קלה יותר: תערובת חלב ושמנת (half & half) או יוגורט", "להגשה: אורז בסמטי חם או נאן"]}], "steps": ["מחממים מחבת גדולה או סיר בינוני על אש בינונית־גבוהה.", "מוסיפים שמן, חמאה ובצל. מבשלים 3 עד 4 דקות, עד שהבצל מזהיב קלות.", "מוסיפים ג'ינג'ר ושום. מבשלים כ־30 שניות תוך ערבוב, שלא יישרף.", "מוסיפים את העוף, רסק העגבניות וכל התבלינים. מבשלים 5 עד 6 דקות, עד שהעוף מבושל.", "מוסיפים את השמנת. מבעבעים על אש קטנה 8 עד 10 דקות, תוך ערבוב מדי פעם.", "מגישים על אורז בסמטי או עם נאן."], "dishPhoto": true, "alt": "Butter Chicken בתמונת המתכון המקורי", "credit": "צילום: Gimme Delicious","photo":butter_chicken_default},{"id": "french-onion-soup", "category": "soups", "title": "מרק בצל צרפתי", "fact": "מרק בצל צרפתי מסורתי, גרטן עם לחם וגבינה. 6 קערות גדולות.", "ingredients": [{"label": "מצרכים", "items": ["900 גרם בצל צהוב", "80 גרם חמאה", "20 גרם קמח", "2 ליטר ציר ירקות (או מים)", "100 מ״ל יין לבן יבש (לא חובה)", "עלה דפנה אחד", "ענף טימין אחד", "מלח ופלפל"]}], "steps": ["קולפים את הבצלים ופורסים דק.", "מכניסים את הבצל לסיר רחב עם החמאה ומבשלים על אש נמוכה 20 דקות, תוך ערבוב מדי פעם כדי שלא יישרף ולא יידבק.", "כשהבצל רך ומוזהב, מוסיפים את הקמח ומערבבים.", "יוצקים את היין הלבן, הציר, הטימין ועלה הדפנה. מתבלים במלח ופלפל.", "מביאים לרתיחה וממשיכים לבשל 30 דקות ברתיחה עדינה, כשהסיר מכוסה למחצה.", "מחממים תנור ל־200 מעלות. קולים את פרוסות הבאגט או הלחם.", "מוציאים את עלה הדפנה והטימין. יוצקים את המרק לקערות חסינות חום.", "מניחים בכל קערה לחם קלוי עם גבינה מגורדת.", "מכניסים לתנור במצב גריל ב־220 מעלות ל־5 דקות, עד שהגבינה מזהיבה. שימו לב, זה מהיר. מגישים מיד."], "dishPhoto": true, "alt": "מרק בצל צרפתי בקערה עם לחם וגבינה", "credit": "צילום: Pita & Chocolat", "sourceText": "מקור: רותם גור / נועה רוזין","photo":soup_default},{"id": "egg-salad", "category": "salads", "title": "סלט הביצים של רותם גור", "fact": "סלט ביצים קצוצות עם בצל לבן מטוגן עד קרמליזציה עמוקה, שמן הטיגון ומיונז.", "ingredients": [{"label": "מצרכים", "items": ["12 ביצים", "2 בצלים לבנים גדולים, חתוכים לקוביות", "שמן חמניות לטיגון, בגובה של כחצי סנטימטר במחבת", "מלח", "פלפל שחור גרוס", "2 כפיות גדושות מיונז"]}], "steps": ["מבשלים את הביצים עד שהן קשות.", "במחבת עמוקה מחממים שמן חמניות בגובה של כחצי סנטימטר.", "מוסיפים את הבצל ומערבבים פעם אחת.", "משאירים בלי לערבב עד שהבצל מתקרמל בתחתית.", "מערבבים שוב ומטגנים עוד 4 עד 5 דקות.", "מקלפים את הביצים וחותכים אותן לקוביות.", "מערבבים את הביצים עם הבצל והשמן.", "מתבלים במלח, פלפל גרוס ומיונז. מומלץ להגיש חמים."], "dishPhoto": true, "alt": "סלט ביצים קצוצות עם בצל מקורמל בקערה", "credit": "איור: Instinct", "sourceText": "מקור: רותם גור / נועה רוזין","photo":egg_salad_default},{"id": "potato-gratin", "category": "sides", "title": "גראטן תפוחי אדמה עם שמנת ופרמזן", "fact": "שכבות של תפוחי אדמה דקים בשמנת עם שום וטימין, בציפוי פרמזן זהוב.", "ingredients": [{"label": "מצרכים", "items": ["1 ק״ג תפוחי אדמה קלופים", "500 מ״ל שמנת מתוקה", "2 שיני שום כתושות", "1 כף עלי טימין", "חצי כוס פרמזן מגוררת דק", "50 גרם חמאה רכה, חתוכה לקוביות קטנות", "מלח", "פלפל שחור"]}], "steps": ["מחממים את התנור ל־170 מעלות.", "פורסים את תפוחי האדמה לפרוסות דקות ככל האפשר, בעזרת מנדולינה או דיסקית הפריסה של מעבד מזון.", "מערבבים בקערה גדולה את השמנת עם השום, הטימין, המלח והפלפל.", "מסדרים שליש מתפוחי האדמה בכלי חסין חום. יוצקים מעל שליש מתערובת השמנת ומפזרים שכבה של פרמזן.", "מוסיפים שכבה שנייה באותו הסדר: שליש מתפוחי האדמה, שליש מהשמנת ופרמזן.", "מסדרים את יתר תפוחי האדמה בשכבה מסודרת ויוצקים את יתרת תערובת השמנת מסביב.", "מפזרים מסביב את קוביות החמאה ומוסיפים את שאר הפרמזן.", "מכסים ברדיד אלומיניום ומנקבים אותו בקיסם בארבעה עד חמישה מקומות. אופים כשעה.", "מסירים את הרדיד ואופים עוד 20 עד 25 דקות, עד שהחלק העליון שחום ומבעבע."], "dishPhoto": true, "alt": "פרוסת גראטן זהובה על מרית מעל תבנית האפייה", "credit": "צילום: גיא אשכנזי, Karela Agency","photo":potato_gratin_default}];
+  var INTERACTIVE_RECIPES = [...BOOK_RECIPES, ...CAKE_RECIPES, ...EMBEDDED_RECIPES];
   var RECIPES = [...LEGACY_RECIPES, ...INTERACTIVE_RECIPES];
   function Home() {
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(cu, { children: [
