@@ -12622,8 +12622,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "sourceText": "\u05DE\u05E7\u05D5\u05E8: \u05E0\u05D3\u05D1 \u05D8\u05DC \xB7 \u05E2\u05D5\u05E9\u05D4\u05E1\u05DC\u05D8",
       "alt": "\u05D0\u05D9\u05D5\u05E8 \u05E9\u05DC \u05E7\u05E2\u05E8\u05EA \u05E1\u05DC\u05D8",
       "credit": "\u05D0\u05D9\u05D5\u05E8 \u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4",
-      "photo": salad_category_default,
-      "dishPhoto": false
+      "photo": "./assets/lettuce-pomegranate-kohlrabi.jpg",
+      "dishPhoto": true
     },
     {
       "id": "lettuce-spinach-caramelized-sweet-potato",
@@ -12665,8 +12665,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "sourceText": "\u05DE\u05E7\u05D5\u05E8: \u05E0\u05D3\u05D1 \u05D8\u05DC \xB7 \u05E2\u05D5\u05E9\u05D4\u05E1\u05DC\u05D8",
       "alt": "\u05D0\u05D9\u05D5\u05E8 \u05E9\u05DC \u05E7\u05E2\u05E8\u05EA \u05E1\u05DC\u05D8",
       "credit": "\u05D0\u05D9\u05D5\u05E8 \u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4",
-      "photo": salad_category_default,
-      "dishPhoto": false
+      "photo": "./assets/lettuce-spinach-caramelized-sweet-potato.jpg",
+      "dishPhoto": true
     },
     {
       "id": "kale-strawberry-yogurt",
@@ -12706,8 +12706,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "sourceText": "\u05DE\u05E7\u05D5\u05E8: \u05E0\u05D3\u05D1 \u05D8\u05DC \xB7 \u05E2\u05D5\u05E9\u05D4\u05E1\u05DC\u05D8",
       "alt": "\u05D0\u05D9\u05D5\u05E8 \u05E9\u05DC \u05E7\u05E2\u05E8\u05EA \u05E1\u05DC\u05D8",
       "credit": "\u05D0\u05D9\u05D5\u05E8 \u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4",
-      "photo": salad_category_default,
-      "dishPhoto": false
+      "photo": "./assets/kale-strawberry-yogurt.jpg",
+      "dishPhoto": true
     },
     {
       "id": "cabbage-celery-fennel",
@@ -12742,8 +12742,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "sourceText": "\u05DE\u05E7\u05D5\u05E8: \u05DE\u05D9\u05E7\u05D9 \u05E9\u05DE\u05D5 \xB7 \u05E2\u05E8\u05D5\u05E5 \u05D4\u05D0\u05D5\u05DB\u05DC",
       "alt": "\u05D0\u05D9\u05D5\u05E8 \u05E9\u05DC \u05E7\u05E2\u05E8\u05EA \u05E1\u05DC\u05D8",
       "credit": "\u05D0\u05D9\u05D5\u05E8 \u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4",
-      "photo": salad_category_default,
-      "dishPhoto": false
+      "photo": "./assets/cabbage-celery-fennel.jpg",
+      "dishPhoto": true
     },
     {
       "id": "cabbage-cucumber-cashew",
@@ -12778,8 +12778,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "sourceText": "\u05DE\u05E7\u05D5\u05E8: \u05DE\u05E6\u05D9\u05DC\u05D5\u05DD \u05D4\u05DE\u05E1\u05DA \u05E9\u05D1\u05E1\u05E4\u05E8",
       "alt": "\u05D0\u05D9\u05D5\u05E8 \u05E9\u05DC \u05E7\u05E2\u05E8\u05EA \u05E1\u05DC\u05D8",
       "credit": "\u05D0\u05D9\u05D5\u05E8 \u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4",
-      "photo": salad_category_default,
-      "dishPhoto": false
+      "photo": "./assets/cabbage-cucumber-cashew.jpg",
+      "dishPhoto": true
     },
     {
       "id": "red-cabbage-mayo-silan",
@@ -12813,8 +12813,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "sourceText": "\u05DE\u05E7\u05D5\u05E8: \u05DE\u05E6\u05D9\u05DC\u05D5\u05DD \u05D4\u05DE\u05E1\u05DA \u05E9\u05D1\u05E1\u05E4\u05E8",
       "alt": "\u05D0\u05D9\u05D5\u05E8 \u05E9\u05DC \u05E7\u05E2\u05E8\u05EA \u05E1\u05DC\u05D8",
       "credit": "\u05D0\u05D9\u05D5\u05E8 \u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4",
-      "photo": salad_category_default,
-      "dishPhoto": false
+      "photo": "./assets/red-cabbage-mayo-silan.jpg",
+      "dishPhoto": true
     },
     {
       "id": "crispy-chickpeas-pepper-tomato",
@@ -12862,8 +12862,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "sourceText": "\u05DE\u05E7\u05D5\u05E8: \u05E0\u05D3\u05D1 \u05D8\u05DC \xB7 \u05E2\u05D5\u05E9\u05D4\u05E1\u05DC\u05D8",
       "alt": "\u05D0\u05D9\u05D5\u05E8 \u05E9\u05DC \u05E7\u05E2\u05E8\u05EA \u05E1\u05DC\u05D8",
       "credit": "\u05D0\u05D9\u05D5\u05E8 \u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4",
-      "photo": salad_category_default,
-      "dishPhoto": false
+      "photo": "./assets/crispy-chickpeas-pepper-tomato.jpg",
+      "dishPhoto": true
     },
     {
       "id": "tomato-sourdough-croutons",
@@ -12981,8 +12981,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "alt": "\u05D0\u05D9\u05D5\u05E8 \u05E9\u05DC \u05E7\u05E2\u05E8\u05EA \u05E1\u05DC\u05D8",
       "credit": "\u05D0\u05D9\u05D5\u05E8 \u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4",
       "note": "\u05D4\u05E8\u05D5\u05D8\u05D1 \u05DE\u05DB\u05D9\u05DC \u05D7\u05DC\u05DE\u05D5\u05DF \u05DC\u05D0 \u05DE\u05D1\u05D5\u05E9\u05DC; \u05D0\u05E4\u05E9\u05E8 \u05DC\u05D4\u05E9\u05EA\u05DE\u05E9 \u05D1\u05D7\u05DC\u05DE\u05D5\u05DF \u05DE\u05E4\u05D5\u05E1\u05D8\u05E8.",
-      "photo": salad_category_default,
-      "dishPhoto": false
+      "photo": "./assets/broccolini-caesar.jpg",
+      "dishPhoto": true
     },
     {
       "id": "quick-lemon-pickles",
