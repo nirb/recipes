@@ -13126,8 +13126,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "sourceText": "\u05DE\u05E7\u05D5\u05E8: \u05EA\u05D5\u05DE\u05E8 \u05D0\u05D5\u05DE\u05E0\u05E1\u05E7\u05D9",
       "alt": "\u05D0\u05D9\u05D5\u05E8 \u05E9\u05DC \u05DB\u05DC\u05D9 \u05DC\u05E8\u05D5\u05D8\u05D1",
       "credit": "\u05D0\u05D9\u05D5\u05E8 \u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4",
-      "photo": dressing_category_default,
-      "dishPhoto": false
+      "photo": "./assets/coriander-lemon-vinaigrette.jpg",
+      "dishPhoto": true
     },
     {
       "id": "coriander-soy-ginger-vinaigrette",
@@ -13154,8 +13154,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "sourceText": "\u05DE\u05E7\u05D5\u05E8: \u05D3\u05E0\u05D4 \u05E8\u05D9\u05D9\u05DB\u05E8",
       "alt": "\u05D0\u05D9\u05D5\u05E8 \u05E9\u05DC \u05DB\u05DC\u05D9 \u05DC\u05E8\u05D5\u05D8\u05D1",
       "credit": "\u05D0\u05D9\u05D5\u05E8 \u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4",
-      "photo": dressing_category_default,
-      "dishPhoto": false
+      "photo": "./assets/coriander-soy-ginger-vinaigrette.jpg",
+      "dishPhoto": true
     },
     {
       "id": "notebook-coriander-soy-dressing",
@@ -13181,8 +13181,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "sourceText": "\u05DE\u05E7\u05D5\u05E8: \u05DE\u05DE\u05EA\u05DB\u05D5\u05DF \u05D1\u05DB\u05EA\u05D1 \u05D9\u05D3 \u05E9\u05D1\u05E1\u05E4\u05E8",
       "alt": "\u05D0\u05D9\u05D5\u05E8 \u05E9\u05DC \u05DB\u05DC\u05D9 \u05DC\u05E8\u05D5\u05D8\u05D1",
       "credit": "\u05D0\u05D9\u05D5\u05E8 \u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4",
-      "photo": dressing_category_default,
-      "dishPhoto": false
+      "photo": "./assets/notebook-coriander-soy-dressing.jpg",
+      "dishPhoto": true
     },
     {
       "id": "japanese-sesame-dressing",
@@ -13210,8 +13210,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "sourceText": "\u05DE\u05E7\u05D5\u05E8: \u05D2\u05DC \xB7 \u05E4\u05EA\u05D9\u05EA\u05D9\u05DD",
       "alt": "\u05D0\u05D9\u05D5\u05E8 \u05E9\u05DC \u05DB\u05DC\u05D9 \u05DC\u05E8\u05D5\u05D8\u05D1",
       "credit": "\u05D0\u05D9\u05D5\u05E8 \u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4",
-      "photo": dressing_category_default,
-      "dishPhoto": false
+      "photo": "./assets/japanese-sesame-dressing.jpg",
+      "dishPhoto": true
     },
     {
       "id": "tarragon-vinaigrette",
