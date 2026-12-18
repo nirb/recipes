@@ -7,3 +7,5 @@ else
   base64 -d assets.tar.gz.b64 | tar xzf -
 fi
 echo "Assets extracted: $(find assets -type f | wc -l) files"
+
+npx wrangler deploy
