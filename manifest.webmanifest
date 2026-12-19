@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "אוכל טעים",
+  "short_name": "אוכל טעים",
+  "description": "אוסף המתכונים שלנו",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fdfcfb",
+  "theme_color": "#fdfcfb",
+  "icons": [
+    { "src": "./assets/pwa/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/pwa/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

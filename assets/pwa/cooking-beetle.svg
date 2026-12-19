@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="46%" cy="34%" r="74%">
+      <stop stop-color="#faf5eb"/>
+      <stop offset="1" stop-color="#d5e5db"/>
+    </radialGradient>
+    <linearGradient id="shell" x2="0.75" y2="1">
+      <stop stop-color="#edab78"/>
+      <stop offset="1" stop-color="#b95b40"/>
+    </linearGradient>
+    <linearGradient id="face" x2="0.4" y2="1">
+      <stop stop-color="#f8c69a"/>
+      <stop offset="1" stop-color="#d98557"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <ellipse cx="252" cy="398" rx="108" ry="13" fill="#487265" opacity=".14"/>
+  <g stroke="#573833" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Antennae and legs -->
+    <path d="M207 162q-5-24-28-30m102 30q5-24 28-30M189 312l-27 20-10 30m49-24-19 27-4 21m52-25-7 30h-13m68-31 6 31h14m15-43 17 22 5 16m-11-71 27 20 9 26" fill="none"/>
+    <circle cx="178" cy="130" r="7" fill="#573833" stroke="none"/>
+    <circle cx="310" cy="130" r="7" fill="#573833" stroke="none"/>
+    <!-- Shell and its soft bands -->
+    <path d="M172 299c0-43 30-68 76-68s78 25 78 68c0 48-35 81-78 81s-76-33-76-81Z" fill="url(#shell)"/>
+    <path d="M178 287q70 30 142 0M179 324q66 27 140 0m-127 29q52 20 112 0" fill="none" stroke="#8f4735" stroke-width="5" opacity=".75"/>
+    <!-- Head and expression -->
+    <path d="M183 224c0-42 24-69 65-69s66 27 66 69c0 39-29 54-66 54s-65-16-65-54Z" fill="url(#face)"/>
+    <ellipse cx="220" cy="219" rx="16" ry="19" fill="#fffcf5" stroke-width="4"/>
+    <ellipse cx="275" cy="219" rx="16" ry="19" fill="#fffcf5" stroke-width="4"/>
+    <ellipse cx="224" cy="222" rx="8" ry="12" fill="#403031" stroke="none"/>
+    <ellipse cx="272" cy="222" rx="8" ry="12" fill="#403031" stroke="none"/>
+    <circle cx="226" cy="218" r="3" fill="#fff" stroke="none"/>
+    <circle cx="274" cy="218" r="3" fill="#fff" stroke="none"/>
+    <path d="M232 249q16 16 32 0" fill="none" stroke-width="6"/>
+    <path d="M199 242h8m83 0h8" fill="none" stroke="#bc5b4a" stroke-width="5"/>
+    <!-- Chef's hat -->
+    <path d="M207 184l-2-21c-15-2-22-14-19-26 4-12 16-18 28-15 3-13 17-24 33-24 17 0 29 9 34 22 12-2 24 4 28 16 4 14-4 25-19 28l-3 20Z" fill="#fff9ee" stroke-width="7"/>
+    <path d="M209 172h77m-62-7-3-15m26 15v-20m24 20 4-15" fill="none" stroke="#b8a197" stroke-width="4"/>
+    <!-- Wooden spoon, held in a raised hand -->
+    <path d="M351 323l18-114" fill="none" stroke-width="14"/>
+    <path d="M351 323l18-114" fill="none" stroke="#d5a475" stroke-width="6"/>
+    <ellipse cx="372" cy="198" rx="17" ry="25" transform="rotate(14 372 198)" fill="#e1b285" stroke-width="6"/>
+    <path d="M314 273q23 17 43 1" fill="none"/>
+    <circle cx="358" cy="273" r="10" fill="#cb764e" stroke-width="5"/>
+  </g>
+</svg>
