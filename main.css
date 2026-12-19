@@ -6525,6 +6525,27 @@ main.file-card:has(> .rcp-recipes) .file-fact {
   margin: 0;
 }
 
+main.file-card.rcp-category > .rcp-search-wrap,
+main.file-card.rcp-category > .rcp-category-search-status,
+main.file-card.rcp-category > .file-section {
+  grid-column: 1 / -1;
+}
+
+/* Put the focus indicator around the pill instead of the text field. */
+.rcp-category .rcp-search-wrap:focus-within {
+  outline: 2px solid var(--ds-ink);
+  outline-offset: 2px;
+}
+
+.rcp-category .rcp-search-input:focus-visible {
+  outline: none;
+}
+
+/* Keep the live region mounted without leaving an empty grid row. */
+.rcp-category-search-status:empty {
+  position: absolute;
+}
+
 main.file-card.rcp-category>.rcp-recipes,
 main.file-card:has(> .rcp-recipes)>.rcp-recipes {
   grid-column: 1 / -1;
