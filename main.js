@@ -14930,9 +14930,12 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/commons-beet-cucumber-salad.jpg",
+      "credit": "צילום להמחשה: סלק ומלפפון בגרסה עם קרם פרש וחזרת. צילום: \u2066stu_spivack\u2069, ויקישיתוף (הוקטן לתצוגה)",
+      "alt": "צילום להמחשה: סלק ומלפפון בגרסה עם קרם פרש וחזרת",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Cucumber%2C_beets%2C_cr%C3%A8me_fra%C3%AEche_and_horseradish.jpg",
+      "licenseText": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "rottem-raw-cauliflower-salad",
@@ -15021,9 +15024,12 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/commons-antipasti-preserved-lemon.jpg",
+      "credit": "צילום להמחשה: אנטי פסטי של ירקות צלויים בגרסה אחרת. צילום: \u2066Liat Portal / HaJunkiyada\u2069, ויקישיתוף (הוקטן לתצוגה)",
+      "alt": "צילום להמחשה: אנטי פסטי של ירקות צלויים בגרסה אחרת",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Roasted_Antipasti_Vegetables.jpg",
+      "licenseText": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "rottem-leek-sesame-salad",
@@ -15048,9 +15054,12 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/commons-leek-sesame-salad.jpg",
+      "credit": "צילום להמחשה: כרישה מבושלת בוויניגרט חרדל, גרסה אחרת. צילום: \u2066Benreis\u2069, ויקישיתוף (הוקטן לתצוגה)",
+      "alt": "צילום להמחשה: כרישה מבושלת בוויניגרט חרדל, גרסה אחרת",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Poireaux_vinaigrette_Dijon.jpg",
+      "licenseText": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "rottem-winter-quinoa-salad",
@@ -15354,9 +15363,12 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/commons-spicy-eggplant-salad.jpg",
+      "credit": "צילום להמחשה: זעלוק, סלט חצילים ועגבניות בגרסה מרוקאית. צילום: \u2066Arnaud 25\u2069, ויקישיתוף (הוקטן לתצוגה)",
+      "alt": "צילום להמחשה: זעלוק, סלט חצילים ועגבניות בגרסה מרוקאית",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Zaalouk_01.jpg",
+      "licenseText": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "rottem-avocado-yogurt-dressing",
