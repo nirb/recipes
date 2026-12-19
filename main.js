@@ -14743,7 +14743,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "קולים את גרעיני הדלעת במחבת עם מעט שמן זית. כשהם מתחילים לקפוץ, מורידים מהאש ומוסיפים את גרידת חצי הלימון.",
       "שוטפים את הראשד והארוגולה וחותכים את הבצל. מערבבים עם הדלעת והגרעינים ומוסיפים מעט שמן זית ואת הנוזלים שהדלעת הפרישה."
     ],
-    "sourceText": "תגובת המתכון של \u2066@avishag_levy__.\u2069 לריל באינסטגרם",
+    "sourceText": "תגובת המתכון של \u2066@avishag_levy__\u2069 לריל באינסטגרם",
     "sourceUrl": "https://www.instagram.com/reel/Dfh0XtRprrw/",
     "photo": "./assets/recipe-photo-pending.svg",
     "alt": "תמונה זמנית, לא צילום של המנה",
