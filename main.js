@@ -15720,7 +15720,44 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "alt": "תמונה להמחשה: הסלטוש של הג׳הג׳ה"
     }
   ];
-  var INTERACTIVE_RECIPES = [...BOOK_RECIPES, ...CAKE_RECIPES, ...EMBEDDED_RECIPES, ...EINAV_BOOK_RECIPES, ...ROTEM_AND_ELAD_RECIPES];
+  var AVI_LEVY_RECIPES = [
+    {
+      "id": "avi-levy-white-bean-soup",
+      "category": "soups",
+      "title": "מרק שעועית לבנה",
+      "ingredients": [
+        {
+          "label": "למרק",
+          "items": [
+            "2 כוסות שעועית לבנה מבושלת (אפשר קפואה)",
+            "4 עגבניות קלופות בקוביות",
+            "4 שיני שום פרוסות",
+            "2 כוסות עגבניות מגוררות",
+            "כ-2 ליטר מים לפי הצורך",
+            "מלח לפי הטעם",
+            "ככפית פלפל גרוס",
+            "כפית וחצי כמון",
+            "3 כפות שמן זית",
+            "2 כפות רסק עגבניות"
+          ]
+        }
+      ],
+      "steps": [
+        "מטגנים קלות את השום בשמן הזית.",
+        "מוסיפים רסק ומטגנים כמה דקות על אש נמוכה.",
+        "מוסיפים מלח, פלפל וכמון ומיד את קוביות העגבניות.",
+        "מכסים ומבשלים כ-10 דקות עד לריכוך העגבניות.",
+        "מוסיפים שעועית מבושלת, מערבבים, מוסיפים מים ומביאים לרתיחה.",
+        "מוסיפים עגבניות מגוררות לפי הסמיכות הרצויה ומבשלים על אש נמוכה עוד כשעה, עד שהשעועית רכה."
+      ],
+      "sourceText": "השף אבי לוי",
+      "sourceUrl": "https://www.tiktok.com/@chefavilevy/video/7439396148638403860",
+      "photo": "./assets/recipe-photo-pending.svg",
+      "credit": "תמונה זמנית, לא צילום של המנה",
+      "alt": "תמונה זמנית, לא צילום של המנה"
+    }
+  ];
+  var INTERACTIVE_RECIPES = [...BOOK_RECIPES, ...CAKE_RECIPES, ...EMBEDDED_RECIPES, ...EINAV_BOOK_RECIPES, ...ROTEM_AND_ELAD_RECIPES, ...AVI_LEVY_RECIPES];
   var RECIPES = [...LEGACY_RECIPES, ...INTERACTIVE_RECIPES];
   function filterRecipes(recipes, query) {
     const tokens = query.toLowerCase().split(/\s+/).filter(Boolean);
