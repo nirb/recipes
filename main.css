@@ -428,6 +428,7 @@ html {
   height: var(--app-height, 100%);
   overflow-x: hidden;
   overflow-y: auto;
+  overscroll-behavior-x: none;
 }
 
 body {
@@ -6644,4 +6645,27 @@ main.file-card.rcp-recipe {
   main.file-card.rcp-recipe {
     border-radius: 20px;
   }
+}
+
+/* Pull-to-refresh feedback, without moving the scroll surface. */
+.rcp-refresh-hint {
+  position: fixed;
+  z-index: 3;
+  top: calc(env(safe-area-inset-top, 0px) + 12px);
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: calc(100% - 24px);
+  padding: 8px 16px;
+  border: 1px solid #ded3ca;
+  border-radius: 999px;
+  color: #352923;
+  background: #fdfcfb;
+  box-shadow: 0 3px 12px #35292330;
+  font-size: 0.875rem;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.rcp-refresh-hint:empty {
+  display: none;
 }
