@@ -15813,20 +15813,97 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       back
     ] });
   }
+  function useRecipeGestures(pathname, key, refreshHint) {
+    const navigate = useNavigate();
+    const { navigator } = (0, import_react12.useContext)(NavigationContext);
+    (0, import_react12.useEffect)(() => {
+      const root = document.getElementById("root");
+      const hint = refreshHint.current;
+      const slop = 10, axisRatio = 1.5, backDistance = 88, refreshDistance = 104;
+      const skip = 'input, textarea, select, [contenteditable]:not([contenteditable="false"]), [role="slider"], [role="dialog"], .file-viewer, .file-photos[data-layout="strip"], .file-table-scroll';
+      // FileRouter uses in-app history; browser history can leave the PWA.
+      const recipe = pathname.startsWith("/r/") ? RECIPES.find((r) => r.id === pathname.slice(3)) : null;
+      const fallback = recipe ? `/c/${recipe.category}` : pathname.startsWith("/c/") ? "/" : null;
+      let gesture = null;
+      const show = (message) => {
+        if (hint.textContent !== message) hint.textContent = message;
+      };
+      const reset = () => {
+        gesture = null;
+        show("");
+      };
+      const start = (event) => {
+        reset();
+        if (event.touches.length !== 1 || event.defaultPrevented || !event.target.closest || event.target.closest(skip) || window.getSelection()?.type === "Range") return;
+        const touch = event.touches[0];
+        gesture = { id: touch.identifier, x: touch.clientX, y: touch.clientY, atTop: root.scrollTop <= 0, kind: null };
+      };
+      const move = (event) => {
+        if (!gesture) return;
+        if (event.touches.length !== 1 || event.defaultPrevented || !event.cancelable) return reset();
+        const touch = event.touches[0];
+        if (touch.identifier !== gesture.id) return reset();
+        const dx = touch.clientX - gesture.x, dy = touch.clientY - gesture.y;
+        const x = Math.abs(dx), y = Math.abs(dy);
+        if (!gesture.kind) {
+          if (Math.max(x, y) < slop) return;
+          if (x >= axisRatio * y) gesture.kind = "back";
+          else if (dy >= axisRatio * x && gesture.atTop && root.scrollTop <= 0) gesture.kind = "refresh";
+          else return reset();
+        }
+        // Only a recognized app gesture takes over; regular scrolling and zoom stay native.
+        event.preventDefault();
+        if (gesture.kind === "refresh") {
+          show(dy >= refreshDistance && dy >= axisRatio * x ? "שחררו לרענון" : dy > slop ? "משכו לרענון" : "");
+        }
+      };
+      const end = (event) => {
+        if (!gesture || !gesture.kind || event.touches.length || event.defaultPrevented) return reset();
+        const touch = Array.from(event.changedTouches).find((item) => item.identifier === gesture.id);
+        if (!touch) return reset();
+        const dx = Math.abs(touch.clientX - gesture.x), dy = touch.clientY - gesture.y;
+        const kind = gesture.kind;
+        reset();
+        if (kind === "back" && dx >= backDistance && dx >= axisRatio * Math.abs(dy)) {
+          if (navigator.index > 0) navigate(-1);
+          else if (fallback) navigate(fallback, { replace: true });
+        } else if (kind === "refresh" && dy >= refreshDistance && dy >= axisRatio * dx && root.scrollTop <= 0) {
+          show("מרענן…");
+          window.location.reload();
+        }
+      };
+      root.addEventListener("touchstart", start, { passive: true });
+      root.addEventListener("touchmove", move, { passive: false });
+      root.addEventListener("touchend", end, { passive: true });
+      root.addEventListener("touchcancel", reset, { passive: true });
+      return () => {
+        reset();
+        root.removeEventListener("touchstart", start);
+        root.removeEventListener("touchmove", move);
+        root.removeEventListener("touchend", end);
+        root.removeEventListener("touchcancel", reset);
+      };
+    }, [pathname, key, navigate, navigator, refreshHint]);
+  }
   function App() {
     const { pathname, key } = useLocation();
+    const refreshHint = (0, import_react12.useRef)(null);
+    useRecipeGestures(pathname, key, refreshHint);
     (0, import_react12.useLayoutEffect)(() => {
       if (!pathname.startsWith("/r/")) return;
       // The app scrolls inside #root, not the window.
       const scrollRoot = document.getElementById("root");
       if (scrollRoot) scrollRoot.scrollTop = 0;
     }, [pathname, key]);
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { dir: "rtl", lang: "he", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Routes, { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: "/", element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Home, {}) }),
-      CATEGORIES.map((c) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: `/c/${c.id}`, element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Category, { id: c.id }, c.id) }, c.id)),
-      LEGACY_RECIPES.map((r) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: `/r/${r.id}`, element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(RecipePage, { id: r.id }) }, r.id)),
-      INTERACTIVE_RECIPES.map((r) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: `/r/${r.id}`, element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(BookRecipePage, { recipe: r, categoryName: CATEGORIES.find((c) => c.id === r.category).name }, r.id) }, r.id))
-    ] }) });
+    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { dir: "rtl", lang: "he", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "rcp-refresh-hint", role: "status", ref: refreshHint }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Routes, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: "/", element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Home, {}) }),
+        CATEGORIES.map((c) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: `/c/${c.id}`, element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Category, { id: c.id }, c.id) }, c.id)),
+        LEGACY_RECIPES.map((r) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: `/r/${r.id}`, element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(RecipePage, { id: r.id }) }, r.id)),
+        INTERACTIVE_RECIPES.map((r) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: `/r/${r.id}`, element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(BookRecipePage, { recipe: r, categoryName: CATEGORIES.find((c) => c.id === r.category).name }, r.id) }, r.id))
+      ] })
+    ] });
   }
 
   // src/main.tsx
