@@ -14660,9 +14660,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     ],
     "sourceText": "הריל של \u2066@hila_zadik\u2069 באינסטגרם",
     "sourceUrl": "https://www.instagram.com/reel/DghvHjcIw26/",
-    "photo": "./assets/recipe-photo-pending.svg",
-    "alt": "תמונה זמנית, לא צילום של המנה",
-    "credit": "תמונה זמנית, לא צילום של המנה"
+    "photo": "./assets/supplied-zucchini-salad.jpg",
+    "alt": "תמונה להמחשה: סלט זוקיני עם בזיליקום, שקדים ושבבי פרמזן",
+    "credit": "תמונה להמחשה"
   });
   EMBEDDED_RECIPES.push({
     "id": "cherry-tomato-kalamata-pine-nuts",
@@ -14700,9 +14700,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "מתבלים את הרוטב במלח ובפלפל ויוצקים על הסלט."
     ],
     "omitSource": true,
-    "photo": "./assets/recipe-photo-pending.svg",
-    "alt": "תמונה זמנית, לא צילום של המנה",
-    "credit": "תמונה זמנית, לא צילום של המנה"
+    "photo": "./assets/supplied-cherry-tomato-salad.jpg",
+    "alt": "תמונה להמחשה: סלט עגבניות שרי עם זיתי קלמטה וצנוברים",
+    "credit": "תמונה להמחשה"
   });
   EMBEDDED_RECIPES.push({
     "id": "avishag-raw-pumpkin-salad",
@@ -14745,9 +14745,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     ],
     "sourceText": "תגובת המתכון של \u2066@avishag_levy__\u2069 לריל באינסטגרם",
     "sourceUrl": "https://www.instagram.com/reel/Dfh0XtRprrw/",
-    "photo": "./assets/recipe-photo-pending.svg",
-    "alt": "תמונה זמנית, לא צילום של המנה",
-    "credit": "תמונה זמנית, לא צילום של המנה"
+    "photo": "./assets/supplied-raw-pumpkin-salad.jpg",
+    "alt": "תמונה להמחשה: סלט רצועות דלעת עם עשבי תיבול וגרעינים",
+    "credit": "תמונה להמחשה"
   });
   EMBEDDED_RECIPES.push({
     "id": "keren-agam-crispy-cabbage-noodles",
@@ -14787,9 +14787,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "note": "לגרסה טבעונית מחליפים את הדבש בסילאן. לפי קרן אגם, הסלט נשמר במקרר עד 5 ימים בכלי אטום.",
     "sourceText": "קרן אגם",
     "sourceUrl": "https://kerenagam.co.il/%D7%A1%D7%9C%D7%98-%D7%9B%D7%A8%D7%95%D7%91-%D7%95%D7%A7%D7%A8%D7%99%D7%A1%D7%A4%D7%99-%D7%A0%D7%95%D7%93%D7%9C%D7%A1-%D7%91%D7%A8%D7%95%D7%98%D7%91-%D7%97%D7%9E%D7%90%D7%AA-%D7%91%D7%95%D7%98%D7%A0/",
-    "photo": "./assets/recipe-photo-pending.svg",
-    "alt": "תמונה זמנית, לא צילום של המנה",
-    "credit": "תמונה זמנית, לא צילום של המנה"
+    "photo": "./assets/supplied-crispy-cabbage-noodle-salad.jpg",
+    "alt": "תמונה להמחשה: סלט כרוב עם אטריות פריכות",
+    "credit": "תמונה להמחשה"
   });
   EMBEDDED_RECIPES.push({
     "id": "tomato-mozzarella-croutons-sundried-vinaigrette",
@@ -15814,6 +15814,13 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     ] });
   }
   function App() {
+    const { pathname, key } = useLocation();
+    (0, import_react12.useLayoutEffect)(() => {
+      if (!pathname.startsWith("/r/")) return;
+      // The app scrolls inside #root, not the window.
+      const scrollRoot = document.getElementById("root");
+      if (scrollRoot) scrollRoot.scrollTop = 0;
+    }, [pathname, key]);
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { dir: "rtl", lang: "he", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Routes, { children: [
       /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: "/", element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Home, {}) }),
       CATEGORIES.map((c) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: `/c/${c.id}`, element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Category, { id: c.id }, c.id) }, c.id)),
