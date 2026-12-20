@@ -14971,9 +14971,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "טוחנים את מרכיבי הרוטב עד שהוא חלק. טועמים ומתקנים תיבול; אפשר לדלל במעט שמן זית.",
         "מסדרים את הכרובית בצלחת, מזלפים את הרוטב ומגררים מעל פרמזן."
       ],
-      "photo": "./assets/recipe-photo-pending.svg",
-      "alt": "תמונה זמנית, לא צילום של המנה",
-      "credit": "תמונה זמנית, לא צילום של המנה",
+      "photo": "./assets/roasted-cauliflower-caesar.jpg",
+      "alt": "תמונה להמחשה: כרובית צלויה ברוטב קיסר חלום",
+      "credit": "תמונה להמחשה",
       "sourceText": "קרדיט כפי שנמסר: \u2066@tairmordoch\u2069, 22 במרץ",
       "sourceTextOnly": true
     }
@@ -15011,9 +15011,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     },
     {
       "category": "sides",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "alt": "תמונה זמנית, לא צילום של המנה",
-      "credit": "תמונה זמנית, לא צילום של המנה",
+      "photo": "./assets/mango-concentrate-salad-dressing.jpg",
+      "alt": "תמונה להמחשה: רוטב מנגו לסלט",
+      "credit": "תמונה להמחשה",
       "steps": [],
       "id": "mango-concentrate-salad-dressing",
       "title": "רוטב מנגו לסלט",
@@ -15132,9 +15132,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/rottem-cucumber-sumac-mint.jpg",
+      "credit": "תמונה להמחשה",
+      "alt": "תמונה להמחשה: סלט מלפפונים בסומאק ונענע"
     },
     {
       "id": "rottem-beet-cucumber-salad",
@@ -15211,9 +15211,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/rottem-raw-cauliflower-salad.jpg",
+      "credit": "תמונה להמחשה",
+      "alt": "תמונה להמחשה: סלט כרובית טרי"
     },
     {
       "id": "rottem-antipasti-preserved-lemon",
@@ -15336,9 +15336,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/rottem-winter-quinoa-salad.jpg",
+      "credit": "תמונה להמחשה",
+      "alt": "תמונה להמחשה: סלט קינואה חורפי"
     },
     {
       "id": "rottem-seared-mushroom-salad",
@@ -15375,9 +15375,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/rottem-seared-mushroom-salad.jpg",
+      "credit": "תמונה להמחשה",
+      "alt": "תמונה להמחשה: סלט פטריות צלויות"
     },
     {
       "id": "rottem-green-beans-parmesan",
@@ -15406,9 +15406,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/rottem-green-beans-parmesan.jpg",
+      "credit": "תמונה להמחשה",
+      "alt": "תמונה להמחשה: שעועית ירוקה מוקפצת עם צנוברים ופרמזן"
     },
     {
       "id": "rottem-oven-matbucha",
@@ -15567,9 +15567,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/rottem-keto-cabbage-salad.jpg",
+      "credit": "תמונה להמחשה",
+      "alt": "תמונה להמחשה: סלט כרוב קטוגני"
     },
     {
       "id": "rottem-spicy-eggplant-salad",
@@ -15711,9 +15711,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "הסרטון של \u2066@elad_levi_\u2069 בטיקטוק",
       "sourceUrl": "https://www.tiktok.com/@elad_levi_/video/7703184861397257490",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/elad-levi-jahjah-salad.jpg",
+      "credit": "תמונה להמחשה",
+      "alt": "תמונה להמחשה: הסלטוש של הג׳הג׳ה"
     }
   ];
   var INTERACTIVE_RECIPES = [...BOOK_RECIPES, ...CAKE_RECIPES, ...EMBEDDED_RECIPES, ...EINAV_BOOK_RECIPES, ...ROTEM_AND_ELAD_RECIPES];
