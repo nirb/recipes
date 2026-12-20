@@ -14981,9 +14981,12 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   EMBEDDED_RECIPES.push(...[
     {
       "category": "sides",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "alt": "תמונה זמנית, לא צילום של המנה",
-      "credit": "תמונה זמנית, לא צילום של המנה",
+      "photo": "./assets/commons-peanut-sauce.jpg",
+      "alt": "צילום להמחשה: קערית רוטב בוטנים בגרסה אחרת, שהוגש לצד רולים",
+      "credit": "צילום להמחשה: רוטב בוטנים בגרסה אחרת, שהוגש לצד רולים. צילום: \u2066Zoe Shuttleworth\u2069, ויקישיתוף (נחתך והוקטן לתצוגה)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Summer_rolls_with_peanut_sauce.jpg",
+      "licenseText": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "steps": [],
       "id": "gal-zahavi-peanut-salad-dressing",
       "title": "רוטב בוטנים לסלט",
