@@ -6418,7 +6418,8 @@ body:has(.rcp-cat-soups) {
   --rcp-cat-bg: url("./assets/bg-soups.jpg");
 }
 
-body:has(.rcp-cat-salads) {
+body:has(.rcp-cat-salads),
+body:has(.rcp-cat-dressings) {
   --rcp-cat-bg: url("./assets/bg-salads.jpg");
 }
 
@@ -6530,6 +6531,17 @@ main.file-card.rcp-category > .rcp-search-wrap,
 main.file-card.rcp-category > .rcp-category-search-status,
 main.file-card.rcp-category > .file-section {
   grid-column: 1 / -1;
+}
+
+main.file-card.rcp-category-hub > .rcp-subcategory-grid {
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: min(100%, 680px);
+  justify-self: center;
+}
+
+.rcp-tile--group .rcp-tile-meta {
+  flex-wrap: wrap;
 }
 
 /* Put the focus indicator around the pill instead of the text field. */
