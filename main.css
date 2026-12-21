@@ -6377,6 +6377,12 @@ main.file-card.rcp-home.is-searching {
   background: var(--ds-raised);
 }
 
+/* Keep the supplied portrait screenshot's title and watermark in frame. */
+.rcp-hero-photo img[src$="/aussie-fitness-butter-chicken.jpg"],
+.rcp-photo[src$="/aussie-fitness-butter-chicken.jpg"] {
+  object-position: center 29%;
+}
+
 .rcp-hero-photo figcaption {
   margin-top: 8px;
 }
