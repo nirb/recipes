@@ -16090,7 +16090,10 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "baked-chicken-drumsticks-cabbage",
     "asian-fish-cakes-coconut-cream"
   ]);
-  var LISTED_RECIPES = RECIPES.filter((r) => !UNLISTED_RECIPE_IDS.has(r.id));
+  var RECIPE_TITLE_ORDER = new Intl.Collator("he", { sensitivity: "base", ignorePunctuation: true, numeric: true });
+  var LISTED_RECIPES = RECIPES
+    .filter((r) => !UNLISTED_RECIPE_IDS.has(r.id))
+    .sort((a, b) => RECIPE_TITLE_ORDER.compare(a.title, b.title));
   function RecipeSearch({ query, setQuery, placeholder, label, retainFocusOnClear = false }) {
     const inputRef = (0, import_react12.useRef)(null);
     const trimmed = query.trim();
