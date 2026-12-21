@@ -14602,6 +14602,17 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         ] }, group.label))
       ] }),
       recipe.steps.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Vo, { label: "\u05D0\u05D5\u05E4\u05DF \u05D4\u05D4\u05DB\u05E0\u05D4", heading: true, children: list(recipe.steps, "s", true) }),
+      recipe.sideDish && /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Vo, { label: recipe.sideDish.title, heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "rcp-ingredients-group", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("h3", { children: "מצרכים" }),
+          list(recipe.sideDish.ingredients, "side-i"),
+          recipe.sideDish.note && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(qo, { children: recipe.sideDish.note })
+        ] }, "side-ingredients"),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "rcp-ingredients-group", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("h3", { children: "אופן ההכנה" }),
+          list(recipe.sideDish.steps, "side-s", true)
+        ] }, "side-steps")
+      ] }),
       !recipe.omitSource && /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(qo, { children: [
         recipe.sourceUrl ? (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: ["מקור: ", (0, import_jsx_runtime27.jsx)(rn, { href: recipe.sourceUrl, children: recipe.sourceText })] }) : recipe.sourceText,
         recipe.extraSourceUrl && recipe.extraSourceText && /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [" · ", (0, import_jsx_runtime27.jsx)(rn, { href: recipe.extraSourceUrl, children: recipe.extraSourceText })] }),
@@ -15751,6 +15762,24 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "מוסיפים שעועית מבושלת, מערבבים, מוסיפים מים ומביאים לרתיחה.",
         "מוסיפים עגבניות מגוררות לפי הסמיכות הרצויה ומבשלים על אש נמוכה עוד כשעה, עד שהשעועית רכה."
       ],
+      "sideDish": {
+        "title": "אורז לבן",
+        "ingredients": [
+          "אורז לבן",
+          "2 כוסות מים לכל כוס אורז",
+          "שמן זית",
+          "מלח"
+        ],
+        "note": "במקור מצוינות 6 כפות שמן זית, בלי לציין לכמה כוסות אורז הכמות מיועדת.",
+        "steps": [
+          "שוטפים היטב את האורז. לא מטגנים אותו.",
+          "מרתיחים את המים עם שמן הזית לפי היחס של 2 כוסות מים לכל כוס אורז.",
+          "מוסיפים מלח ואת האורז השטוף.",
+          "כשהמים רותחים שוב, מכסים, מנמיכים לאש הכי נמוכה ומבשלים 15 דקות.",
+          "מכבים את האש ומשאירים מכוסה עוד 10 דקות.",
+          "מגישים לצד המרק."
+        ]
+      },
       "sourceText": "השף אבי לוי",
       "sourceUrl": "https://www.tiktok.com/@chefavilevy/video/7439396148638403860",
       "photo": "./assets/recipe-photo-pending.svg",
@@ -15765,7 +15794,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     return recipes.filter((r) => {
       const catObj = CATEGORIES.find((c) => c.id === r.category);
       const ingText = (r.ingredients || []).map((g) => `${g.label || ""} ${(g.items || []).join(" ")}`).join(" ");
-      const haystack = `${r.title || ""} ${catObj ? catObj.name : ""} ${r.fact || ""} ${r.sourceText || ""} ${r.note || ""} ${ingText}`.toLowerCase();
+      const sideText = r.sideDish ? `${r.sideDish.title} ${r.sideDish.ingredients.join(" ")}` : "";
+      const haystack = `${r.title || ""} ${catObj ? catObj.name : ""} ${r.fact || ""} ${r.sourceText || ""} ${r.note || ""} ${ingText} ${sideText}`.toLowerCase();
       return tokens.every((tok) => haystack.includes(tok));
     });
   }
