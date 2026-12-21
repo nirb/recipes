@@ -16084,6 +16084,13 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   };
   INTERACTIVE_RECIPES.push(AUSSIE_FITNESS_BUTTER_CHICKEN);
   RECIPES.push(AUSSIE_FITNESS_BUTTER_CHICKEN);
+  // Keep unlisted recipes in the route and checklist data. Only discovery uses this list.
+  var UNLISTED_RECIPE_IDS = new Set([
+    "braised-chicken-tomatoes-olives-capers",
+    "baked-chicken-drumsticks-cabbage",
+    "asian-fish-cakes-coconut-cream"
+  ]);
+  var LISTED_RECIPES = RECIPES.filter((r) => !UNLISTED_RECIPE_IDS.has(r.id));
   function RecipeSearch({ query, setQuery, placeholder, label, retainFocusOnClear = false }) {
     const inputRef = (0, import_react12.useRef)(null);
     const trimmed = query.trim();
@@ -16101,7 +16108,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   }
   function CategoryTiles({ categories, label, subcategories = false }) {
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("nav", { className: subcategories ? "rcp-grid rcp-subcategory-grid" : "rcp-grid", "aria-label": label, children: categories.map((c) => {
-      const n = RECIPES.filter((r) => c.children ? c.children.includes(r.category) : r.category === c.id).length;
+      const n = LISTED_RECIPES.filter((r) => c.children ? c.children.includes(r.category) : r.category === c.id).length;
       return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Link, { to: c.path || categoryPath(c.id), className: c.children ? "rcp-tile rcp-tile--group" : "rcp-tile", children: [
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "rcp-tile-media", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("img", { className: "rcp-tile-img", src: c.image, alt: "", loading: "eager", decoding: "async" }) }),
         /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "rcp-tile-meta", children: [
@@ -16114,7 +16121,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   function Home() {
     const [query, setQuery] = (0, import_react12.useState)("");
     const trimmed = query.trim();
-    const results = (0, import_react12.useMemo)(() => trimmed ? filterRecipes(RECIPES, trimmed) : [], [trimmed]);
+    const results = (0, import_react12.useMemo)(() => trimmed ? filterRecipes(LISTED_RECIPES, trimmed) : [], [trimmed]);
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(cu, { className: trimmed ? "rcp-home is-searching" : "rcp-home", children: [
       /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(RecipeSearch, { query, setQuery, placeholder: "\u05D7\u05D9\u05E4\u05D5\u05E9 \u05DE\u05EA\u05DB\u05D5\u05DF \u05D0\u05D5 \u05DE\u05E8\u05DB\u05D9\u05D1...", label: "\u05D7\u05D9\u05E4\u05D5\u05E9 \u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD" }),
       !trimmed ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(CategoryTiles, { categories: HOME_CATEGORIES, label: "קטגוריות" }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("section", { className: "rcp-search-results", "aria-live": "polite", children: [
@@ -16148,7 +16155,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const [query, setQuery] = (0, import_react12.useState)("");
     const trimmed = query.trim();
     const cat = CATEGORIES.find((c) => c.id === id2);
-    const items = RECIPES.filter((r) => r.category === id2);
+    const items = LISTED_RECIPES.filter((r) => r.category === id2);
     const results = trimmed ? filterRecipes(items, trimmed) : items;
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(cu, { className: `rcp-category rcp-cat-${id2}`, children: [
       /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(CategoryBack, { parent: cat.parent }),
