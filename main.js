@@ -12574,7 +12574,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var sides_category_default = "./assets/SXJPASVV.svg";
 
   // src/photos/dressing-category.svg
-  var dressing_category_default = "./assets/DGBBE3Q6.svg";
+  var dressing_category_default = "./assets/cat-dressings-supplied.webp";
 
 
   // src/photos/tuna-crispy-sweet-potato.jpg
@@ -15453,9 +15453,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/rottem-oven-matbucha-supplied.webp",
+      "credit": "תמונה להמחשה",
+      "alt": "תמונה להמחשה: מטבוחה בתנור"
     },
     {
       "id": "rottem-white-cabbage-salad",
@@ -15498,9 +15498,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/rottem-white-cabbage-salad-supplied.webp",
+      "credit": "תמונה להמחשה",
+      "alt": "תמונה להמחשה: סלט כרוב לבן"
     },
     {
       "id": "rottem-olivier-potato-salad",
@@ -15656,9 +15656,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/rottem-avocado-yogurt-dressing-supplied.webp",
+      "credit": "תמונה להמחשה",
+      "alt": "תמונה להמחשה: רוטב אבוקדו ויוגורט לסלט חסה"
     },
     {
       "id": "rottem-raw-broccoli-salad",
@@ -15685,9 +15685,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/rottem-raw-broccoli-salad-supplied.webp",
+      "credit": "תמונה להמחשה",
+      "alt": "תמונה להמחשה: סלט ברוקולי טרי"
     },
     {
       "id": "elad-levi-jahjah-salad",
