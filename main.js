@@ -16084,6 +16084,46 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   };
   INTERACTIVE_RECIPES.push(AUSSIE_FITNESS_BUTTER_CHICKEN);
   RECIPES.push(AUSSIE_FITNESS_BUTTER_CHICKEN);
+  var CAULIFLOWER_FRITTERS_PARSLEY_MINT = {
+    "id": "cauliflower-fritters-parsley-mint",
+    "category": "sides",
+    "title": "לביבות כרובית עם פטרוזיליה ונענע",
+    "ingredients": [
+      {
+        "label": "ללביבות",
+        "items": [
+          "כרובית אחת שלמה",
+          "בצל גדול, מגורר וסחוט היטב",
+          "צרור פטרוזיליה, קצוצה דק",
+          "שליש צרור נענע, קצוצה דק",
+          "כפית כמון",
+          "מלח ופלפל לפי הטעם",
+          "3 ביצים",
+          "3 כפות גדושות קמח"
+        ]
+      },
+      {
+        "label": "לטיגון",
+        "items": [
+          "שמן לטיגון"
+        ]
+      }
+    ],
+    "steps": [
+      "מבשלים את הכרובית השלמה במים רותחים 10 דקות ומסננים.",
+      "מוסיפים לכרובית את הבצל, הפטרוזיליה, הנענע, הכמון, המלח, הפלפל, הביצים והקמח. מערבבים בידיים.",
+      "יוצרים לביבות מהתערובת ומטגנים בשמן."
+    ],
+    "sourceText": "מקור: נוף עתאמנה איסמעיל (מתכון מתוך סטורי באינסטגרם)",
+    "extraSourceText": "פרופיל היוצרת באינסטגרם",
+    "extraSourceUrl": "https://www.instagram.com/nofatamna/",
+    "sourceTextOnly": true,
+    "photo": "./assets/recipe-photo-pending.svg",
+    "alt": "תמונה זמנית, לא צילום של המנה",
+    "credit": "תמונה זמנית, לא צילום של המנה"
+  };
+  INTERACTIVE_RECIPES.push(CAULIFLOWER_FRITTERS_PARSLEY_MINT);
+  RECIPES.push(CAULIFLOWER_FRITTERS_PARSLEY_MINT);
   // Keep unlisted recipes in the route and checklist data. Only discovery uses this list.
   var UNLISTED_RECIPE_IDS = new Set([
     "braised-chicken-tomatoes-olives-capers",
