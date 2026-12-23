@@ -15782,9 +15782,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       },
       "sourceText": "השף אבי לוי",
       "sourceUrl": "https://www.tiktok.com/@chefavilevy/video/7439396148638403860",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/avi-levy-white-bean-soup-ai-illustration.jpg",
+      "credit": "תמונה להמחשה שנוצרה ב-AI",
+      "alt": "תמונה להמחשה: מרק שעועית לבנה"
     }
   ];
   var INTERACTIVE_RECIPES = [...BOOK_RECIPES, ...CAKE_RECIPES, ...EMBEDDED_RECIPES, ...EINAV_BOOK_RECIPES, ...ROTEM_AND_ELAD_RECIPES, ...AVI_LEVY_RECIPES];
@@ -15840,9 +15840,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "בתיה שורק ותומר אומנסקי",
       "sourceUrl": "https://www.instagram.com/reel/DhFMcZCCWbr/",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/shorek-omansky-bougatsa-ai-illustration.jpg",
+      "credit": "תמונה להמחשה שנוצרה ב-AI",
+      "alt": "תמונה להמחשה: בוגאצה"
     },
     {
       "id": "paul-hollywood-dried-fruit-scones",
@@ -15880,9 +15880,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "sourceUrl": "https://thegreatbritishbakeoff.co.uk/recipes/all/paul-hollywood-scones/",
       "extraSourceText": "סרטון ההכנה באינסטגרם",
       "extraSourceUrl": "https://www.instagram.com/reel/DeZ70d-hECa/",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/paul-hollywood-dried-fruit-scones-ai-illustration.jpg",
+      "credit": "תמונה להמחשה שנוצרה ב-AI",
+      "alt": "תמונה להמחשה: סקונס עם פירות מיובשים"
     },
     {
       "id": "kitchen-by-the-sea-carrot-cake",
@@ -15928,9 +15928,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "Kitchen-by-the-Sea · המתכון המשפחתי של אמן של Maddie ו-Jules",
       "sourceUrl": "https://kitchen-by-the-sea.com/carrot-cake-with-cream-cheese-icing/#recipe",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/kitchen-by-the-sea-carrot-cake-ai-illustration.jpg",
+      "credit": "תמונה להמחשה שנוצרה ב-AI",
+      "alt": "תמונה להמחשה: עוגת גזר עם ציפוי גבינת שמנת"
     },
     {
       "id": "danit-sofer-thick-chocolate-chip-cookies",
@@ -15963,9 +15963,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "דנית סופר",
       "sourceUrl": "https://www.tiktok.com/@danitsofer5/video/7687536227096235271",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/danit-sofer-thick-chocolate-chip-cookies-ai-illustration.jpg",
+      "credit": "תמונה להמחשה שנוצרה ב-AI",
+      "alt": "תמונה להמחשה: עוגיות שוקולד צ׳יפס עבות"
     },
     {
       "id": "haim-cohen-lemon-meringue-tart",
@@ -16020,9 +16020,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "חיים כהן (@haimcohen.1) ותאיר מורדוך (@tairmordoch)",
       "sourceUrl": "https://www.instagram.com/reel/DeJejmoJrwM/",
-      "photo": "./assets/recipe-photo-pending.svg",
-      "credit": "תמונה זמנית, לא צילום של המנה",
-      "alt": "תמונה זמנית, לא צילום של המנה"
+      "photo": "./assets/haim-cohen-lemon-meringue-tart-ai-illustration.jpg",
+      "credit": "תמונה להמחשה שנוצרה ב-AI",
+      "alt": "תמונה להמחשה: טארט לימון ומרנג"
     }
   ];
   INTERACTIVE_RECIPES.push(...EINAV_FIVE_RECIPES);
@@ -16118,9 +16118,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "extraSourceText": "פרופיל היוצרת באינסטגרם",
     "extraSourceUrl": "https://www.instagram.com/nofatamna/",
     "sourceTextOnly": true,
-    "photo": "./assets/recipe-photo-pending.svg",
-    "alt": "תמונה זמנית, לא צילום של המנה",
-    "credit": "תמונה זמנית, לא צילום של המנה"
+    "photo": "./assets/cauliflower-fritters-parsley-mint-ai-illustration.jpg",
+    "alt": "תמונה להמחשה: לביבות כרובית עם פטרוזיליה ונענע",
+    "credit": "תמונה להמחשה שנוצרה ב-AI"
   };
   INTERACTIVE_RECIPES.push(CAULIFLOWER_FRITTERS_PARSLEY_MINT);
   RECIPES.push(CAULIFLOWER_FRITTERS_PARSLEY_MINT);
