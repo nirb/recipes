@@ -6687,3 +6687,82 @@ main.file-card.rcp-recipe {
 .rcp-refresh-hint:empty {
   display: none;
 }
+
+/* The dietary control shares the existing search pill to leave room for all six home tiles. */
+.rcp-search-wrap:has(.rcp-dietary-toggle) {
+  padding-inline-end: 5px;
+}
+
+.rcp-dietary-toggle {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  margin-inline-start: 6px;
+  padding-inline: 10px;
+  border: 1px solid #ddcfc1;
+  border-radius: 999px;
+  background: #f4ebe1;
+  color: #4d3533;
+  font-family: var(--file-font-text);
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.rcp-dietary-toggle[aria-pressed="true"] {
+  border-color: #4d3533;
+  background: #4d3533;
+  color: #fff;
+}
+
+.rcp-dietary-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -4px;
+}
+
+.rcp-dietary-toggle-mark {
+  width: 12px;
+  height: 12px;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  font-size: 10px;
+  line-height: 1;
+}
+
+.rcp-dietary-label {
+  margin-block: -14px;
+  display: grid;
+  justify-items: start;
+  gap: 6px;
+}
+
+.rcp-dietary-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  padding: 5px 11px;
+  border: 1px solid #ddcfc1;
+  border-radius: 999px;
+  background: #f4ebe1;
+  color: #4d3533;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.rcp-dietary-note {
+  margin: 0;
+  color: var(--ds-ink-2);
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  .rcp-search-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
