@@ -14575,6 +14575,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "he", dir: "rtl", className: "rcp-recipe", children: [
       back,
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { title: recipe.title, fact: recipe.fact }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(GlutenFreeRecipeLabel, { recipe }),
       recipe.photo && /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("figure", { className: "rcp-hero-photo", children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("img", { src: recipe.photo, alt: recipe.alt || recipe.title, loading: "eager", decoding: "async" }),
         (recipe.credit || recipe.creditUrl || recipe.licenseUrl) && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("figcaption", { children: /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Zo, { children: [
@@ -15789,9 +15790,11 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   ];
   var INTERACTIVE_RECIPES = [...BOOK_RECIPES, ...CAKE_RECIPES, ...EMBEDDED_RECIPES, ...EINAV_BOOK_RECIPES, ...ROTEM_AND_ELAD_RECIPES, ...AVI_LEVY_RECIPES];
   var RECIPES = [...LEGACY_RECIPES, ...INTERACTIVE_RECIPES];
-  function filterRecipes(recipes, query) {
+  function filterRecipes(recipes, query, glutenFreeOnly = false) {
     const tokens = query.toLowerCase().split(/\s+/).filter(Boolean);
     return recipes.filter((r) => {
+      if (glutenFreeOnly && !hasGlutenFreeTag(r)) return false;
+      if (!tokens.length) return true;
       const catObj = CATEGORIES.find((c) => c.id === r.category);
       const ingText = (r.ingredients || []).map((g) => `${g.label || ""} ${(g.items || []).join(" ")}`).join(" ");
       const sideText = r.sideDish ? `${r.sideDish.title} ${r.sideDish.ingredients.join(" ")}` : "";
@@ -16130,11 +16133,108 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "baked-chicken-drumsticks-cabbage",
     "asian-fish-cakes-coconut-cream"
   ]);
+  // Curated recipe metadata. Key by stable ID so title edits do not change dietary tags.
+  var GLUTEN_FREE_RECIPE_IDS = new Set([
+    // salads
+    "avishag-raw-pumpkin-salad",
+    "cabbage-celery-fennel",
+    "cabbage-cucumber-cashew",
+    "cherry-tomato-kalamata-pine-nuts",
+    "crispy-chickpeas-pepper-tomato",
+    "egg-salad",
+    "elad-levi-jahjah-salad",
+    "express-matbucha",
+    "fresh-zaatar-spread",
+    "green-salad-avocado-cashew",
+    "homemade-labneh-gil-sour-cream",
+    "kale-strawberry-yogurt",
+    "lettuce-pomegranate-kohlrabi",
+    "lettuce-spinach-caramelized-sweet-potato",
+    "potato-salad-dill-capers",
+    "red-cabbage-mayo-silan",
+    "rottem-beet-cucumber-salad",
+    "rottem-cucumber-sumac-mint",
+    "rottem-keto-cabbage-salad",
+    "rottem-leek-sesame-salad",
+    "rottem-mexican-corn-salad",
+    "rottem-olivier-potato-salad",
+    "rottem-oven-matbucha",
+    "rottem-raw-broccoli-salad",
+    "rottem-spicy-eggplant-salad",
+    "rottem-white-cabbage-salad",
+    "rottem-winter-quinoa-salad",
+    // stews
+    "aussie-fitness-butter-chicken",
+    "bonito-sashimi-strawberry-gazpacho",
+    "butter-chicken",
+    "cast-iron-lemon-herb-chicken",
+    "grandpa-yaakov-shufleur-chicken-cauliflower",
+    "grilled-chicken-quarters-potatoes",
+    "honey-mustard-chicken-potatoes",
+    "loaf-pan-chicken-shawarma",
+    "one-pot-rice-ground-beef",
+    "oven-chicken-silan-tomatoes-onion",
+    "oven-doner-kebab-yogurt",
+    "stuffed-cabbage-beef-rice",
+    "stuffed-onions-rice-beef",
+    "tbit",
+    "thai-curry-chicken-thighs",
+    "yossi-shitrit-stuffed-pumpkin",
+    // sides
+    "crispy-baked-tofu-crunch",
+    "crispy-roasted-potatoes",
+    "ginger-sesame-pickled-vegetables",
+    "hakosem-rice-browned-onion-chickpeas",
+    "mango-salsa",
+    "oven-corn-ribs",
+    "potato-gratin",
+    "quick-lemon-pickles",
+    "roasted-cauliflower-caesar",
+    "rottem-antipasti-preserved-lemon",
+    "rottem-green-beans-parmesan",
+    // desserts
+    "chocolate-mousse-brownie-cake",
+    "flourless-nougatine-cookies",
+    "plum-lime-polenta-cake",
+    "poppy-walnut-passover-cake",
+    "tahini-maple-pecan-cookies",
+    "white-sangria-apples-cinnamon",
+    "white-sangria-soda-fruit",
+    // dressings
+    "coriander-lemon-vinaigrette",
+    "green-tahini-dressing",
+    "mango-concentrate-salad-dressing",
+    "rottem-avocado-yogurt-dressing",
+    "tarragon-vinaigrette",
+    // soups
+    "avi-levy-white-bean-soup",
+    "moroccan-harira-soup",
+  ]);
+  function hasGlutenFreeTag(recipe) {
+    return GLUTEN_FREE_RECIPE_IDS.has(recipe.id);
+  }
+  function GlutenFreeRecipeLabel({ recipe }) {
+    if (!hasGlutenFreeTag(recipe)) return null;
+    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "rcp-dietary-label", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("p", { className: "rcp-dietary-badge", children: [
+        "ללא גלוטן",
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { "aria-hidden": "true", children: "·" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { lang: "en", dir: "ltr", children: "gluten free" })
+      ] }),
+      recipe.id === "moroccan-harira-soup" && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "rcp-dietary-note", children: "להכנה ללא גלוטן: השתמשו בקורנפלור במקום בקמח חיטה." }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "rcp-dietary-note", children: "בהכנה לצליאק, בדקו את סימון המוצרים והימנעו ממגע עם גלוטן." })
+    ] });
+  }
+  function parseRecipeSearch(query) {
+    const tagTerm = /(^|\s)(?:ללא\s+גלוטן|gluten(?:\s+|[-‐‑])free)(?=\s|$)/gi;
+    const text = query.replace(tagTerm, " ").trim();
+    return { text, hasGlutenFreeTerm: text !== query.trim() };
+  }
   var RECIPE_TITLE_ORDER = new Intl.Collator("he", { sensitivity: "base", ignorePunctuation: true, numeric: true });
   var LISTED_RECIPES = RECIPES
     .filter((r) => !UNLISTED_RECIPE_IDS.has(r.id))
     .sort((a, b) => RECIPE_TITLE_ORDER.compare(a.title, b.title));
-  function RecipeSearch({ query, setQuery, placeholder, label, retainFocusOnClear = false }) {
+  function RecipeSearch({ query, setQuery, placeholder, label, glutenFreeOnly, onToggleGlutenFree, retainFocusOnClear = false }) {
     const inputRef = (0, import_react12.useRef)(null);
     const trimmed = query.trim();
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "rcp-search-wrap", role: "search", children: [
@@ -16146,8 +16246,26 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       trimmed && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { type: "button", className: "rcp-search-clear", onClick: () => {
         setQuery("");
         if (retainFocusOnClear) inputRef.current?.focus();
-      }, "aria-label": "\u05E0\u05E7\u05D4 \u05D7\u05D9\u05E4\u05D5\u05E9", children: "\xD7" })
+      }, "aria-label": "נקה חיפוש", children: "\xD7" }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("button", { type: "button", className: "rcp-dietary-toggle", "aria-pressed": glutenFreeOnly, onClick: onToggleGlutenFree, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "rcp-dietary-toggle-mark", "aria-hidden": "true", children: glutenFreeOnly ? "✓" : "" }),
+        "ללא גלוטן"
+      ] })
     ] });
+  }
+  function useRecipeSearch() {
+    const [query, setQuery] = (0, import_react12.useState)("");
+    const [tagSelected, setTagSelected] = (0, import_react12.useState)(false);
+    const { text, hasGlutenFreeTerm } = parseRecipeSearch(query);
+    const glutenFreeOnly = tagSelected || hasGlutenFreeTerm;
+    const searchProps = {
+      query, setQuery, glutenFreeOnly,
+      onToggleGlutenFree: () => {
+        setTagSelected(!glutenFreeOnly);
+        if (hasGlutenFreeTerm) setQuery(text);
+      }
+    };
+    return { searchProps, text, glutenFreeOnly, searching: !!text || glutenFreeOnly };
   }
   function CategoryTiles({ categories, label, subcategories = false }) {
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("nav", { className: subcategories ? "rcp-grid rcp-subcategory-grid" : "rcp-grid", "aria-label": label, children: categories.map((c) => {
@@ -16162,12 +16280,11 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     }) });
   }
   function Home() {
-    const [query, setQuery] = (0, import_react12.useState)("");
-    const trimmed = query.trim();
-    const results = (0, import_react12.useMemo)(() => trimmed ? filterRecipes(LISTED_RECIPES, trimmed) : [], [trimmed]);
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(cu, { className: trimmed ? "rcp-home is-searching" : "rcp-home", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(RecipeSearch, { query, setQuery, placeholder: "\u05D7\u05D9\u05E4\u05D5\u05E9 \u05DE\u05EA\u05DB\u05D5\u05DF \u05D0\u05D5 \u05DE\u05E8\u05DB\u05D9\u05D1...", label: "\u05D7\u05D9\u05E4\u05D5\u05E9 \u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD" }),
-      !trimmed ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(CategoryTiles, { categories: HOME_CATEGORIES, label: "קטגוריות" }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("section", { className: "rcp-search-results", "aria-live": "polite", children: [
+    const { searchProps, text, glutenFreeOnly, searching } = useRecipeSearch();
+    const results = (0, import_react12.useMemo)(() => searching ? filterRecipes(LISTED_RECIPES, text, glutenFreeOnly) : [], [searching, text, glutenFreeOnly]);
+    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(cu, { className: searching ? "rcp-home is-searching" : "rcp-home", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(RecipeSearch, { ...searchProps, placeholder: "חיפוש מתכון או מרכיב…", label: "חיפוש מתכונים" }),
+      !searching ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(CategoryTiles, { categories: HOME_CATEGORIES, label: "קטגוריות" }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("section", { className: "rcp-search-results", "aria-live": "polite", children: [
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "rcp-search-status", children: results.length === 0 ? "\u05DC\u05D0 \u05E0\u05DE\u05E6\u05D0\u05D5 \u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD \u05DE\u05EA\u05D0\u05D9\u05DE\u05D9\u05DD" : results.length === 1 ? "\u05DE\u05EA\u05DB\u05D5\u05DF \u05D0\u05D7\u05D3 \u05E0\u05DE\u05E6\u05D0" : `${results.length} \u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD \u05E0\u05DE\u05E6\u05D0\u05D5` }),
         results.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "rcp-recipes rcp-search-grid", children: results.map((r) => {
           const catObj = CATEGORIES.find((c) => c.id === r.category);
@@ -16195,17 +16312,16 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     ] });
   }
   function Category({ id: id2 }) {
-    const [query, setQuery] = (0, import_react12.useState)("");
-    const trimmed = query.trim();
+    const { searchProps, text, glutenFreeOnly, searching } = useRecipeSearch();
     const cat = CATEGORIES.find((c) => c.id === id2);
     const items = LISTED_RECIPES.filter((r) => r.category === id2);
-    const results = trimmed ? filterRecipes(items, trimmed) : items;
+    const results = searching ? filterRecipes(items, text, glutenFreeOnly) : items;
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(cu, { className: `rcp-category rcp-cat-${id2}`, children: [
       /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(CategoryBack, { parent: cat.parent }),
       /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Fo, { title: cat.name, fact: items.length === 0 ? "\u05D0\u05D9\u05DF \u05E2\u05D3\u05D9\u05D9\u05DF \u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD" : `${items.length} ${items.length === 1 ? "\u05DE\u05EA\u05DB\u05D5\u05DF" : "\u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD"}` }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(RecipeSearch, { query, setQuery, placeholder: "\u05D7\u05D9\u05E4\u05D5\u05E9 \u05DE\u05EA\u05DB\u05D5\u05DF \u05D0\u05D5 \u05DE\u05E8\u05DB\u05D9\u05D1 \u05D1\u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4\u2026", label: `\u05D7\u05D9\u05E4\u05D5\u05E9 \u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD \u05D1\u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4 ${cat.name}`, retainFocusOnClear: true }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "rcp-category-search-status", role: "status", children: trimmed && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "rcp-search-status", children: results.length === 0 ? "\u05DC\u05D0 \u05E0\u05DE\u05E6\u05D0\u05D5 \u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD \u05DE\u05EA\u05D0\u05D9\u05DE\u05D9\u05DD \u05D1\u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4" : results.length === 1 ? "\u05DE\u05EA\u05DB\u05D5\u05DF \u05D0\u05D7\u05D3 \u05E0\u05DE\u05E6\u05D0" : `${results.length} \u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD \u05E0\u05DE\u05E6\u05D0\u05D5` }) }),
-      !trimmed && items.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Vo, { label: "\u05E2\u05D3\u05D9\u05D9\u05DF \u05E8\u05D9\u05E7", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(qo, { children: "\u05E2\u05D5\u05D3 \u05DC\u05D0 \u05E0\u05D5\u05E1\u05E4\u05D5 \u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD \u05DC\u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4 \u05D4\u05D6\u05D0\u05EA. \u05D0\u05E4\u05E9\u05E8 \u05DC\u05E9\u05DC\u05D5\u05D7 \u05DC\u05D9 \u05DE\u05EA\u05DB\u05D5\u05DF \u05D5\u05D0\u05D5\u05E1\u05D9\u05E3 \u05D0\u05D5\u05EA\u05D5 \u05DC\u05DB\u05D0\u05DF." }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(RecipeSearch, { ...searchProps, placeholder: "חיפוש מתכון או מרכיב…", label: `חיפוש מתכונים בקטגוריה ${cat.name}`, retainFocusOnClear: true }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "rcp-category-search-status", role: "status", children: searching && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "rcp-search-status", children: results.length === 0 ? "\u05DC\u05D0 \u05E0\u05DE\u05E6\u05D0\u05D5 \u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD \u05DE\u05EA\u05D0\u05D9\u05DE\u05D9\u05DD \u05D1\u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4" : results.length === 1 ? "\u05DE\u05EA\u05DB\u05D5\u05DF \u05D0\u05D7\u05D3 \u05E0\u05DE\u05E6\u05D0" : `${results.length} \u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD \u05E0\u05DE\u05E6\u05D0\u05D5` }) }),
+      !searching && items.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Vo, { label: "\u05E2\u05D3\u05D9\u05D9\u05DF \u05E8\u05D9\u05E7", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(qo, { children: "\u05E2\u05D5\u05D3 \u05DC\u05D0 \u05E0\u05D5\u05E1\u05E4\u05D5 \u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD \u05DC\u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4 \u05D4\u05D6\u05D0\u05EA. \u05D0\u05E4\u05E9\u05E8 \u05DC\u05E9\u05DC\u05D5\u05D7 \u05DC\u05D9 \u05DE\u05EA\u05DB\u05D5\u05DF \u05D5\u05D0\u05D5\u05E1\u05D9\u05E3 \u05D0\u05D5\u05EA\u05D5 \u05DC\u05DB\u05D0\u05DF." }) }),
       results.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "rcp-recipes", children: results.map((r) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Link, { to: `/r/${r.id}`, className: "rcp-cell", children: [
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("img", { className: "rcp-photo", src: r.photo, alt: r.alt, loading: "lazy" }),
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "rcp-title", children: r.title })
@@ -16222,6 +16338,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(cu, { className: "rcp-recipe", children: [
       back,
       /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Vo, { label: r.title, heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(GlutenFreeRecipeLabel, { recipe: r }),
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(on, { label: r.title, items: [{ src: r.photo, alt: r.alt }] }),
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Zo, { children: r.credit }),
         r.lines.map((l2) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(qo, { children: l2 }, l2)),
