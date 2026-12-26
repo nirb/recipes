@@ -15491,13 +15491,10 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/rotem-olivier-illustration.jpg",
-      "credit": "צילום להמחשה: סלט אוליבייה בגרסה אחרת. צילום: \u2066AlMare\u2069, ויקישיתוף",
-      "alt": "סלט אוליבייה, צילום להמחשה",
-      "note": "אפשר להכין בלי העוף.",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Russian_Olivier_salad.jpg",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/deed.en",
-      "licenseText": "CC BY 2.5"
+      "photo": "./assets/rottem-olivier-potato-salad-ai-2026-12-26.webp",
+      "credit": "תמונה להמחשה שנוצרה ב-AI",
+      "alt": "איור להמחשה: סלט תפוחי אדמה (אוליבייה)",
+      "note": "אפשר להכין בלי העוף."
     },
     {
       "id": "rottem-keto-cabbage-salad",
