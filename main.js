@@ -15252,12 +15252,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/commons-leek-sesame-salad.jpg",
-      "credit": "צילום להמחשה: כרישה מבושלת בוויניגרט חרדל, גרסה אחרת. צילום: \u2066Benreis\u2069, ויקישיתוף (הוקטן לתצוגה)",
-      "alt": "צילום להמחשה: כרישה מבושלת בוויניגרט חרדל, גרסה אחרת",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Poireaux_vinaigrette_Dijon.jpg",
-      "licenseText": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "photo": "./assets/rottem-leek-sesame-salad-ai-2026-12-26.webp",
+      "credit": "תמונה להמחשה שנוצרה ב-AI",
+      "alt": "איור להמחשה: סלט כרישה"
     },
     {
       "id": "rottem-winter-quinoa-salad",
