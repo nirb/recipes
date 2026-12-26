@@ -16224,6 +16224,15 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "rcp-dietary-note", children: "בהכנה לצליאק, בדקו את סימון המוצרים והימנעו ממגע עם גלוטן." })
     ] });
   }
+  Object.assign(EINAV_BOOK_RECIPES.find((recipe) => recipe.id === "homemade-labneh-gil-sour-cream"), {
+    photo: "./assets/homemade-labneh-gil-sour-cream-ai-2026-12-26.webp",
+    alt: "איור להמחשה: לאבנה ביתית מגיל ושמנת חמוצה",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
   function parseRecipeSearch(query) {
     const tagTerm = /(^|\s)(?:ללא\s+גלוטן|gluten(?:\s+|[-‐‑])free)(?=\s|$)/gi;
     const text = query.replace(tagTerm, " ").trim();
