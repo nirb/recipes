@@ -16263,6 +16263,15 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   }
   // Restore a search when returning to its history entry, without putting search terms in URLs.
   const recipeSearchByEntry = new Map();
+  Object.assign(EINAV_BOOK_RECIPES.find((recipe) => recipe.id === "green-salad-avocado-cashew"), {
+    photo: "./assets/green-salad-avocado-cashew-ai-2026-12-26.webp",
+    alt: "איור להמחשה: סלט ירוק ברוטב אבוקדו וקשיו",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
   function useRecipeSearch() {
     const { key } = useLocation();
     const { query, tagSelected } = recipeSearchByEntry.get(key) ?? { query: "", tagSelected: false };
