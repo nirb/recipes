@@ -7277,9 +7277,6 @@
   // src/main.tsx
   var import_client = __toESM(require_client());
 
-  // ../../opt/files/kit/index.tsx
-  var import_react29 = __toESM(require_react());
-
   // ../../opt/files/kit/components.mjs
   var x = __toESM(require_react(), 1);
   var nt = __toESM(require_react(), 1);
@@ -9804,106 +9801,58 @@
   function normalizeProtocolRelativeUrl(url, protocol) {
     return protocol + url.replace(/\\/g, "/");
   }
-  function isLocation(obj) {
-    return typeof obj === "object" && obj != null && "pathname" in obj && "search" in obj && "hash" in obj && "state" in obj && "key" in obj;
-  }
-  function createMemoryHistory(options = {}) {
-    let { initialEntries = ["/"], initialIndex, v5Compat = false } = options;
-    let entries;
-    entries = initialEntries.map(
-      (entry, index2) => createMemoryLocation(
-        entry,
-        typeof entry === "string" ? null : entry.state,
-        index2 === 0 ? "default" : void 0,
-        typeof entry === "string" ? void 0 : entry.mask
-      )
-    );
-    let index = clampIndex(
-      initialIndex == null ? entries.length - 1 : initialIndex
-    );
+  function createRecipeHashHistory() {
+    const { history } = window;
+    const stateKey = "recipeHistory";
+    const initialEntry = history.state?.[stateKey];
+    // A reload keeps its real in-site predecessor; a direct launch starts at depth zero.
+    if (!initialEntry) {
+      history.replaceState({ ...history.state, [stateKey]: { index: 0, key: createKey() } }, "");
+    }
     let action = "POP";
     let listener = null;
-    function clampIndex(n) {
-      return Math.min(Math.max(n, 0), entries.length - 1);
-    }
-    function getCurrentLocation() {
-      return entries[index];
-    }
-    function createMemoryLocation(to, state = null, key, mask) {
-      let location = createLocation(
-        entries ? getCurrentLocation().pathname : "/",
-        to,
-        state,
-        key,
-        mask
-      );
-      warning(
-        location.pathname.charAt(0) === "/",
-        `relative pathnames are not supported in memory history: ${JSON.stringify(
-          to
-        )}`
-      );
-      return location;
-    }
-    function createHref2(to) {
-      return typeof to === "string" ? to : createPath(to);
-    }
-    let history = {
-      get index() {
-        return index;
-      },
-      get action() {
-        return action;
-      },
-      get location() {
-        return getCurrentLocation();
-      },
-      createHref: createHref2,
-      createURL(to) {
-        return new URL(createHref2(to), "http://localhost");
-      },
-      encodeLocation(to) {
-        let path = typeof to === "string" ? parsePath(to) : to;
-        return {
-          pathname: path.pathname || "",
-          search: path.search || "",
-          hash: path.hash || ""
-        };
-      },
-      push(to, state) {
-        action = "PUSH";
-        let nextLocation = isLocation(to) ? to : createMemoryLocation(to, state);
-        index += 1;
-        entries.splice(index, entries.length, nextLocation);
-        if (v5Compat && listener) {
-          listener({ action, location: nextLocation, delta: 1 });
-        }
-      },
-      replace(to, state) {
-        action = "REPLACE";
-        let nextLocation = isLocation(to) ? to : createMemoryLocation(to, state);
-        entries[index] = nextLocation;
-        if (v5Compat && listener) {
-          listener({ action, location: nextLocation, delta: 0 });
-        }
-      },
-      go(delta) {
-        action = "POP";
-        let nextIndex = clampIndex(index + delta);
-        let nextLocation = entries[nextIndex];
-        index = nextIndex;
-        if (listener) {
-          listener({ action, location: nextLocation, delta });
-        }
-      },
+    const entry = () => history.state?.[stateKey];
+    const readLocation = () => ({
+      pathname: "/",
+      search: "",
+      hash: "",
+      ...parsePath(window.location.hash.slice(1)),
+      state: entry()?.state ?? null,
+      key: entry()?.key ?? window.location.hash
+    });
+    const createHref = (to) => "#" + (typeof to === "string" ? to : createPath(to));
+    const notify = () => listener?.({ action, location: readLocation() });
+    const onPop = () => {
+      action = "POP";
+      notify();
+    };
+    const update = (nextAction, to, state) => {
+      const replace = nextAction === "REPLACE";
+      const next = { index: (entry()?.index ?? 0) + (replace ? 0 : 1), key: createKey(), state };
+      const nextState = { ...(replace ? history.state : null), [stateKey]: next };
+      if (replace) history.replaceState(nextState, "", createHref(to));
+      else history.pushState(nextState, "", createHref(to));
+      action = nextAction;
+      notify();
+    };
+    return {
+      get index() { return entry()?.index ?? 0; },
+      get action() { return action; },
+      get location() { return readLocation(); },
+      createHref,
+      createURL: (to) => new URL(createHref(to), window.location.href),
+      push: (to, state) => update("PUSH", to, state),
+      replace: (to, state) => update("REPLACE", to, state),
+      go: (delta) => history.go(delta),
       listen(fn) {
         listener = fn;
+        window.addEventListener("popstate", onPop);
         return () => {
           listener = null;
+          window.removeEventListener("popstate", onPop);
         };
       }
     };
-    return history;
   }
   function invariant(value, message) {
     if (value === false || value === null || typeof value === "undefined") {
@@ -9921,22 +9870,6 @@
   }
   function createKey() {
     return Math.random().toString(36).substring(2, 10);
-  }
-  function createLocation(current, to, state = null, key, mask) {
-    let location = {
-      pathname: typeof current === "string" ? current : current.pathname,
-      search: "",
-      hash: "",
-      ...typeof to === "string" ? parsePath(to) : to,
-      state,
-      // TODO: This could be cleaned up.  push/replace should probably just take
-      // full Locations now and avoid the need to run through this flow at all
-      // But that's a pretty big refactor to the current test suite so going to
-      // keep as is for the time being and just let any incoming keys take precedence
-      key: to && to.key || key || createKey(),
-      mask
-    };
-    return location;
   }
   function createPath({
     pathname = "/",
@@ -11204,46 +11137,24 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       future
     });
   }
-  function MemoryRouter({
-    basename,
-    children,
-    initialEntries,
-    initialIndex,
-    useTransitions
-  }) {
+  function RecipeHashRouter({ children }) {
     let historyRef = React3.useRef();
     if (historyRef.current == null) {
-      historyRef.current = createMemoryHistory({
-        initialEntries,
-        initialIndex,
-        v5Compat: true
-      });
+      historyRef.current = createRecipeHashHistory();
     }
     let history = historyRef.current;
     let [state, setStateImpl] = React3.useState({
       action: history.action,
       location: history.location
     });
-    let setState = React3.useCallback(
-      (newState) => {
-        if (useTransitions === false) {
-          setStateImpl(newState);
-        } else {
-          React3.startTransition(() => setStateImpl(newState));
-        }
-      },
-      [useTransitions]
-    );
-    React3.useLayoutEffect(() => history.listen(setState), [history, setState]);
+    React3.useLayoutEffect(() => history.listen(setStateImpl), [history]);
     return /* @__PURE__ */ React3.createElement(
       Router,
       {
-        basename,
         children,
         location: state.location,
         navigationType: state.action,
-        navigator: history,
-        useTransitions
+        navigator: history
       }
     );
   }
@@ -12531,28 +12442,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     let currentPath = stripBasename(vtContext.currentLocation.pathname, basename) || vtContext.currentLocation.pathname;
     let nextPath = stripBasename(vtContext.nextLocation.pathname, basename) || vtContext.nextLocation.pathname;
     return matchPath(path.pathname, nextPath) != null || matchPath(path.pathname, currentPath) != null;
-  }
-
-  // ../../opt/files/kit/index.tsx
-  var import_jsx_runtime26 = __toESM(require_jsx_runtime());
-  function RouteBridge() {
-    const location = useLocation();
-    const navigate = useNavigate();
-    (0, import_react29.useEffect)(() => {
-      window.instinctFile.route(location.pathname + location.search + location.hash);
-    }, [location]);
-    (0, import_react29.useEffect)(() => {
-      const restore = (event) => navigate(event.detail, { replace: true });
-      window.addEventListener("instinct-route", restore);
-      return () => window.removeEventListener("instinct-route", restore);
-    }, [navigate]);
-    return null;
-  }
-  function FileRouter({ children }) {
-    return /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)(MemoryRouter, { initialEntries: [window.instinctFile.initialRoute], children: [
-      /* @__PURE__ */ (0, import_jsx_runtime26.jsx)(RouteBridge, {}),
-      children
-    ] });
   }
 
   // src/photos/butter-chicken.jpg
@@ -16309,17 +16198,26 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ] })
     ] });
   }
+  // Restore a search when returning to its history entry, without putting search terms in URLs.
+  const recipeSearchByEntry = new Map();
   function useRecipeSearch() {
-    const [query, setQuery] = (0, import_react12.useState)("");
-    const [tagSelected, setTagSelected] = (0, import_react12.useState)(false);
+    const { key } = useLocation();
+    const { query, tagSelected } = recipeSearchByEntry.get(key) ?? { query: "", tagSelected: false };
+    const [, refresh] = (0, import_react12.useState)(0);
+    const save = (nextQuery, nextTagSelected) => {
+      if (!recipeSearchByEntry.has(key) && recipeSearchByEntry.size >= 100) {
+        recipeSearchByEntry.delete(recipeSearchByEntry.keys().next().value);
+      }
+      recipeSearchByEntry.set(key, { query: nextQuery, tagSelected: nextTagSelected });
+      refresh((n) => n + 1);
+    };
     const { text, hasGlutenFreeTerm } = parseRecipeSearch(query);
     const glutenFreeOnly = tagSelected || hasGlutenFreeTerm;
     const searchProps = {
-      query, setQuery, glutenFreeOnly,
-      onToggleGlutenFree: () => {
-        setTagSelected(!glutenFreeOnly);
-        if (hasGlutenFreeTerm) setQuery(text);
-      }
+      query,
+      setQuery: (nextQuery) => save(nextQuery, tagSelected),
+      glutenFreeOnly,
+      onToggleGlutenFree: () => save(hasGlutenFreeTerm ? text : query, !glutenFreeOnly)
     };
     return { searchProps, text, glutenFreeOnly, searching: !!text || glutenFreeOnly };
   }
@@ -16415,7 +16313,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       const hint = refreshHint.current;
       const slop = 10, axisRatio = 1.5, backDistance = 88, refreshDistance = 104;
       const skip = 'input, textarea, select, [contenteditable]:not([contenteditable="false"]), [role="slider"], [role="dialog"], .file-viewer, .file-photos[data-layout="strip"], .file-table-scroll';
-      // FileRouter uses in-app history; browser history can leave the PWA.
+      // Use the same history as the browser, but do not swipe out of a direct launch.
       const recipe = pathname.startsWith("/r/") ? RECIPES.find((r) => r.id === pathname.slice(3)) : null;
       const category = CATEGORIES.find((c) => categoryPath(c.id) === pathname);
       const fallback = recipe ? categoryPath(recipe.category) : pathname.startsWith("/c/") ? category?.parent?.path || "/" : null;
@@ -16504,7 +16402,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
 
   // src/main.tsx
   var import_jsx_runtime29 = __toESM(require_jsx_runtime());
-  (0, import_client.createRoot)(document.getElementById("root")).render(/* @__PURE__ */ (0, import_jsx_runtime29.jsx)(FileRouter, { children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(App, {}) }));
+  (0, import_client.createRoot)(document.getElementById("root")).render(/* @__PURE__ */ (0, import_jsx_runtime29.jsx)(RecipeHashRouter, { children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(App, {}) }));
 })();
 /*! Bundled license information:
 
