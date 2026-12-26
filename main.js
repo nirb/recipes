@@ -16050,6 +16050,15 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   };
   INTERACTIVE_RECIPES.push(AUSSIE_FITNESS_BUTTER_CHICKEN);
   RECIPES.push(AUSSIE_FITNESS_BUTTER_CHICKEN);
+  Object.assign(EINAV_BOOK_RECIPES.find((recipe) => recipe.id === "homemade-doner-shawarma"), {
+    photo: "./assets/homemade-doner-shawarma-ai-2026-12-26.webp",
+    alt: "איור להמחשה: שווארמה דונר ביתית",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
   var CAULIFLOWER_FRITTERS_PARSLEY_MINT = {
     "id": "cauliflower-fritters-parsley-mint",
     "category": "sides",
