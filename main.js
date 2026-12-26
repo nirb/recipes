@@ -15131,12 +15131,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/commons-beet-cucumber-salad.jpg",
-      "credit": "צילום להמחשה: סלק ומלפפון בגרסה עם קרם פרש וחזרת. צילום: \u2066stu_spivack\u2069, ויקישיתוף (הוקטן לתצוגה)",
-      "alt": "צילום להמחשה: סלק ומלפפון בגרסה עם קרם פרש וחזרת",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Cucumber%2C_beets%2C_cr%C3%A8me_fra%C3%AEche_and_horseradish.jpg",
-      "licenseText": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      "photo": "./assets/rottem-beet-cucumber-salad-ai-2026-12-26.webp",
+      "credit": "תמונה להמחשה שנוצרה ב-AI",
+      "alt": "איור להמחשה: סלט סלקים ומלפפונים"
     },
     {
       "id": "rottem-raw-cauliflower-salad",
