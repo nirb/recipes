@@ -16282,6 +16282,15 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ] }, r.id)) })
     ] });
   }
+  Object.assign(EINAV_BOOK_RECIPES.find((recipe) => recipe.id === "fresh-zaatar-spread"), {
+    photo: "./assets/fresh-zaatar-spread-ai-2026-12-26.webp",
+    alt: "איור להמחשה: ממרח זעתר טרי",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
   function RecipePage({ id: id2 }) {
     const r = LEGACY_RECIPES.find((x2) => x2.id === id2);
     const cat = CATEGORIES.find((c) => c.id === r.category);
