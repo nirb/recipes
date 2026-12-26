@@ -16081,6 +16081,15 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   };
   INTERACTIVE_RECIPES.push(CAULIFLOWER_FRITTERS_PARSLEY_MINT);
   RECIPES.push(CAULIFLOWER_FRITTERS_PARSLEY_MINT);
+  Object.assign(EINAV_BOOK_RECIPES.find((recipe) => recipe.id === "clementine-popcorn-chicken"), {
+    photo: "./assets/clementine-popcorn-chicken-ai-2026-12-26.webp",
+    alt: "איור להמחשה: פופקורן עוף ברוטב קלמנטינות",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
   // Keep unlisted recipes in the route and checklist data. Only discovery uses this list.
   var UNLISTED_RECIPE_IDS = new Set([
     "braised-chicken-tomatoes-olives-capers",
