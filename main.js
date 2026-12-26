@@ -15564,12 +15564,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/commons-spicy-eggplant-salad.jpg",
-      "credit": "צילום להמחשה: זעלוק, סלט חצילים ועגבניות בגרסה מרוקאית. צילום: \u2066Arnaud 25\u2069, ויקישיתוף (הוקטן לתצוגה)",
-      "alt": "צילום להמחשה: זעלוק, סלט חצילים ועגבניות בגרסה מרוקאית",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Zaalouk_01.jpg",
-      "licenseText": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      "photo": "./assets/rottem-spicy-eggplant-salad-ai-2026-12-26.webp",
+      "credit": "תמונה להמחשה שנוצרה ב-AI",
+      "alt": "איור להמחשה: סלט חצילים פיקנטי"
     },
     {
       "id": "rottem-avocado-yogurt-dressing",
