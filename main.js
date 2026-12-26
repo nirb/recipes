@@ -15739,6 +15739,15 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "alt": "תמונה להמחשה: מרק שעועית לבנה"
     }
   ];
+  Object.assign(EINAV_BOOK_RECIPES.find((recipe) => recipe.id === "sweet-and-sour-chicken-wings"), {
+    photo: "./assets/sweet-and-sour-chicken-wings-ai-2026-12-26.webp",
+    alt: "איור להמחשה: כנפיים ברוטב חמוץ־מתוק",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
   var INTERACTIVE_RECIPES = [...BOOK_RECIPES, ...CAKE_RECIPES, ...EMBEDDED_RECIPES, ...EINAV_BOOK_RECIPES, ...ROTEM_AND_ELAD_RECIPES, ...AVI_LEVY_RECIPES];
   var RECIPES = [...LEGACY_RECIPES, ...INTERACTIVE_RECIPES];
   function filterRecipes(recipes, query, glutenFreeOnly = false) {
