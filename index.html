@@ -16,7 +16,7 @@
 
 <body>
     <div id="root"></div>
-    <script>window.instinctFile = { initialRoute: (location.hash && location.hash.length > 1) ? decodeURIComponent(location.hash.slice(1)) : "/", route: function (p) { var h = "#" + p; if (location.hash !== h) history.replaceState(null, "", h); }, request: function (method, params) { return new Promise(function (resolve) { try { var name = "recipes." + params.key; if (method === "local.read") { var m = document.cookie.split("; ").find(function (c) { return c.indexOf(name + "=") === 0; }); resolve(m ? { status: "saved", value: decodeURIComponent(m.slice(name.length + 1)) } : { status: "memory" }); } else if (method === "local.write") { document.cookie = name + "=" + encodeURIComponent(params.value) + "; max-age=31536000; path=/; SameSite=Lax"; resolve({ status: "saved" }); } else resolve({ status: "unknown" }); } catch (e) { resolve({ status: "memory" }); } }); } };</script>
+    <script>window.instinctFile = { request: function (method, params) { return new Promise(function (resolve) { try { var name = "recipes." + params.key; if (method === "local.read") { var m = document.cookie.split("; ").find(function (c) { return c.indexOf(name + "=") === 0; }); resolve(m ? { status: "saved", value: decodeURIComponent(m.slice(name.length + 1)) } : { status: "memory" }); } else if (method === "local.write") { document.cookie = name + "=" + encodeURIComponent(params.value) + "; max-age=31536000; path=/; SameSite=Lax"; resolve({ status: "saved" }); } else resolve({ status: "unknown" }); } catch (e) { resolve({ status: "memory" }); } }); } };</script>
     <script src="./main.js"></script>
 </body>
 
