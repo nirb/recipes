@@ -16158,6 +16158,15 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   function hasGlutenFreeTag(recipe) {
     return GLUTEN_FREE_RECIPE_IDS.has(recipe.id);
   }
+  Object.assign(EINAV_BOOK_RECIPES.find((recipe) => recipe.id === "baked-chicken-rice-fresh-herbs"), {
+    photo: "./assets/baked-chicken-rice-fresh-herbs-ai-2026-12-26.webp",
+    alt: "איור להמחשה: עוף ואורז בתנור עם עשבי תיבול",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
   function GlutenFreeRecipeLabel({ recipe }) {
     if (!hasGlutenFreeTag(recipe)) return null;
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "rcp-dietary-label", children: [
