@@ -15984,6 +15984,15 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   ];
   INTERACTIVE_RECIPES.push(...EINAV_FIVE_RECIPES);
   RECIPES.push(...EINAV_FIVE_RECIPES);
+  Object.assign(EINAV_BOOK_RECIPES.find((recipe) => recipe.id === "grandpa-yaakov-shufleur-chicken-cauliflower"), {
+    photo: "./assets/grandpa-yaakov-shufleur-chicken-cauliflower-ai-2026-12-26.webp",
+    alt: "איור להמחשה: שופלור: עוף וכרובית של סבא יעקב",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
   var AUSSIE_FITNESS_BUTTER_CHICKEN = {
     "id": "aussie-fitness-butter-chicken",
     "category": "stews",
