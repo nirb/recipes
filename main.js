@@ -15678,6 +15678,15 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "alt": "תמונה להמחשה: הסלטוש של הג׳הג׳ה"
     }
   ];
+  Object.assign(EINAV_BOOK_RECIPES.find((recipe) => recipe.id === "bonito-sashimi-strawberry-gazpacho"), {
+    photo: "./assets/bonito-sashimi-strawberry-gazpacho-ai-2026-12-26.webp",
+    alt: "איור להמחשה: סשימי פלמידה עם גספצ׳ו וסלסת תותים",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
   var AVI_LEVY_RECIPES = [
     {
       "id": "avi-levy-white-bean-soup",
