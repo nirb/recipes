@@ -15695,6 +15695,16 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   });
   var INTERACTIVE_RECIPES = [...BOOK_RECIPES, ...CAKE_RECIPES, ...EMBEDDED_RECIPES, ...EINAV_BOOK_RECIPES, ...ROTEM_AND_ELAD_RECIPES, ...AVI_LEVY_RECIPES];
   var RECIPES = [...LEGACY_RECIPES, ...INTERACTIVE_RECIPES];
+  // Diet classifications are searchable like ingredients: a recipe's tags contribute their Hebrew labels to its search text.
+  function dietSearchText(recipe) {
+    return recipeDietTags(recipe)
+      .map((tag) => {
+        const filter = DIET_FILTERS.find((item) => item.id === tag);
+        return filter ? filter.label : "";
+      })
+      .filter(Boolean)
+      .join(" ");
+  }
   function filterRecipes(recipes, query, dietFilters = []) {
     const tokens = query.toLowerCase().split(/\s+/).filter(Boolean);
     return recipes.filter((r) => {
@@ -15703,7 +15713,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       const catObj = CATEGORIES.find((c) => c.id === r.category);
       const ingText = (r.ingredients || []).map((g) => `${g.label || ""} ${(g.items || []).join(" ")}`).join(" ");
       const sideText = r.sideDish ? `${r.sideDish.title} ${r.sideDish.ingredients.join(" ")}` : "";
-      const haystack = `${r.title || ""} ${catObj ? catObj.name : ""} ${r.fact || ""} ${r.sourceText || ""} ${r.note || ""} ${ingText} ${sideText}`.toLowerCase();
+      const haystack = `${r.title || ""} ${catObj ? catObj.name : ""} ${r.fact || ""} ${r.sourceText || ""} ${r.note || ""} ${ingText} ${sideText} ${dietSearchText(r)}`.toLowerCase();
       return tokens.every((tok) => haystack.includes(tok));
     });
   }
