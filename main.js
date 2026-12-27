@@ -15695,10 +15695,10 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   });
   var INTERACTIVE_RECIPES = [...BOOK_RECIPES, ...CAKE_RECIPES, ...EMBEDDED_RECIPES, ...EINAV_BOOK_RECIPES, ...ROTEM_AND_ELAD_RECIPES, ...AVI_LEVY_RECIPES];
   var RECIPES = [...LEGACY_RECIPES, ...INTERACTIVE_RECIPES];
-  function filterRecipes(recipes, query, glutenFreeOnly = false) {
+  function filterRecipes(recipes, query, dietFilters = []) {
     const tokens = query.toLowerCase().split(/\s+/).filter(Boolean);
     return recipes.filter((r) => {
-      if (glutenFreeOnly && !hasGlutenFreeTag(r)) return false;
+      if (!matchesDietFilters(r, dietFilters)) return false;
       if (!tokens.length) return true;
       const catObj = CATEGORIES.find((c) => c.id === r.category);
       const ingText = (r.ingredients || []).map((g) => `${g.label || ""} ${(g.items || []).join(" ")}`).join(" ");
@@ -16162,6 +16162,205 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   function hasGlutenFreeTag(recipe) {
     return GLUTEN_FREE_RECIPE_IDS.has(recipe.id);
   }
+  // Curated dietary tags, keyed by the same stable recipe IDs as the gluten-free list.
+  var DIET_TAGS = {
+    // salads
+    "lettuce-pomegranate-kohlrabi": ["vegetarian", "vegan", "pareve"],
+    "lettuce-spinach-caramelized-sweet-potato": ["vegetarian", "vegan", "pareve"],
+    "kale-strawberry-yogurt": ["vegetarian", "dairy"],
+    "cabbage-celery-fennel": ["vegetarian", "vegan", "pareve"],
+    "cabbage-cucumber-cashew": ["vegetarian", "vegan", "pareve", "low-carb"],
+    "red-cabbage-mayo-silan": ["vegetarian", "pareve"],
+    "crispy-chickpeas-pepper-tomato": ["vegetarian", "vegan", "pareve"],
+    "broccolini-caesar": ["meat", "dairy", "low-carb"],
+    "rinat-zucchini-salad": ["vegetarian", "dairy", "low-carb"],
+    "egg-salad": ["vegetarian", "pareve", "low-carb"],
+    "cherry-tomato-kalamata-pine-nuts": ["vegetarian", "pareve"],
+    "avishag-raw-pumpkin-salad": ["vegetarian", "vegan", "pareve"],
+    "keren-agam-crispy-cabbage-noodles": ["vegetarian", "pareve"],
+    "tomato-mozzarella-croutons-sundried-vinaigrette": ["vegetarian", "dairy"],
+    "stracciatella-nectarine-spiced-nuts": ["vegetarian", "dairy"],
+    "carrot-tahini-salad": ["vegetarian", "vegan", "pareve"],
+    "express-matbucha": ["meat"],
+    "green-salad-avocado-cashew": ["vegetarian", "vegan", "pareve", "low-carb"],
+    "fresh-zaatar-spread": ["vegetarian", "vegan", "pareve", "low-carb"],
+    "homemade-labneh-gil-sour-cream": ["vegetarian", "dairy", "low-carb"],
+    "rottem-mexican-corn-salad": ["vegetarian", "vegan", "pareve"],
+    "rottem-cucumber-sumac-mint": ["vegetarian", "vegan", "pareve", "low-carb"],
+    "rottem-beet-cucumber-salad": ["vegetarian", "vegan", "pareve"],
+    "rottem-raw-cauliflower-salad": ["vegetarian", "vegan", "pareve"],
+    "rottem-leek-sesame-salad": ["vegetarian", "vegan", "pareve", "low-carb"],
+    "rottem-winter-quinoa-salad": ["vegetarian", "vegan", "pareve"],
+    "rottem-seared-mushroom-salad": ["vegetarian", "vegan", "pareve"],
+    "rottem-oven-matbucha": ["vegetarian", "vegan", "pareve"],
+    "rottem-white-cabbage-salad": ["vegetarian", "vegan", "pareve"],
+    "rottem-olivier-potato-salad": ["meat"],
+    "rottem-keto-cabbage-salad": ["vegetarian", "vegan", "pareve", "low-carb"],
+    "rottem-spicy-eggplant-salad": ["vegetarian", "vegan", "pareve", "low-carb"],
+    "rottem-raw-broccoli-salad": ["vegetarian", "pareve", "low-carb"],
+    "elad-levi-jahjah-salad": ["vegetarian", "dairy"],
+    // sides
+    "quick-lemon-pickles": ["vegetarian", "vegan", "pareve", "low-carb"],
+    "ginger-sesame-pickled-vegetables": ["vegetarian", "vegan", "pareve"],
+    "mango-salsa": ["vegetarian", "vegan", "pareve"],
+    "potato-gratin": ["vegetarian", "dairy"],
+    "oven-corn-ribs": ["vegetarian", "dairy"],
+    "cauliflower-steak-peanut-sauce": ["vegetarian", "vegan", "pareve"],
+    "hakosem-rice-browned-onion-chickpeas": ["vegetarian", "vegan", "pareve"],
+    "fried-panko-cauliflower": ["vegetarian", "vegan", "pareve"],
+    "roasted-miso-sesame-eggplant": ["vegetarian", "dairy"],
+    "red-lentil-nachos": ["vegetarian", "vegan", "pareve"],
+    "chao-chao-tofu-stir-fry": ["vegetarian", "pareve"],
+    "orna-and-ella-sweet-potato-latkes": ["vegetarian", "dairy"],
+    "crispy-baked-tofu-crunch": ["vegetarian", "vegan", "pareve"],
+    "caramelized-oven-cabbage": ["vegetarian", "vegan", "pareve"],
+    "crispy-roasted-potatoes": ["vegetarian", "vegan", "pareve"],
+    "vegetable-fritters-yogurt-sauce": ["vegetarian", "dairy"],
+    "rottem-antipasti-preserved-lemon": ["meat"],
+    "rottem-green-beans-parmesan": ["vegetarian", "dairy", "low-carb"],
+    // dressings
+    "coriander-lemon-vinaigrette": ["vegetarian", "pareve", "low-carb"],
+    "coriander-soy-ginger-vinaigrette": ["vegetarian", "pareve"],
+    "notebook-coriander-soy-dressing": ["vegetarian", "pareve"],
+    "japanese-sesame-dressing": ["vegetarian", "pareve"],
+    "tarragon-vinaigrette": ["vegetarian", "pareve"],
+    "green-tahini-dressing": ["vegetarian", "pareve"],
+    "peanut-butter-coconut-dressing": ["vegetarian", "pareve"],
+    "gal-zahavi-peanut-salad-dressing": ["vegetarian", "vegan", "pareve", "low-carb"],
+    "rottem-avocado-yogurt-dressing": ["vegetarian", "dairy", "low-carb"],
+    // soups
+    "french-onion-soup": ["vegetarian", "dairy"],
+    "chicken-soup-matzo-balls": ["meat"],
+    "moroccan-harira-soup": ["meat"],
+    "roasted-tomato-soup-gnocchi": ["vegetarian", "dairy"],
+    "shortcut-semolina-kubbeh-pumpkin-soup": ["meat"],
+    "avi-levy-white-bean-soup": ["vegetarian", "vegan", "pareve"],
+    // stews
+    "butter-chicken": ["meat", "dairy", "low-carb"],
+    "macaroni-cholent": ["meat"],
+    "miso-salmon": ["meat"],
+    "bonito-sashimi-strawberry-gazpacho": ["meat"],
+    "asian-fish-cakes-coconut-cream": ["meat"],
+    "moussaka-from-melinda": ["meat", "dairy"],
+    "spicy-chicken-noodles": ["meat"],
+    "braised-chicken-tomatoes-olives-capers": ["meat", "low-carb"],
+    "spicy-thai-beef-meatballs": ["meat"],
+    "chicken-veggie-cashew-stir-fry": ["meat"],
+    "bun-cha-vietnamese-grilled-turkey": ["meat"],
+    "sweet-spicy-wok-beef": ["meat"],
+    "fried-beef-patties": ["meat"],
+    "grandma-lucy-kubbeh-nabulsiyeh": ["meat"],
+    "oven-chicken-silan-tomatoes-onion": ["meat"],
+    "double-coated-crispy-chicken": ["meat"],
+    "baked-rice-paper-chicken-eggrolls": ["meat"],
+    "doritos-crispy-chicken": ["meat"],
+    "loaf-pan-chicken-shawarma": ["meat"],
+    "apricot-jam-chicken-potatoes": ["meat"],
+    "thai-curry-chicken-thighs": ["meat"],
+    "stuffed-onions-rice-beef": ["meat"],
+    "tbit": ["meat"],
+    "baked-chicken-drumsticks-cabbage": ["meat"],
+    "baked-chicken-rice-fresh-herbs": ["meat"],
+    "kubbeh-matfuniya-semolina": ["meat"],
+    "cast-iron-lemon-herb-chicken": ["meat", "low-carb"],
+    "one-pot-rice-ground-beef": ["meat"],
+    "honey-mustard-chicken-potatoes": ["meat"],
+    "stuffed-cabbage-beef-rice": ["meat"],
+    "grandpa-yaakov-shufleur-chicken-cauliflower": ["meat"],
+    "homemade-doner-shawarma": ["meat", "low-carb"],
+    "yossi-shitrit-stuffed-pumpkin": ["meat"],
+    "grilled-chicken-quarters-potatoes": ["meat"],
+    "clementine-popcorn-chicken": ["meat"],
+    "sweet-and-sour-chicken-wings": ["meat"],
+    "pan-fried-steamed-dumplings-tomato-dip": ["meat"],
+    "oven-doner-kebab-yogurt": ["meat", "dairy", "low-carb"],
+    "herzl-16-chicken-wings": ["meat"],
+    "soft-meatballs-tomato-sauce": ["meat"],
+    "kubbeh-patata-beef-filling": ["meat"],
+    // pastries
+    "rich-yeast-dough": ["vegetarian", "dairy"],
+    "chocolate-rugelach": ["vegetarian", "dairy"],
+    "brown-sugar-cinnamon-babka": ["vegetarian", "dairy"],
+    "yeast-cheese-pastries": ["vegetarian", "dairy"],
+    "yair-savory-kaak": ["vegetarian", "vegan", "pareve"],
+    "onion-quiche-pie": ["vegetarian", "dairy"],
+    "cheese-tomato-lasagna": ["vegetarian", "dairy"],
+    "sweet-potato-shortcrust-quiche": ["vegetarian", "dairy"],
+    "cast-iron-meat-stuffed-bread": ["meat"],
+    "greek-phyllo-cheese-burekas": ["vegetarian", "dairy"],
+    "twelve-gods-feta-phyllo-pastry": ["vegetarian", "dairy"],
+    "phyllo-baskets-sweet-potato-royale": ["vegetarian", "dairy"],
+    "cheese-stuffed-kalsones": ["vegetarian", "dairy"],
+    "phyllo-leek-spinach-cheese-pie": ["vegetarian", "dairy"],
+    "phyllo-burekas-cheese-sun-dried-tomatoes": ["vegetarian", "dairy"],
+    "cheese-or-mushroom-spinach-boyos": ["vegetarian", "dairy"],
+    "pasta-tomato-peach-cream": ["vegetarian", "vegan", "pareve"],
+    "chicago-deep-dish-pizza": ["meat", "dairy"],
+    "urfali-lahmacun": ["meat"],
+    "yeast-cheese-roses": ["vegetarian", "dairy"],
+    "whole-spelt-pitas": ["vegetarian", "vegan", "pareve"],
+    "savory-cheese-hamantaschen": ["vegetarian", "dairy"],
+    "shabbat-thin-dough-burekas": ["vegetarian", "dairy"],
+    "garlic-cheese-pull-apart-bread": ["vegetarian", "dairy"],
+    "upside-down-leek-puff-pastry-tart": ["vegetarian", "dairy"],
+    "upside-down-pear-goat-cheese-pastry": ["vegetarian", "dairy"],
+    // desserts
+    "orange-coconut-cake": ["vegetarian", "pareve"],
+    "poppy-walnut-passover-cake": ["vegetarian", "pareve"],
+    "apricot-yogurt-cake": ["vegetarian", "dairy"],
+    "vanilla-layer-cake-base": ["vegetarian", "dairy"],
+    "coffee-cocoa-coconut-marble-cake": ["vegetarian", "dairy"],
+    "cinnamon-cream-cheese-bundt": ["vegetarian", "dairy"],
+    "plum-lime-polenta-cake": ["vegetarian", "dairy"],
+    "banana-chocolate-marble-cake": ["vegetarian", "dairy"],
+    "orange-almond-semolina-cake": ["vegetarian", "pareve"],
+    "blueberry-lemon-streusel-muffins": ["vegetarian", "dairy"],
+    "mascarpone-caramel-apple-cake": ["vegetarian", "dairy"],
+    "ricotta-caramelized-apple-cake": ["vegetarian", "dairy"],
+    "strawberry-white-chocolate-biscuit-cake": ["vegetarian", "dairy"],
+    "nuf-chocolate-brownies": ["vegetarian", "dairy"],
+    "pareve-chocolate-chip-loaf": ["vegetarian", "pareve"],
+    "plum-crumb-pie": ["vegetarian", "dairy"],
+    "salted-honey-tart": ["vegetarian", "dairy"],
+    "strawberry-vanilla-cream-tart": ["vegetarian", "dairy"],
+    "upside-down-pecan-pie-cake": ["vegetarian", "dairy"],
+    "nitza-pecan-cookies": ["vegetarian", "dairy"],
+    "flourless-nougatine-cookies": ["vegetarian", "dairy"],
+    "chocolate-brownie-cookies": ["vegetarian", "dairy"],
+    "pistachio-jam-meringue-bars": ["vegetarian", "dairy"],
+    "feuilletine-crunch-rolls": ["vegetarian", "dairy"],
+    "tahini-maple-pecan-cookies": ["vegetarian", "vegan", "pareve"],
+    "strawberry-jelly-cake": ["vegetarian", "dairy"],
+    "strawberry-fraisier-cake": ["dairy"],
+    "chocolate-mousse-brownie-cake": ["vegetarian", "dairy"],
+    "white-sangria-soda-fruit": ["vegetarian", "vegan", "pareve"],
+    "white-sangria-apples-cinnamon": ["vegetarian", "vegan", "pareve"],
+    "white-chocolate-cheesecake": ["vegetarian", "dairy"],
+  };
+  var DIET_FILTERS = [
+    { id: "gluten-free", label: "ללא גלוטן", en: "gluten free" },
+    { id: "vegetarian", label: "צמחוני" },
+    { id: "vegan", label: "טבעוני" },
+    { id: "low-carb", label: "דל פחמימות" },
+    { id: "dairy", label: "חלבי" },
+    { id: "meat", label: "בשרי" },
+    { id: "pareve", label: "פרווה" }
+  ];
+  function hasDietTag(recipe, tag) {
+    if (tag === "gluten-free") return hasGlutenFreeTag(recipe);
+    const tags = DIET_TAGS[recipe.id];
+    return !!tags && tags.indexOf(tag) !== -1;
+  }
+  function recipeDietTags(recipe) {
+    const tags = [];
+    if (hasGlutenFreeTag(recipe)) tags.push("gluten-free");
+    (DIET_TAGS[recipe.id] || []).forEach((tag) => tags.push(tag));
+    return tags;
+  }
+  function matchesDietFilters(recipe, selected) {
+    if (!selected || selected.length === 0) return true;
+    return selected.every((tag) => hasDietTag(recipe, tag));
+  }
   Object.assign(EINAV_BOOK_RECIPES.find((recipe) => recipe.id === "baked-chicken-rice-fresh-herbs"), {
     photo: "./assets/baked-chicken-rice-fresh-herbs-ai-2026-12-26.webp",
     alt: "איור להמחשה: עוף ואורז בתנור עם עשבי תיבול",
@@ -16172,15 +16371,20 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     licenseUrl: undefined,
   });
   function GlutenFreeRecipeLabel({ recipe }) {
-    if (!hasGlutenFreeTag(recipe)) return null;
+    const tags = recipeDietTags(recipe);
+    if (tags.length === 0) return null;
+    const glutenFree = tags.indexOf("gluten-free") !== -1;
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "rcp-dietary-label", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("p", { className: "rcp-dietary-badge", children: [
-        "ללא גלוטן",
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { "aria-hidden": "true", children: "·" }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { lang: "en", dir: "ltr", children: "gluten free" })
-      ] }),
-      recipe.id === "moroccan-harira-soup" && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "rcp-dietary-note", children: "להכנה ללא גלוטן: השתמשו בקורנפלור במקום בקמח חיטה." }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "rcp-dietary-note", children: "בהכנה לצליאק, בדקו את סימון המוצרים והימנעו ממגע עם גלוטן." })
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "rcp-dietary-badges", children: tags.map((tag) => {
+        const option = DIET_FILTERS.find((f) => f.id === tag);
+        return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "rcp-dietary-badge", children: option.en ? [
+          option.label,
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { "aria-hidden": "true", children: "·" }),
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { lang: "en", dir: "ltr", children: option.en })
+        ] : option.label }, tag);
+      }) }),
+      glutenFree && recipe.id === "moroccan-harira-soup" && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "rcp-dietary-note", children: "להכנה ללא גלוטן: השתמשו בקורנפלור במקום בקמח חיטה." }),
+      glutenFree && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "rcp-dietary-note", children: "בהכנה לצליאק, בדקו את סימון המוצרים והימנעו ממגע עם גלוטן." })
     ] });
   }
   Object.assign(EINAV_BOOK_RECIPES.find((recipe) => recipe.id === "homemade-labneh-gil-sour-cream"), {
@@ -16201,10 +16405,28 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var LISTED_RECIPES = RECIPES
     .filter((r) => !UNLISTED_RECIPE_IDS.has(r.id))
     .sort((a, b) => RECIPE_TITLE_ORDER.compare(a.title, b.title));
-  function RecipeSearch({ query, setQuery, placeholder, label, glutenFreeOnly, onToggleGlutenFree, retainFocusOnClear = false }) {
+  function RecipeSearch({ query, setQuery, placeholder, label, filters, onToggleFilter, onClearFilters, retainFocusOnClear = false }) {
     const inputRef = (0, import_react12.useRef)(null);
+    const wrapRef = (0, import_react12.useRef)(null);
+    const [filterOpen, setFilterOpen] = (0, import_react12.useState)(false);
     const trimmed = query.trim();
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "rcp-search-wrap", role: "search", children: [
+    const activeCount = filters.length;
+    (0, import_react12.useEffect)(() => {
+      if (!filterOpen) return;
+      const onPointerDown = (event) => {
+        if (wrapRef.current && !wrapRef.current.contains(event.target)) setFilterOpen(false);
+      };
+      const onKeyDown = (event) => {
+        if (event.key === "Escape") setFilterOpen(false);
+      };
+      document.addEventListener("pointerdown", onPointerDown);
+      document.addEventListener("keydown", onKeyDown);
+      return () => {
+        document.removeEventListener("pointerdown", onPointerDown);
+        document.removeEventListener("keydown", onKeyDown);
+      };
+    }, [filterOpen]);
+    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "rcp-search-wrap", role: "search", ref: wrapRef, children: [
       /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("svg", { className: "rcp-search-icon", width: "18", height: "18", viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", children: [
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("circle", { cx: "11", cy: "11", r: "7" }),
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "m20 20-3.5-3.5" })
@@ -16214,9 +16436,24 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         setQuery("");
         if (retainFocusOnClear) inputRef.current?.focus();
       }, "aria-label": "נקה חיפוש", children: "\xD7" }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("button", { type: "button", className: "rcp-dietary-toggle", "aria-pressed": glutenFreeOnly, onClick: onToggleGlutenFree, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "rcp-dietary-toggle-mark", "aria-hidden": "true", children: glutenFreeOnly ? "✓" : "" }),
-        "ללא גלוטן"
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("button", { type: "button", className: "rcp-filter-toggle", "aria-expanded": filterOpen, "aria-haspopup": "true", "aria-controls": "rcp-filter-panel", "aria-label": activeCount > 0 ? `סינון לפי תזונה, ${activeCount} פעילים` : "סינון לפי תזונה", onClick: () => setFilterOpen((open) => !open), children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("svg", { className: "rcp-filter-icon", width: "17", height: "17", viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M4 6h16" }),
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M7 12h10" }),
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M10 18h4" })
+        ] }),
+        activeCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "rcp-filter-count", children: activeCount })
+      ] }),
+      filterOpen && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "rcp-filter-panel", id: "rcp-filter-panel", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "rcp-filter-title", children: "סינון לפי תזונה" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "rcp-filter-options", children: DIET_FILTERS.map((option) => {
+          const active = filters.indexOf(option.id) !== -1;
+          return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("button", { type: "button", className: active ? "rcp-filter-option is-active" : "rcp-filter-option", "aria-pressed": active, onClick: () => onToggleFilter(option.id), children: [
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "rcp-filter-mark", "aria-hidden": "true", children: active ? "✓" : "" }),
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { children: option.label })
+          ] }, option.id);
+        }) }),
+        activeCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { type: "button", className: "rcp-filter-clear", onClick: onClearFilters, children: "ניקוי הסינון" })
       ] })
     ] });
   }
@@ -16231,26 +16468,35 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     licenseText: undefined,
     licenseUrl: undefined,
   });
+  var EMPTY_SEARCH = { query: "", filters: [] };
   function useRecipeSearch() {
     const { key } = useLocation();
-    const { query, tagSelected } = recipeSearchByEntry.get(key) ?? { query: "", tagSelected: false };
     const [, refresh] = (0, import_react12.useState)(0);
-    const save = (nextQuery, nextTagSelected) => {
+    const save = (nextQuery, nextFilters) => {
       if (!recipeSearchByEntry.has(key) && recipeSearchByEntry.size >= 100) {
         recipeSearchByEntry.delete(recipeSearchByEntry.keys().next().value);
       }
-      recipeSearchByEntry.set(key, { query: nextQuery, tagSelected: nextTagSelected });
+      recipeSearchByEntry.set(key, { query: nextQuery, filters: nextFilters });
       refresh((n) => n + 1);
     };
-    const { text, hasGlutenFreeTerm } = parseRecipeSearch(query);
-    const glutenFreeOnly = tagSelected || hasGlutenFreeTerm;
-    const searchProps = {
-      query,
-      setQuery: (nextQuery) => save(nextQuery, tagSelected),
-      glutenFreeOnly,
-      onToggleGlutenFree: () => save(hasGlutenFreeTerm ? text : query, !glutenFreeOnly)
+    const stored = recipeSearchByEntry.get(key) || EMPTY_SEARCH;
+    const { text, hasGlutenFreeTerm } = parseRecipeSearch(stored.query);
+    const filters = (0, import_react12.useMemo)(() => hasGlutenFreeTerm && stored.filters.indexOf("gluten-free") === -1 ? [...stored.filters, "gluten-free"] : stored.filters, [hasGlutenFreeTerm, stored.filters]);
+    const updateFilter = (tag) => {
+      const current = recipeSearchByEntry.get(key) || EMPTY_SEARCH;
+      const currentTerm = parseRecipeSearch(current.query);
+      const base = currentTerm.hasGlutenFreeTerm && current.filters.indexOf("gluten-free") === -1 ? [...current.filters, "gluten-free"] : current.filters;
+      const next = base.indexOf(tag) === -1 ? [...base, tag] : base.filter((t) => t !== tag);
+      save(currentTerm.hasGlutenFreeTerm ? currentTerm.text : current.query, next);
     };
-    return { searchProps, text, glutenFreeOnly, searching: !!text || glutenFreeOnly };
+    const searchProps = {
+      query: stored.query,
+      setQuery: (nextQuery) => save(nextQuery, stored.filters),
+      filters,
+      onToggleFilter: updateFilter,
+      onClearFilters: () => save(hasGlutenFreeTerm ? text : stored.query, [])
+    };
+    return { searchProps, text, filters, searching: !!text || filters.length > 0 };
   }
   function CategoryTiles({ categories, label, subcategories = false }) {
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("nav", { className: subcategories ? "rcp-grid rcp-subcategory-grid" : "rcp-grid", "aria-label": label, children: categories.map((c) => {
@@ -16265,8 +16511,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     }) });
   }
   function Home() {
-    const { searchProps, text, glutenFreeOnly, searching } = useRecipeSearch();
-    const results = (0, import_react12.useMemo)(() => searching ? filterRecipes(LISTED_RECIPES, text, glutenFreeOnly) : [], [searching, text, glutenFreeOnly]);
+    const { searchProps, text, filters, searching } = useRecipeSearch();
+    const results = (0, import_react12.useMemo)(() => searching ? filterRecipes(LISTED_RECIPES, text, filters) : [], [searching, text, filters]);
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(cu, { className: searching ? "rcp-home is-searching" : "rcp-home", children: [
       /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(RecipeSearch, { ...searchProps, placeholder: "חיפוש מתכון או מרכיב…", label: "חיפוש מתכונים" }),
       !searching ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(CategoryTiles, { categories: HOME_CATEGORIES, label: "קטגוריות" }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("section", { className: "rcp-search-results", "aria-live": "polite", children: [
@@ -16297,10 +16543,10 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     ] });
   }
   function Category({ id: id2 }) {
-    const { searchProps, text, glutenFreeOnly, searching } = useRecipeSearch();
+    const { searchProps, text, filters, searching } = useRecipeSearch();
     const cat = CATEGORIES.find((c) => c.id === id2);
     const items = LISTED_RECIPES.filter((r) => r.category === id2);
-    const results = searching ? filterRecipes(items, text, glutenFreeOnly) : items;
+    const results = searching ? filterRecipes(items, text, filters) : items;
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(cu, { className: `rcp-category rcp-cat-${id2}`, children: [
       /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(CategoryBack, { parent: cat.parent }),
       /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Fo, { title: cat.name, fact: items.length === 0 ? "\u05D0\u05D9\u05DF \u05E2\u05D3\u05D9\u05D9\u05DF \u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD" : `${items.length} ${items.length === 1 ? "\u05DE\u05EA\u05DB\u05D5\u05DF" : "\u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD"}` }),
