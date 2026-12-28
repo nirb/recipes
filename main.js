@@ -16418,6 +16418,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   function RecipeSearch({ query, setQuery, placeholder, label, filters, onToggleFilter, onClearFilters, retainFocusOnClear = false }) {
     const inputRef = (0, import_react12.useRef)(null);
     const wrapRef = (0, import_react12.useRef)(null);
+    const toggleRef = (0, import_react12.useRef)(null);
     const [filterOpen, setFilterOpen] = (0, import_react12.useState)(false);
     const trimmed = query.trim();
     const activeCount = filters.length;
@@ -16441,12 +16442,15 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("circle", { cx: "11", cy: "11", r: "7" }),
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "m20 20-3.5-3.5" })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("input", { type: "search", className: "rcp-search-input", ref: inputRef, value: query, onChange: (e2) => setQuery(e2.target.value), placeholder, "aria-label": label }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("input", { type: "search", className: "rcp-search-input", ref: inputRef, value: query, onChange: (e2) => {
+        if (filterOpen) setFilterOpen(false);
+        setQuery(e2.target.value);
+      }, placeholder, "aria-label": label }),
       trimmed && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { type: "button", className: "rcp-search-clear", onClick: () => {
         setQuery("");
         if (retainFocusOnClear) inputRef.current?.focus();
       }, "aria-label": "נקה חיפוש", children: "\xD7" }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("button", { type: "button", className: "rcp-filter-toggle", "aria-expanded": filterOpen, "aria-haspopup": "true", "aria-controls": "rcp-filter-panel", "aria-label": activeCount > 0 ? `סינון לפי תזונה, ${activeCount} פעילים` : "סינון לפי תזונה", onClick: () => setFilterOpen((open) => !open), children: [
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("button", { type: "button", className: "rcp-filter-toggle", ref: toggleRef, "aria-expanded": filterOpen, "aria-haspopup": "true", "aria-controls": "rcp-filter-panel", "aria-label": activeCount > 0 ? `סינון לפי תזונה, ${activeCount} פעילים` : "סינון לפי תזונה", onClick: () => setFilterOpen((open) => !open), children: [
         /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("svg", { className: "rcp-filter-icon", width: "17", height: "17", viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", children: [
           /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M4 6h16" }),
           /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M7 12h10" }),
@@ -16458,12 +16462,19 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "rcp-filter-title", children: "סינון לפי תזונה" }),
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "rcp-filter-options", children: DIET_FILTERS.map((option) => {
           const active = filters.indexOf(option.id) !== -1;
-          return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("button", { type: "button", className: active ? "rcp-filter-option is-active" : "rcp-filter-option", "aria-pressed": active, onClick: () => onToggleFilter(option.id), children: [
+          return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("button", { type: "button", className: active ? "rcp-filter-option is-active" : "rcp-filter-option", "aria-pressed": active, onClick: () => {
+              onToggleFilter(option.id);
+              setFilterOpen(false);
+              toggleRef.current?.focus({ preventScroll: true });
+            }, children: [
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "rcp-filter-mark", "aria-hidden": "true", children: active ? "✓" : "" }),
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { children: option.label })
           ] }, option.id);
         }) }),
-        activeCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { type: "button", className: "rcp-filter-clear", onClick: onClearFilters, children: "ניקוי הסינון" })
+        activeCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { type: "button", className: "rcp-filter-clear", onClick: () => {
+            onClearFilters();
+            setFilterOpen(false);
+          }, children: "ניקוי הסינון" })
       ] })
     ] });
   }
