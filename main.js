@@ -16096,9 +16096,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     ],
     "sourceText": "נופר זוהר, בהשראת אייל שני · הריל באינסטגרם",
     "sourceUrl": "https://www.instagram.com/nofar_zohar/reel/DhcOraLOGK5/",
-    "photo": "./assets/recipe-photo-pending.svg",
-    "alt": "תמונה זמנית, לא צילום של המנה",
-    "credit": "תמונה זמנית, לא צילום של המנה"
+    "photo": "./assets/kohlrabi-diamonds-butter-ai-2026-12-28.webp",
+    "alt": "איור להמחשה: יהלומי קולורבי בחמאה",
+    "credit": "תמונה להמחשה שנוצרה ב-AI"
   };
   INTERACTIVE_RECIPES.push(KOHLRABI_DIAMONDS_BUTTER);
   RECIPES.push(KOHLRABI_DIAMONDS_BUTTER);
