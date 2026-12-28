@@ -16069,6 +16069,39 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   };
   INTERACTIVE_RECIPES.push(CAULIFLOWER_FRITTERS_PARSLEY_MINT);
   RECIPES.push(CAULIFLOWER_FRITTERS_PARSLEY_MINT);
+  var KOHLRABI_DIAMONDS_BUTTER = {
+    "id": "kohlrabi-diamonds-butter",
+    "category": "sides",
+    "title": "יהלומי קולורבי בחמאה",
+    "ingredients": [
+      {
+        "label": "מצרכים",
+        "items": [
+          "1 ק\"ג קולורבי קטן",
+          "4 עלי מרווה יבשה (של הרי ירושלים)",
+          "4 כפות מלח ים אטלנטי",
+          "4 כפות שמן זית",
+          "2 כוסות מים",
+          "50 גרם חמאה",
+          "להגשה: פרמז'ן מגורד"
+        ]
+      }
+    ],
+    "steps": [
+      "חוצים את הקולורבי ל-4, מגלפים ומקלפים את הפאות לצורת יהלומים קטנים.",
+      "מעבירים את יהלומי הקולורבי לסיר, מוסיפים את עלי המרווה, המלח, שמן הזית והמים ומביאים לרתיחה.",
+      "מבשלים על אש נמוכה עד ריכוך הקולורבי. חשוב שהיהלומים לא יתפרקו אלא יישארו נגיסים.",
+      "בתום הבישול מעבירים את היהלומים למחבת רחבה, בלי המרווה. מוסיפים 6 כפות מנוזל הבישול ואת החמאה על אש גבוהה, ומחברים בין החמאה למים עד שנוצרת אמולסיה.",
+      "מגישים עם פרמז'ן מגורד בנדיבות מעל."
+    ],
+    "sourceText": "נופר זוהר, בהשראת אייל שני · הריל באינסטגרם",
+    "sourceUrl": "https://www.instagram.com/nofar_zohar/reel/DhcOraLOGK5/",
+    "photo": "./assets/recipe-photo-pending.svg",
+    "alt": "תמונה זמנית, לא צילום של המנה",
+    "credit": "תמונה זמנית, לא צילום של המנה"
+  };
+  INTERACTIVE_RECIPES.push(KOHLRABI_DIAMONDS_BUTTER);
+  RECIPES.push(KOHLRABI_DIAMONDS_BUTTER);
   Object.assign(EINAV_BOOK_RECIPES.find((recipe) => recipe.id === "clementine-popcorn-chicken"), {
     photo: "./assets/clementine-popcorn-chicken-ai-2026-12-26.webp",
     alt: "איור להמחשה: פופקורן עוף ברוטב קלמנטינות",
@@ -16144,6 +16177,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "crispy-roasted-potatoes",
     "ginger-sesame-pickled-vegetables",
     "hakosem-rice-browned-onion-chickpeas",
+    "kohlrabi-diamonds-butter",
     "mango-salsa",
     "oven-corn-ribs",
     "potato-gratin",
@@ -16224,6 +16258,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "orna-and-ella-sweet-potato-latkes": ["vegetarian", "dairy"],
     "crispy-baked-tofu-crunch": ["vegetarian", "vegan", "pareve"],
     "caramelized-oven-cabbage": ["vegetarian", "vegan", "pareve"],
+    "kohlrabi-diamonds-butter": ["vegetarian", "dairy"],
     "crispy-roasted-potatoes": ["vegetarian", "vegan", "pareve"],
     "vegetable-fritters-yogurt-sauce": ["vegetarian", "dairy"],
     "rottem-antipasti-preserved-lemon": ["meat"],
