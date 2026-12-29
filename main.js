@@ -16624,6 +16624,179 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     licenseText: undefined,
     licenseUrl: undefined,
   });
+  // Einav's AI illustrations (29.12.2026): image-only replacements, 19 recipes.
+  // Photo, alt and credit change; recipe text, sources and other fields stay as they are.
+  Object.assign(RECIPES.find((recipe) => recipe.id === "chao-chao-tofu-stir-fry"), {
+    photo: "./assets/chao-chao-tofu-stir-fry-ai-2026-12-29.webp",
+    alt: "איור להמחשה: מוקפץ צ׳או צ׳או עם טופו",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
+  Object.assign(RECIPES.find((recipe) => recipe.id === "caramelized-oven-cabbage"), {
+    photo: "./assets/caramelized-oven-cabbage-ai-2026-12-29.webp",
+    alt: "איור להמחשה: כרוב שחום בתנור",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
+  Object.assign(RECIPES.find((recipe) => recipe.id === "roasted-miso-sesame-eggplant"), {
+    photo: "./assets/roasted-miso-sesame-eggplant-ai-2026-12-29.webp",
+    alt: "איור להמחשה: חציל צלוי במיסו ושומשום",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
+  Object.assign(RECIPES.find((recipe) => recipe.id === "vegetable-fritters-yogurt-sauce"), {
+    photo: "./assets/vegetable-fritters-yogurt-sauce-ai-2026-12-29.webp",
+    alt: "איור להמחשה: לביבות ירק עם רוטב יוגורט",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
+  Object.assign(RECIPES.find((recipe) => recipe.id === "orna-and-ella-sweet-potato-latkes"), {
+    photo: "./assets/orna-and-ella-sweet-potato-latkes-ai-2026-12-29.webp",
+    alt: "איור להמחשה: לביבות הבטטה של אורנה ואלה",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
+  Object.assign(RECIPES.find((recipe) => recipe.id === "crispy-roasted-potatoes"), {
+    photo: "./assets/crispy-roasted-potatoes-ai-2026-12-29.webp",
+    alt: "איור להמחשה: תפוחי אדמה צלויים ופריכים",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
+  Object.assign(RECIPES.find((recipe) => recipe.id === "shabbat-thin-dough-burekas"), {
+    photo: "./assets/shabbat-thin-dough-burekas-ai-2026-12-29.webp",
+    alt: "איור להמחשה: בורקס לשבת מבצק דק",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
+  Object.assign(RECIPES.find((recipe) => recipe.id === "urfali-lahmacun"), {
+    photo: "./assets/urfali-lahmacun-ai-2026-12-29.webp",
+    alt: "איור להמחשה: לחמה בעג׳ין אורפלי",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
+  Object.assign(RECIPES.find((recipe) => recipe.id === "savory-cheese-hamantaschen"), {
+    photo: "./assets/savory-cheese-hamantaschen-ai-2026-12-29.webp",
+    alt: "איור להמחשה: אוזני המן מלוחות במילוי גבינות",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
+  Object.assign(RECIPES.find((recipe) => recipe.id === "cheese-or-mushroom-spinach-boyos"), {
+    photo: "./assets/cheese-or-mushroom-spinach-boyos-ai-2026-12-29.webp",
+    alt: "איור להמחשה: בויוס גבינות או פטריות ותרד",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
+  Object.assign(RECIPES.find((recipe) => recipe.id === "phyllo-baskets-sweet-potato-royale"), {
+    photo: "./assets/phyllo-baskets-sweet-potato-royale-ai-2026-12-29.webp",
+    alt: "איור להמחשה: סלסלות פילו במילוי בטטה ורויאל",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
+  Object.assign(RECIPES.find((recipe) => recipe.id === "garlic-cheese-pull-apart-bread"), {
+    photo: "./assets/garlic-cheese-pull-apart-bread-ai-2026-12-29.webp",
+    alt: "איור להמחשה: לחם תלישה בשום וגבינה",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
+  Object.assign(RECIPES.find((recipe) => recipe.id === "whole-spelt-pitas"), {
+    photo: "./assets/whole-spelt-pitas-ai-2026-12-29.webp",
+    alt: "איור להמחשה: פיתות מקמח כוסמין מלא",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
+  Object.assign(RECIPES.find((recipe) => recipe.id === "upside-down-leek-puff-pastry-tart"), {
+    photo: "./assets/upside-down-leek-puff-pastry-tart-ai-2026-12-29.webp",
+    alt: "איור להמחשה: פשטידת כרישה הפוכה מבצק עלים",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
+  Object.assign(RECIPES.find((recipe) => recipe.id === "chocolate-rugelach"), {
+    photo: "./assets/chocolate-rugelach-ai-2026-12-29.webp",
+    alt: "איור להמחשה: רוגלך שוקולד מבצק שמרים עשיר",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
+  Object.assign(RECIPES.find((recipe) => recipe.id === "sweet-potato-shortcrust-quiche"), {
+    photo: "./assets/sweet-potato-shortcrust-quiche-ai-2026-12-29.webp",
+    alt: "איור להמחשה: פשטידת בטטה בבצק פריך",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
+  Object.assign(RECIPES.find((recipe) => recipe.id === "onion-quiche-pie"), {
+    photo: "./assets/onion-quiche-pie-ai-2026-12-29.webp",
+    alt: "איור להמחשה: פשטידת בצל",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
+  Object.assign(RECIPES.find((recipe) => recipe.id === "brown-sugar-cinnamon-babka"), {
+    photo: "./assets/brown-sugar-cinnamon-babka-ai-2026-12-29.webp",
+    alt: "איור להמחשה: קראנץ סוכר חום וקינמון",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
+  Object.assign(RECIPES.find((recipe) => recipe.id === "yeast-cheese-roses"), {
+    photo: "./assets/yeast-cheese-roses-ai-2026-12-29.webp",
+    alt: "איור להמחשה: שושני שמרים במילוי גבינות",
+    credit: "תמונה להמחשה שנוצרה ב-AI",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
   function RecipePage({ id: id2 }) {
     const r = LEGACY_RECIPES.find((x2) => x2.id === id2);
     const cat = CATEGORIES.find((c) => c.id === r.category);
