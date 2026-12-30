@@ -15707,13 +15707,15 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var RECIPES = [...LEGACY_RECIPES, ...INTERACTIVE_RECIPES];
   // Diet classifications are searchable like ingredients: a recipe's tags contribute their Hebrew labels to its search text.
   function dietSearchText(recipe) {
-    return recipeDietTags(recipe)
+    const tags = recipeDietTags(recipe);
+    const labels = tags
       .map((tag) => {
         const filter = DIET_FILTERS.find((item) => item.id === tag);
         return filter ? filter.label : "";
       })
-      .filter(Boolean)
-      .join(" ");
+      .filter(Boolean);
+    if (isNotKosherRecipe(recipe)) labels.push(NOT_KOSHER_DIET_LABEL.label);
+    return labels.join(" ");
   }
   function filterRecipes(recipes, query, dietFilters = []) {
     const tokens = query.toLowerCase().split(/\s+/).filter(Boolean);
@@ -16405,6 +16407,53 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     { id: "meat", label: "בשרי" },
     { id: "pareve", label: "פרווה" }
   ];
+  // Kashrut label. A recipe is not kosher when it mixes dairy and meat, or when its ingredients include
+  // something that is never kosher (pork, shellfish, non-kosher fish). Such a recipe shows one "לא כשר"
+  // badge in place of its חלבי / בשרי / פרווה badge; its other diet badges stay, and the diet tags
+  // themselves are untouched so filtering and search keep working on חלבי and בשרי.
+  var NOT_KOSHER_DIET_LABEL = { id: "not-kosher", label: "לא כשר" };
+  // Matched as whole words, so "מחזירים" is not pork and "כרישה" is not shark. Every entry here is an
+  // ingredient that is not kosher on its own, whatever the recipe's dairy/meat classification says.
+  var NOT_KOSHER_INGREDIENTS = [
+    "חזיר", "שומן חזיר", "לחי חזיר", "בטן חזיר", "בייקון", "פנצ׳טה", "פנצ'טה", "גואנצ׳לה", "גואנצ'לה",
+    "פרושוטו", "צ׳וריסו", "צ'וריסו", "רילט", "ג׳מון", "ג'מון",
+    "שרימפ", "שרימפס", "חסילון", "חסילונים", "סרטן", "סרטנים", "לובסטר", "קלמארי", "קלאמרי", "תמנון",
+    "אוקטופוס", "מולים", "צדפות", "צדפה", "אוסטרה", "אוסטרות", "סקוויד", "דיונון", "קונכייה", "פירות ים",
+    "מידיה", "גמבר", "פראון", "חדקן", "אנגווילה", "צלופח", "כריש", "שפמנון"
+  ];
+  var NOT_KOSHER_INGREDIENT_RE = new RegExp("(^|[^\\u0590-\\u05FF])(?:" + NOT_KOSHER_INGREDIENTS.join("|") + ")([^\\u0590-\\u05FF]|$)");
+  function recipeIngredientText(recipe) {
+    const parts = (recipe.ingredients || []).map((group) => `${group.label || ""} ${(group.items || []).join(" ")}`);
+    if (recipe.sideDish) parts.push(`${recipe.sideDish.title || ""} ${(recipe.sideDish.ingredients || []).join(" ")}`);
+    return parts.join(" ");
+  }
+  function hasNotKosherIngredient(recipe) {
+    return NOT_KOSHER_INGREDIENT_RE.test(recipeIngredientText(recipe));
+  }
+  function isNotKosherDiet(tags) {
+    return tags.indexOf("dairy") !== -1 && tags.indexOf("meat") !== -1;
+  }
+  function isNotKosherRecipe(recipe) {
+    return isNotKosherDiet(recipeDietTags(recipe)) || hasNotKosherIngredient(recipe);
+  }
+  function dietBadgeTags(recipe) {
+    const tags = recipeDietTags(recipe);
+    if (!isNotKosherRecipe(recipe)) return tags;
+    const shown = [];
+    let added = false;
+    tags.forEach((tag) => {
+      if (tag === "dairy" || tag === "meat" || tag === "pareve") {
+        if (!added) {
+          shown.push(NOT_KOSHER_DIET_LABEL.id);
+          added = true;
+        }
+        return;
+      }
+      shown.push(tag);
+    });
+    if (!added) shown.push(NOT_KOSHER_DIET_LABEL.id);
+    return shown;
+  }
   function hasDietTag(recipe, tag) {
     if (tag === "gluten-free") return hasGlutenFreeTag(recipe);
     const tags = DIET_TAGS[recipe.id];
@@ -16434,8 +16483,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     if (tags.length === 0) return null;
     const glutenFree = tags.indexOf("gluten-free") !== -1;
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "rcp-dietary-label", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "rcp-dietary-badges", children: tags.map((tag) => {
-        const option = DIET_FILTERS.find((f) => f.id === tag);
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "rcp-dietary-badges", children: dietBadgeTags(recipe).map((tag) => {
+        const option = tag === NOT_KOSHER_DIET_LABEL.id ? NOT_KOSHER_DIET_LABEL : DIET_FILTERS.find((f) => f.id === tag);
         return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "rcp-dietary-badge", children: option.en ? [
           option.label,
           /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { "aria-hidden": "true", children: "·" }),
