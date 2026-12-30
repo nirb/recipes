@@ -15693,6 +15693,16 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     licenseText: undefined,
     licenseUrl: undefined,
   });
+  // Nir's own photo of the wings served at Herzl 16, sent 2026-12-30.
+  Object.assign(EINAV_BOOK_RECIPES.find((recipe) => recipe.id === "herzl-16-chicken-wings"), {
+    photo: "./assets/herzl-16-chicken-wings-supplied-2026-12-30.webp",
+    alt: "תמונה להמחשה: כנפיים של הרצל 16",
+    credit: "תמונה להמחשה",
+    creditUrl: undefined,
+    creditTitle: undefined,
+    licenseText: undefined,
+    licenseUrl: undefined,
+  });
   var INTERACTIVE_RECIPES = [...BOOK_RECIPES, ...CAKE_RECIPES, ...EMBEDDED_RECIPES, ...EINAV_BOOK_RECIPES, ...ROTEM_AND_ELAD_RECIPES, ...AVI_LEVY_RECIPES];
   var RECIPES = [...LEGACY_RECIPES, ...INTERACTIVE_RECIPES];
   // Diet classifications are searchable like ingredients: a recipe's tags contribute their Hebrew labels to its search text.
