@@ -16144,6 +16144,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   });
   // Curated recipe metadata. Key by stable ID so title edits do not change dietary tags.
   var GLUTEN_FREE_RECIPE_IDS = new Set([
+    "rinat-zucchini-salad",
     // salads
     "avishag-raw-pumpkin-salad",
     "cabbage-celery-fennel",
@@ -16235,24 +16236,24 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "broccolini-caesar": ["meat", "dairy", "low-carb"],
     "rinat-zucchini-salad": ["vegetarian", "dairy", "low-carb"],
     "egg-salad": ["vegetarian", "pareve", "low-carb"],
-    "cherry-tomato-kalamata-pine-nuts": ["vegetarian", "pareve"],
+    "cherry-tomato-kalamata-pine-nuts": ["vegetarian", "pareve", "vegan"],
     "avishag-raw-pumpkin-salad": ["vegetarian", "vegan", "pareve"],
     "keren-agam-crispy-cabbage-noodles": ["vegetarian", "pareve"],
     "tomato-mozzarella-croutons-sundried-vinaigrette": ["vegetarian", "dairy"],
     "stracciatella-nectarine-spiced-nuts": ["vegetarian", "dairy"],
     "carrot-tahini-salad": ["vegetarian", "vegan", "pareve"],
-    "express-matbucha": ["meat"],
+    "express-matbucha": ["meat", "low-carb"],
     "green-salad-avocado-cashew": ["vegetarian", "vegan", "pareve", "low-carb"],
     "fresh-zaatar-spread": ["vegetarian", "vegan", "pareve", "low-carb"],
     "homemade-labneh-gil-sour-cream": ["vegetarian", "dairy", "low-carb"],
     "rottem-mexican-corn-salad": ["vegetarian", "vegan", "pareve"],
     "rottem-cucumber-sumac-mint": ["vegetarian", "vegan", "pareve", "low-carb"],
-    "rottem-beet-cucumber-salad": ["vegetarian", "vegan", "pareve"],
+    "rottem-beet-cucumber-salad": ["vegetarian", "vegan", "pareve", "low-carb"],
     "rottem-raw-cauliflower-salad": ["vegetarian", "vegan", "pareve"],
     "rottem-leek-sesame-salad": ["vegetarian", "vegan", "pareve", "low-carb"],
     "rottem-winter-quinoa-salad": ["vegetarian", "vegan", "pareve"],
     "rottem-seared-mushroom-salad": ["vegetarian", "vegan", "pareve"],
-    "rottem-oven-matbucha": ["vegetarian", "vegan", "pareve"],
+    "rottem-oven-matbucha": ["vegetarian", "vegan", "pareve", "low-carb"],
     "rottem-white-cabbage-salad": ["vegetarian", "vegan", "pareve"],
     "rottem-olivier-potato-salad": ["meat"],
     "rottem-keto-cabbage-salad": ["vegetarian", "vegan", "pareve", "low-carb"],
@@ -16270,23 +16271,23 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "fried-panko-cauliflower": ["vegetarian", "vegan", "pareve"],
     "roasted-miso-sesame-eggplant": ["vegetarian", "dairy"],
     "red-lentil-nachos": ["vegetarian", "vegan", "pareve"],
-    "chao-chao-tofu-stir-fry": ["vegetarian", "pareve"],
+    "chao-chao-tofu-stir-fry": ["vegetarian", "pareve", "vegan"],
     "orna-and-ella-sweet-potato-latkes": ["vegetarian", "dairy"],
-    "crispy-baked-tofu-crunch": ["vegetarian", "vegan", "pareve"],
+    "crispy-baked-tofu-crunch": ["vegetarian", "vegan", "pareve", "low-carb"],
     "caramelized-oven-cabbage": ["vegetarian", "vegan", "pareve"],
-    "kohlrabi-diamonds-butter": ["vegetarian", "dairy"],
+    "kohlrabi-diamonds-butter": ["vegetarian", "dairy", "low-carb"],
     "crispy-roasted-potatoes": ["vegetarian", "vegan", "pareve"],
     "vegetable-fritters-yogurt-sauce": ["vegetarian", "dairy"],
     "rottem-antipasti-preserved-lemon": ["meat"],
     "rottem-green-beans-parmesan": ["vegetarian", "dairy", "low-carb"],
     // dressings
     "coriander-lemon-vinaigrette": ["vegetarian", "pareve", "low-carb"],
-    "coriander-soy-ginger-vinaigrette": ["vegetarian", "pareve"],
+    "coriander-soy-ginger-vinaigrette": ["vegetarian", "pareve", "vegan"],
     "notebook-coriander-soy-dressing": ["vegetarian", "pareve"],
-    "japanese-sesame-dressing": ["vegetarian", "pareve"],
-    "tarragon-vinaigrette": ["vegetarian", "pareve"],
-    "green-tahini-dressing": ["vegetarian", "pareve"],
-    "peanut-butter-coconut-dressing": ["vegetarian", "pareve"],
+    "japanese-sesame-dressing": ["vegetarian", "pareve", "low-carb"],
+    "tarragon-vinaigrette": ["vegetarian", "pareve", "vegan"],
+    "green-tahini-dressing": ["vegetarian", "pareve", "vegan"],
+    "peanut-butter-coconut-dressing": ["vegetarian", "pareve", "vegan"],
     "gal-zahavi-peanut-salad-dressing": ["vegetarian", "vegan", "pareve", "low-carb"],
     "rottem-avocado-yogurt-dressing": ["vegetarian", "dairy", "low-carb"],
     // soups
@@ -16299,9 +16300,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     // stews
     "butter-chicken": ["meat", "dairy", "low-carb"],
     "macaroni-cholent": ["meat"],
-    "miso-salmon": ["meat"],
-    "bonito-sashimi-strawberry-gazpacho": ["meat"],
-    "asian-fish-cakes-coconut-cream": ["meat"],
+    "miso-salmon": ["meat", "fish"],
+    "bonito-sashimi-strawberry-gazpacho": ["meat", "fish"],
+    "asian-fish-cakes-coconut-cream": ["meat", "fish"],
     "moussaka-from-melinda": ["meat", "dairy"],
     "spicy-chicken-noodles": ["meat"],
     "braised-chicken-tomatoes-olives-capers": ["meat", "low-carb"],
@@ -16327,7 +16328,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "one-pot-rice-ground-beef": ["meat"],
     "honey-mustard-chicken-potatoes": ["meat"],
     "stuffed-cabbage-beef-rice": ["meat"],
-    "grandpa-yaakov-shufleur-chicken-cauliflower": ["meat"],
+    "grandpa-yaakov-shufleur-chicken-cauliflower": ["meat", "low-carb"],
     "homemade-doner-shawarma": ["meat", "low-carb"],
     "yossi-shitrit-stuffed-pumpkin": ["meat"],
     "grilled-chicken-quarters-potatoes": ["meat"],
@@ -16392,11 +16393,22 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "feuilletine-crunch-rolls": ["vegetarian", "dairy"],
     "tahini-maple-pecan-cookies": ["vegetarian", "vegan", "pareve"],
     "strawberry-jelly-cake": ["vegetarian", "dairy"],
-    "strawberry-fraisier-cake": ["dairy"],
+    "strawberry-fraisier-cake": ["vegetarian", "dairy"],
     "chocolate-mousse-brownie-cake": ["vegetarian", "dairy"],
     "white-sangria-soda-fruit": ["vegetarian", "vegan", "pareve"],
     "white-sangria-apples-cinnamon": ["vegetarian", "vegan", "pareve"],
     "white-chocolate-cheesecake": ["vegetarian", "dairy"],
+    // Added in the 30.12.2026 diet-tag audit (recipes that had no classification at all)
+    "crunchy-lettuce-japanese-dressing": ["vegetarian", "vegan", "pareve", "low-carb"],
+    "shorek-omansky-bougatsa": ["vegetarian", "dairy"],
+    "paul-hollywood-dried-fruit-scones": ["vegetarian", "dairy"],
+    "kitchen-by-the-sea-carrot-cake": ["vegetarian", "dairy"],
+    "danit-sofer-thick-chocolate-chip-cookies": ["vegetarian", "dairy"],
+    "haim-cohen-lemon-meringue-tart": ["vegetarian", "dairy"],
+    "cauliflower-fritters-parsley-mint": ["vegetarian", "pareve"],
+    "aussie-fitness-butter-chicken": ["meat", "dairy"],
+    "roasted-cauliflower-caesar": ["meat", "dairy", "low-carb"],
+    "mango-concentrate-salad-dressing": ["vegetarian", "vegan", "pareve"],
   };
   var DIET_FILTERS = [
     { id: "gluten-free", label: "ללא גלוטן", en: "gluten free" },
@@ -16405,6 +16417,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     { id: "low-carb", label: "דל פחמימות" },
     { id: "dairy", label: "חלבי" },
     { id: "meat", label: "בשרי" },
+    { id: "fish", label: "דגים" },
     { id: "pareve", label: "פרווה" }
   ];
   // Kashrut label. A recipe is not kosher when it mixes dairy and meat, or when its ingredients include
@@ -16438,10 +16451,13 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   }
   function dietBadgeTags(recipe) {
     const tags = recipeDietTags(recipe);
-    if (!isNotKosherRecipe(recipe)) return tags;
+    // A fish dish shows the דגים badge instead of בשרי. The meat tag itself stays, so the בשרי filter
+    // and search keep finding it.
+    const shownTags = tags.indexOf("fish") !== -1 ? tags.filter((tag) => tag !== "meat") : tags;
+    if (!isNotKosherRecipe(recipe)) return shownTags;
     const shown = [];
     let added = false;
-    tags.forEach((tag) => {
+    shownTags.forEach((tag) => {
       if (tag === "dairy" || tag === "meat" || tag === "pareve") {
         if (!added) {
           shown.push(NOT_KOSHER_DIET_LABEL.id);
