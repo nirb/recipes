@@ -16407,7 +16407,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "haim-cohen-lemon-meringue-tart": ["vegetarian", "dairy"],
     "cauliflower-fritters-parsley-mint": ["vegetarian", "pareve"],
     "aussie-fitness-butter-chicken": ["meat", "dairy"],
-    "roasted-cauliflower-caesar": ["meat", "dairy", "low-carb"],
+    "roasted-cauliflower-caesar": ["meat", "dairy", "fish", "low-carb"],
     "mango-concentrate-salad-dressing": ["vegetarian", "vegan", "pareve"],
   };
   var DIET_FILTERS = [
@@ -16444,6 +16444,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     return NOT_KOSHER_INGREDIENT_RE.test(recipeIngredientText(recipe));
   }
   function isNotKosherDiet(tags) {
+    // Fish is not meat for this rule: a fish dish with dairy is kosher, so only real meat with dairy counts.
+    if (tags.indexOf("fish") !== -1) return false;
     return tags.indexOf("dairy") !== -1 && tags.indexOf("meat") !== -1;
   }
   function isNotKosherRecipe(recipe) {
