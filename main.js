@@ -17059,13 +17059,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "sourceUrl": "https://www.tiktok.com/@dor_peleg/video/7673885216064245",
     "note": "טיפ מהמקור: מומלץ להקפיא את הבשר כ-30 דקות לפני הפריסה, כדי שהפריסה לפרוסות דקות תהיה קלה.",
     "dishPhoto": true,
-    "photo": "./assets/dor-peleg-bulgogi.jpg",
+    "photo": "./assets/dor-peleg-bulgogi-ai-2027-01-01.jpg",
     "alt": "צילום להמחשה: ברביקיו דרום קוריאני (בולגוגי)",
-    "credit": "צילום להמחשה · stu_spivack",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bulgogi_8.jpg",
-    "creditTitle": "Bulgogi 8.jpg",
-    "licenseText": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    "credit": "תמונה להמחשה שנוצרה ב-AI"
   };
   INTERACTIVE_RECIPES.push(DOR_PELEG_BULGOGI);
   RECIPES.push(DOR_PELEG_BULGOGI);
