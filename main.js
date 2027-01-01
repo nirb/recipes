@@ -15226,13 +15226,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   "sourceText": "מקור: טלי מ.",
   "sourceTextOnly": true,
   "dishPhoto": true,
-  "photo": "./assets/tali-m-chocolate-cake-wikimedia-2027-01-01.jpg",
-  "alt": "פרוסת עוגת שוקולד בציפוי שוקולד כהה",
-  "credit": "צילום: Ralph Daily, Wikimedia Commons",
-  "creditUrl": "https://commons.wikimedia.org/wiki/File:00_Chocolate_Cake.jpg",
-  "creditTitle": "התמונה בוויקישיתוף",
-  "licenseText": "CC BY 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  "photo": "./assets/tali-m-chocolate-cake-ai-2027-01-01.jpg",
+  "alt": "איור להמחשה: עוגת שוקולד עגולה בציפוי שוקולד",
+  "credit": "תמונה להמחשה שנוצרה ב-AI"
 });
   EMBEDDED_RECIPES.push({
   "id": "apple-tart",
