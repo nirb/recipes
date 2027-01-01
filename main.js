@@ -15945,12 +15945,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "sourceText": "מקור: עדישי, ליאורוש ולוקסי - מבשלים לכם ארוחה מפסקת, ערב כיפור ספטמבר 2020, עמ׳ 5",
     "sourceTextOnly": true,
     "dishPhoto": true,
-    "photo": "./assets/chocolate-yeast-cake.jpg",
-    "alt": "צילום להמחשה: פרוסות עוגת שמרים במילוי שוקולד",
-    "credit": "צילום להמחשה · Hanina, Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Chocolate_babka.jpg",
-    "creditTitle": "Chocolate babka.jpg",
-    "licenseText": "Public domain"
+    "photo": "./assets/chocolate-yeast-cake-ai-2027-01-01.jpg",
+    "alt": "איור להמחשה: עוגת שמרים עגולה במילוי שוקולד",
+    "credit": "תמונה להמחשה שנוצרה ב-AI"
   });
   EMBEDDED_RECIPES.push({
     "id": "butter-nut-crescent-cookies",
