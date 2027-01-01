@@ -15453,13 +15453,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   "sourceText": "מקור: מאסטר שף",
   "sourceTextOnly": true,
   "dishPhoto": true,
-  "photo": "./assets/prazeriti-wikimedia-2027-01-01.jpg",
-  "alt": "כיסי בצק מטוגנים עם אבקת סוכר",
-  "credit": "צילום: Luca Sartoni, Wikimedia Commons",
-  "creditUrl": "https://commons.wikimedia.org/wiki/File:Zeppole_stacked_on_a_plate.jpg",
-  "creditTitle": "התמונה בוויקישיתוף",
-  "licenseText": "CC BY-SA 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  "photo": "./assets/prazeriti-ai-2027-01-01.jpg",
+  "alt": "איור להמחשה: כיסי בצק מטוגנים ממולאים בקרם גבינה ואבקת סוכר",
+  "credit": "תמונה להמחשה שנוצרה ב-AI"
 });
   EMBEDDED_RECIPES.push({
   "id": "koral-chocolate-krantz",
