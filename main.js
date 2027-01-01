@@ -17114,7 +17114,12 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "scarpaccia-zucchini-bake": ["vegetarian", "vegan", "pareve"],
     "honey-chestnut-chicken-thighs": ["meat"],
     "cola-chicken": ["meat"],
-  };
+  
+    // recipes published 2027-01-01 (Nir's own)
+    "challah": ["vegetarian", "pareve"],
+    "chocolate-filling-yeast-cakes": ["vegetarian", "dairy"],
+    "rolled-cookies-from-whats-at-home": ["vegetarian", "dairy"],
+};
   var DIET_FILTERS = [
     { id: "gluten-free", label: "ללא גלוטן", en: "gluten free" },
     { id: "vegetarian", label: "צמחוני" },
