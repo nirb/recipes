@@ -16369,7 +16369,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   RECIPES.push(BLUEBERRY_MUFFINS);
   var YEAST_PASTRY_STRAWBERRY_CHEESE_CREAM = {
     "id": "yeast-pastry-strawberry-cheese-cream",
-    "category": "pastries",
+    "category": "desserts",
     "title": "\u05de\u05d0\u05e4\u05d4 \u05e9\u05de\u05e8\u05d9\u05dd \u05e2\u05dd \u05e7\u05e8\u05dd \u05e4\u05d8\u05d9\u05e1\u05d9\u05d9\u05e8-\u05d2\u05d1\u05d9\u05e0\u05d4, \u05ea\u05d5\u05ea\u05d9\u05dd \u05d5\u05e4\u05d9\u05e8\u05d5\u05e8\u05d9\u05dd",
     "ingredients": [
       {
