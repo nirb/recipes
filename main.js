@@ -15666,6 +15666,57 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     licenseText: undefined,
     licenseUrl: undefined,
   });
+  EMBEDDED_RECIPES.push({
+  "id": "cola-chicken",
+  "category": "stews",
+  "title": "עוף בקולה",
+  "ingredients": [
+    {
+      "label": "לתערובת התיבול",
+      "items": [
+        "3 כפות שמן זית",
+        "כף פפריקה מתוקה",
+        "2 שיני שום כתושות",
+        "כף דבש",
+        "2 כפות סויה",
+        "מלח",
+        "פלפל שחור"
+      ]
+    },
+    {
+      "label": "לתבנית",
+      "items": [
+        "תפוחי אדמה (הכמות לא צוינה במקור)",
+        "עוף (הכמות לא צוינה במקור)",
+        "בצל חתוך לפלחים (הכמות לא צוינה במקור)",
+        "שיני שום שלמות",
+        "פחית קולה"
+      ]
+    }
+  ],
+  "steps": [
+    "מחממים תנור ל-180 מעלות.",
+    "בקערה מערבבים 3 כפות שמן זית, כף פפריקה מתוקה, 2 שיני שום כתושות, כף דבש, 2 כפות סויה, מלח ופלפל שחור.",
+    "מרפדים תבנית בנייר אפייה.",
+    "שמים בתבנית תפוחי אדמה, עוף, בצל חתוך לפלחים ושיני שום שלמות.",
+    "יוצקים לתבנית את תערובת התיבול ומערבבים היטב.",
+    "משרים בתיבול 15 דקות לפחות (ואפשר גם יותר).",
+    "מוסיפים לתבנית פחית קולה ומערבבים היטב. מסדרים את העוף בתבנית כשצד העור כלפי מטה.",
+    "אופים חצי שעה.",
+    "הופכים את העוף כך שצד העור יהיה כלפי מעלה.",
+    "אופים כחצי שעה נוספת."
+  ],
+  "note": "המקור הוא צילום מסך של הודעת מתכון של תמרה אהרוני, וחלק משלבים 9 ו-10 מוסתר בו: ההפיכה ואפייה של כחצי שעה נוספת הן קריאה משוערת לפי החלק הגלוי, לא תמלול ודאי. הכמויות של העוף, הבצל ותפוחי האדמה וגודל התבנית לא צוינו.",
+  "sourceText": "מקור: מתכון של תמרה אהרוני (@tamara.aharoni)",
+  "dishPhoto": true,
+  "photo": "./assets/cola-chicken.jpg",
+  "alt": "צילום להמחשה: עוף בקולה עם תפוחי אדמה",
+  "credit": "צילום להמחשה · Aw58",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Pieczone_udka_kurczaka_z_gotowanymi_ziemniakami_-_2023.07.29.jpg",
+  "creditTitle": "Pieczone udka kurczaka z gotowanymi ziemniakami - 2023.07.29.jpg",
+  "licenseText": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+});
   var AVI_LEVY_RECIPES = [
     {
       "id": "avi-levy-white-bean-soup",
@@ -16940,6 +16991,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "scarpaccia-zucchini-bake": ["vegetarian", "vegan", "pareve"],
     "scarpaccia-zucchini-bake": ["vegetarian", "vegan", "pareve"],
     "honey-chestnut-chicken-thighs": ["meat"],
+    "cola-chicken": ["meat"],
   };
   var DIET_FILTERS = [
     { id: "gluten-free", label: "ללא גלוטן", en: "gluten free" },
