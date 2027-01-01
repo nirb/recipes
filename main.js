@@ -15893,13 +15893,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "sourceText": "מקור: עדישי, ליאורוש ולוקסי - מבשלים לכם ארוחה מפסקת, ערב כיפור ספטמבר 2020, עמ׳ 4",
     "sourceTextOnly": true,
     "dishPhoto": true,
-    "photo": "./assets/roast-chicken-potatoes.jpg",
-    "alt": "צילום להמחשה: כרעי עוף צלויים עם תפוחי אדמה בתבנית",
-    "credit": "צילום להמחשה · Aw58, Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Pieczone_udka_kurczaka_z_gotowanymi_ziemniakami_-_2023.07.29.jpg",
-    "creditTitle": "Pieczone udka kurczaka z gotowanymi ziemniakami - 2023.07.29.jpg",
-    "licenseText": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "photo": "./assets/roast-chicken-potatoes-ai-2027-01-01.jpg",
+    "alt": "איור להמחשה: כרעי עוף ותפוחי אדמה בצלייה עם בצל",
+    "credit": "תמונה להמחשה שנוצרה ב-AI"
   });
   EMBEDDED_RECIPES.push({
     "id": "chocolate-yeast-cake",
