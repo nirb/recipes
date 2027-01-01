@@ -15782,13 +15782,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "sourceText": "מקור: עדישי, ליאורוש ולוקסי - מבשלים לכם ארוחה מפסקת, ערב כיפור ספטמבר 2020, עמ׳ 2",
     "sourceTextOnly": true,
     "dishPhoto": true,
-    "photo": "./assets/adishi-salad.jpg",
-    "alt": "צילום להמחשה: סלט סלק מגורר בקערה",
-    "credit": "צילום להמחשה · Bearas, Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Burok%C4%97li%C5%B3_salotos.JPG",
-    "creditTitle": "Burokėlių salotos.JPG",
-    "licenseText": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    "photo": "./assets/adishi-salad-ai-2027-01-01.jpg",
+    "alt": "איור להמחשה: סלט חסה עם גזר, סלק, פטה עזים ואגוזי מלך",
+    "credit": "תמונה להמחשה שנוצרה ב-AI"
   });
   EMBEDDED_RECIPES.push({
     "id": "rice-surprises",
