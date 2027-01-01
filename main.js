@@ -15524,7 +15524,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "העוגות טריות ליומיים. לשמירה ארוכה יותר אפשר להקפיא אחרי האפייה, ויוצא כמעט כמו חדש."
   ],
   "note": "מהמתכון יוצאות שתי רולדות. במקור אפשר לוותר על מלית הרוגעלך ולעשות שכבה כפולה של ממרח שוקולד.",
-  "sourceText": "מקור: קורל חוטה (@coral.hota) · כיתוב הסרטון בטיקטוק",
+  "sourceText": "קורל חוטה (@coral.hota) · כיתוב הסרטון בטיקטוק",
   "sourceUrl": "https://www.tiktok.com/@coral.hota/video/7691715509905034517",
   "sourceTextOnly": true,
   "dishPhoto": true,
