@@ -16762,6 +16762,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "chicken-veggie-cashew-stir-fry": ["meat"],
     "bun-cha-vietnamese-grilled-turkey": ["meat"],
     "sweet-spicy-wok-beef": ["meat"],
+    "dor-peleg-bulgogi": ["meat"],
     "fried-beef-patties": ["meat"],
     "grandma-lucy-kubbeh-nabulsiyeh": ["meat"],
     "oven-chicken-silan-tomatoes-onion": ["meat"],
@@ -16990,6 +16991,57 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     return { text, hasGlutenFreeTerm: text !== query.trim() };
   }
   var RECIPE_TITLE_ORDER = new Intl.Collator("he", { sensitivity: "base", ignorePunctuation: true, numeric: true });
+  var DOR_PELEG_BULGOGI = {
+    "id": "dor-peleg-bulgogi",
+    "category": "stews",
+    "title": "ברביקיו דרום קוריאני (בולגוגי) - בקר פרוס דק במרינדה מתקתקה",
+    "ingredients": [
+      {
+        "label": "מצרכים",
+        "items": [
+          "חצי קילו אנטריקוט / דנבר / פיקאניה, פרוסים דק מאוד נגד הסיבים",
+          "בצל אחד גדול, פרוס דק"
+        ]
+      },
+      {
+        "label": "למרינדה",
+        "items": [
+          "2 בצלים לבנים, חצויים",
+          "2 אגסים, ללא הליבה ועם הקליפה",
+          "3-4 בצלים ירוקים",
+          "חצי כוס סוכר חום",
+          "חצי כוס סויה",
+          "רבע כוס דבש",
+          "רבע כוס מים",
+          "5 שיני שום",
+          "כף גדושה זרעי שומשום",
+          "כפית שמן שומשום",
+          "כפית פלפל שחור גרוס"
+        ]
+      }
+    ],
+    "steps": [
+      "המרינדה: טוחנים במעבד מזון את כל רכיבי המרינדה לתערובת אחידה.",
+      "השריה: בקערה שמים את פרוסות הבשר, הבצל הפרוס וכל המרינדה, מערבבים היטב ומכסים בניילון. משרים במקרר לפחות 20 דקות ועד 24 שעות. ככל שהבשר יושרה יותר, הוא יתרכך והטעם יהיה עוצמתי יותר.",
+      "מחממים מחבת גדולה על חום בינוני-גבוה ומוסיפים 2-3 כפות שמן ניטרלי. מוסיפים את כל תערובת הבשר, הבצל והמרינדה ומשטחים על המחבת.",
+      "מטגנים 3-4 דקות בלי להזיז לקבלת צלייה וקרמול, הופכים וממשיכים זמן דומה. כשהבצל התרכך והבשר מקורמל, צלוי ורך - מוכן.",
+      "מגישים חם לצד אורז עם שומשום ובצל ירוק."
+    ],
+    "sourceText": "מקור: דור פלג (@dor_peleg)",
+    "sourceUrl": "https://www.tiktok.com/@dor_peleg/video/7673885216064245",
+    "note": "טיפ מהמקור: מומלץ להקפיא את הבשר כ-30 דקות לפני הפריסה, כדי שהפריסה לפרוסות דקות תהיה קלה.",
+    "dishPhoto": true,
+    "photo": "./assets/dor-peleg-bulgogi.jpg",
+    "alt": "צילום להמחשה: ברביקיו דרום קוריאני (בולגוגי)",
+    "credit": "צילום להמחשה · stu_spivack",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bulgogi_8.jpg",
+    "creditTitle": "Bulgogi 8.jpg",
+    "licenseText": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  };
+  INTERACTIVE_RECIPES.push(DOR_PELEG_BULGOGI);
+  RECIPES.push(DOR_PELEG_BULGOGI);
+
   var LISTED_RECIPES = RECIPES
     .filter((r) => !UNLISTED_RECIPE_IDS.has(r.id))
     .sort((a, b) => RECIPE_TITLE_ORDER.compare(a.title, b.title));
