@@ -6108,7 +6108,13 @@ main.file-card.rcp-home.is-searching {
 .rcp-total-count {
   flex: none;
   margin: 0;
-  padding-inline: 2px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  background: rgba(253, 252, 251, 0.86);
+  -webkit-backdrop-filter: blur(10px) saturate(130%);
+  backdrop-filter: blur(10px) saturate(130%);
+  box-shadow: 0 6px 18px rgba(42, 30, 24, 0.12);
   font-size: 13px;
   font-weight: 600;
   color: var(--ds-ink-2);
@@ -6117,6 +6123,7 @@ main.file-card.rcp-home.is-searching {
 
 @media (max-width: 420px) {
   .rcp-total-count {
+    padding: 5px 9px;
     font-size: 12px;
   }
 
