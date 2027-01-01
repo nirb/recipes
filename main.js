@@ -17381,10 +17381,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   }
   function CategoryBack({ parent }) {
     const label = parent ? `חזרה ל${parent.name}` : "חזרה לדף הבית";
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "rcp-back", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: parent?.path || "/", className: "file-button is-compact rcp-home-btn", "aria-label": label, title: label, children: /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("svg", { width: "18", height: "18", viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", children: parent ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "m9 5 7 7-7 7" }) : [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M3 10.5 12 3l9 7.5" }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5" })
-      ] }) }) });
+    return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "rcp-back", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: parent?.path || "/", className: "file-button is-compact rcp-home-btn", "aria-label": label, title: label, children: parent ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("svg", { width: "18", height: "18", viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "m9 5 7 7-7 7" }) }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("img", { className: "rcp-home-icon", src: "./assets/home-button.png", alt: "", "aria-hidden": "true" }) }) });
   }
   function SaladsHub() {
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(cu, { className: "rcp-category rcp-cat-salads rcp-category-hub", children: [

@@ -6501,6 +6501,24 @@ main.file-card.rcp-category>.rcp-back .rcp-home-btn {
   }
 }
 
+/* Home button now shows the supplied HOME artwork (see assets/home-button.png). */
+main.file-card.rcp-category>.rcp-back .rcp-home-btn:has(.rcp-home-icon),
+main.file-card:has(> .rcp-recipes)>.rcp-back .rcp-home-btn:has(.rcp-home-icon) {
+  background: transparent;
+  border: 0;
+  box-shadow: 0 6px 18px rgba(42, 30, 24, 0.18);
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+.rcp-home-btn .rcp-home-icon {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
 main.file-card.rcp-category>.file-header,
 main.file-card:has(> .rcp-recipes)>.file-header {
   grid-column: 2;
