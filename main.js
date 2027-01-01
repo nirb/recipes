@@ -15834,13 +15834,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "sourceText": "מקור: עדישי, ליאורוש ולוקסי - מבשלים לכם ארוחה מפסקת, ערב כיפור ספטמבר 2020, עמ׳ 3",
     "sourceTextOnly": true,
     "dishPhoto": true,
-    "photo": "./assets/rice-surprises.jpg",
-    "alt": "צילום להמחשה: אורז מבושל בקערה",
-    "credit": "צילום להמחשה · Dereckson, Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Riz_pilaf.jpg",
-    "creditTitle": "Riz pilaf.jpg",
-    "licenseText": "CC BY 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    "photo": "./assets/rice-surprises-ai-2027-01-01.jpg",
+    "alt": "איור להמחשה: אורז בסמטי עם חומוס, גזר וכוסברה",
+    "credit": "תמונה להמחשה שנוצרה ב-AI"
   });
   EMBEDDED_RECIPES.push({
     "id": "roast-chicken-potatoes-onion-marinade",
