@@ -15512,12 +15512,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   "sourceUrl": "https://www.tiktok.com/@coral.hota/video/7691715509905034517",
   "sourceTextOnly": true,
   "dishPhoto": true,
-  "photo": "./assets/koral-chocolate-krantz-wikimedia-2027-01-01.jpg",
-  "alt": "צילום להמחשה: קראנץ׳ שוקולד עם מלית רוגעלך",
-  "credit": "צילום להמחשה · Hanina, Wikimedia Commons",
-  "creditUrl": "https://commons.wikimedia.org/wiki/File:Chocolate_babka.jpg",
-  "creditTitle": "Chocolate babka.jpg",
-  "licenseText": "Public domain"
+  "photo": "./assets/koral-chocolate-krantz-ai-2027-01-01.jpg",
+  "alt": "איור להמחשה: קראנץ׳ שוקולד ממולא בשכבת ממרח שוקולד",
+  "credit": "תמונה להמחשה שנוצרה ב-AI"
 });
   EMBEDDED_RECIPES.push({
   "id": "honey-paprika-turkey-pastrami",
