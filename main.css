@@ -6542,6 +6542,36 @@ main.file-card:has(> .rcp-recipes)>.rcp-back .rcp-home-btn:has(.rcp-back-icon) {
   object-fit: contain;
 }
 
+/* Recipe page back control: animated chevron instead of the text pill. */
+.rcp-back .rcp-back-btn {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+@media (max-width: 600px) {
+  .rcp-back .rcp-back-btn {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+.rcp-back .rcp-back-btn picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.rcp-back .rcp-back-btn .rcp-back-icon {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+
 main.file-card.rcp-category>.file-header,
 main.file-card:has(> .rcp-recipes)>.file-header {
   grid-column: 2;

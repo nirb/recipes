@@ -14407,10 +14407,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         ] })
       ] }, id2);
     }) });
-    const back = /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rcp-back", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Link, { to: categoryPath(recipe.category), className: "file-button is-compact", children: [
-      "\u2192 \u05D7\u05D6\u05E8\u05D4 \u05DC",
-      categoryName
-    ] }) });
+    const back = /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rcp-back", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Link, { to: categoryPath(recipe.category), className: "file-button is-compact rcp-back-btn", "aria-label": `\u05D7\u05D6\u05E8\u05D4 \u05DC${categoryName}`, title: `\u05D7\u05D6\u05E8\u05D4 \u05DC${categoryName}`, children: /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("picture", { children: [/* @__PURE__ */ (0, import_jsx_runtime27.jsx)("source", { srcSet: "./assets/back-button.webp", type: "image/webp" }), /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("img", { className: "rcp-back-icon", src: "./assets/back-button.png", alt: "", "aria-hidden": "true" })] }) }) });
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(cu, { lang: "he", dir: "rtl", className: "rcp-recipe", children: [
       back,
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { title: recipe.title, fact: recipe.fact }),
