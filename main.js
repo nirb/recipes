@@ -15189,13 +15189,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   "sourceText": "מקור: עידית",
   "sourceTextOnly": true,
   "dishPhoto": true,
-  "photo": "./assets/tuna-mousse-wikimedia-2027-01-01.jpg",
-  "alt": "מוס טונה בצורת לב על צלחת לבנה",
-  "credit": "צילום: cyclonebill, Wikimedia Commons",
-  "creditUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Tunmousse.jpg",
-  "creditTitle": "התמונה בוויקישיתוף",
-  "licenseText": "CC BY-SA 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  "photo": "./assets/tuna-mousse-ai-2027-01-01.jpg",
+  "alt": "איור להמחשה: מוס טונה בקערה עם קרוטונים ולימון",
+  "credit": "תמונה להמחשה שנוצרה ב-AI"
 });
   EMBEDDED_RECIPES.push({
   "id": "tali-m-chocolate-cake",
