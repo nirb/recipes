@@ -13172,9 +13172,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "sourceText": "\u05DE\u05E7\u05D5\u05E8: \u05E2\u05DE\u05D5\u05D3 184 \u05DE\u05E1\u05E4\u05E8 \u05D4\u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD \u05D4\u05DE\u05E6\u05D5\u05DC\u05DD",
       "bookTitle": "\u05E1\u05E4\u05E8 \u05D4\u05E2\u05D5\u05D2\u05D5\u05EA \u05E9\u05DC \u05E2\u05D9\u05E0\u05D1",
       "dishPhoto": true,
-      "photo": orange_coconut_from_book_default,
-      "alt": "\u05E2\u05D5\u05D2\u05EA \u05EA\u05E4\u05D5\u05D6\u05D9\u05DD \u05D5\u05E7\u05D5\u05E7\u05D5\u05E1 \u05E2\u05DD \u05D0\u05D1\u05E7\u05EA \u05E1\u05D5\u05DB\u05E8",
-      "credit": "\u05EA\u05DE\u05D5\u05E0\u05D4 \u05DE\u05E1\u05E4\u05E8 \u05D4\u05E2\u05D5\u05D2\u05D5\u05EA \u05E9\u05DC \u05E2\u05D9\u05E0\u05D1",
+      "photo": "./assets/orange-coconut-cake-ai-2027-01-01.jpg",
+      "alt": "איור להמחשה: עוגת תפוזים וקוקוס עם קוקוס וגרידת תפוז מלמעלה",
+      "credit": "תמונה להמחשה שנוצרה ב-AI",
       "note": "\u05DC\u05E4\u05D9 \u05D4\u05EA\u05D9\u05E7\u05D5\u05DF \u05E9\u05DC \u05E2\u05D9\u05E0\u05D1, \u05DE\u05E9\u05EA\u05DE\u05E9\u05D9\u05DD \u05D1\u05BE4 \u05D1\u05D9\u05E6\u05D9\u05DD \u05D5\u05DC\u05D0 \u05D1\u05BE3.",
       "fact": "\u05EA\u05D1\u05E0\u05D9\u05EA \u05D1\u05E7\u05D5\u05D8\u05E8 24 \u05E1\u05F4\u05DE"
     },
