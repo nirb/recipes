@@ -6081,9 +6081,11 @@ main.file-card.rcp-home.is-searching {
   transition: box-shadow 180ms ease, border-color 180ms ease;
 }
 
+/* No frame appears around the search pill while typing (Nir, 1.1.2027): the
+   focused state keeps the resting border and shadow instead of adding a ring. */
 .rcp-search-wrap:focus-within {
-  border-color: rgba(77, 53, 51, 0.35);
-  box-shadow: 0 14px 36px rgba(42, 30, 24, 0.22), 0 0 0 3px rgba(253, 252, 251, 0.55);
+  border-color: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 10px 30px rgba(42, 30, 24, 0.16), 0 2px 6px rgba(42, 30, 24, 0.08);
 }
 
 .rcp-search-icon {
@@ -6103,6 +6105,13 @@ main.file-card.rcp-home.is-searching {
   font-family: var(--file-font-text);
   font-size: 16px;
   outline: none;
+}
+
+/* The field itself never draws a focus outline or ring while typing (Nir, 1.1.2027). */
+.rcp-search-wrap .rcp-search-input:focus,
+.rcp-search-wrap .rcp-search-input:focus-visible {
+  outline: none;
+  box-shadow: none;
 }
 
 .rcp-search-input::placeholder {
@@ -6630,10 +6639,9 @@ main.file-card.rcp-category-hub > .rcp-subcategory-grid {
   flex-wrap: wrap;
 }
 
-/* Put the focus indicator around the pill instead of the text field. */
+/* No outline on the search pill while typing (Nir, 1.1.2027). */
 .rcp-category .rcp-search-wrap:focus-within {
-  outline: 2px solid var(--ds-ink);
-  outline-offset: 2px;
+  outline: none;
 }
 
 .rcp-category .rcp-search-input:focus-visible {
