@@ -16015,8 +16015,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "photo": "./assets/butter-nut-crescent-cookies.jpg",
     "alt": "צילום להמחשה: עוגיות סהרונים מצופות אבקת סוכר",
     "credit": "צילום להמחשה · weisserstier, Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:20161113_Vanillekipferl_039_(25327924719).jpg",
-    "creditTitle": "20161113 Vanillekipferl 039 (25327924719).jpg",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:20161113_Vanillekipferl_044_(25327922729).jpg",
+    "creditTitle": "20161113 Vanillekipferl 044 (25327922729).jpg",
     "licenseText": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
   });
