@@ -17268,14 +17268,10 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "sourceText": "\u05de\u05e7\u05d5\u05e8: Adi marom (@a.bake.and.cake)",
     "sourceUrl": "https://vt.tiktok.com/YSJbP5fYpu/",
     "dishPhoto": true,
-    "photo": "./assets/adi-marom-tripolitanian-mafroum.jpg",
+    "photo": "./assets/adi-marom-tripolitanian-mafroum-ai-2027-01-01.jpg",
     "alt": "\u05e6\u05d9\u05dc\u05d5\u05dd \u05dc\u05d4\u05de\u05d7\u05e9\u05d4: \u05de\u05e4\u05e8\u05d5\u05dd \u05d8\u05e8\u05d9\u05e4\u05d5\u05dc\u05d8\u05d0\u05d9",
-    "credit": "\u05e6\u05d9\u05dc\u05d5\u05dd \u05dc\u05d4\u05de\u05d7\u05e9\u05d4 \u00b7 Bearas",
-    "note": "\u05d4\u05de\u05e7\u05d5\u05e8 \u05d0\u05d9\u05e0\u05d5 \u05de\u05e6\u05d9\u05d9\u05df \u05d0\u05ea \u05d2\u05d5\u05d3\u05dc \u05e7\u05d5\u05e4\u05e1\u05ea \u05d4\u05e2\u05d2\u05d1\u05e0\u05d9\u05d5\u05ea, \u05d0\u05ea \u05db\u05de\u05d5\u05ea \u05e9\u05de\u05df \u05d4\u05d8\u05d9\u05d2\u05d5\u05df \u05d0\u05d5 \u05d0\u05ea \u05db\u05de\u05d5\u05ea \u05d4\u05de\u05d9\u05dd \u05d4\u05e0\u05d5\u05e1\u05e4\u05d9\u05dd.",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Stuffed_potatoes.jpg",
-    "creditTitle": "Stuffed potatoes.jpg",
-    "licenseText": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "credit": "תמונה להמחשה שנוצרה ב-AI",
+    "note": "\u05d4\u05de\u05e7\u05d5\u05e8 \u05d0\u05d9\u05e0\u05d5 \u05de\u05e6\u05d9\u05d9\u05df \u05d0\u05ea \u05d2\u05d5\u05d3\u05dc \u05e7\u05d5\u05e4\u05e1\u05ea \u05d4\u05e2\u05d2\u05d1\u05e0\u05d9\u05d5\u05ea, \u05d0\u05ea \u05db\u05de\u05d5\u05ea \u05e9\u05de\u05df \u05d4\u05d8\u05d9\u05d2\u05d5\u05df \u05d0\u05d5 \u05d0\u05ea \u05db\u05de\u05d5\u05ea \u05d4\u05de\u05d9\u05dd \u05d4\u05e0\u05d5\u05e1\u05e4\u05d9\u05dd."
   };
   INTERACTIVE_RECIPES.push(ADI_MAROM_TRIPOLITANIAN_MAFROUM);
   RECIPES.push(ADI_MAROM_TRIPOLITANIAN_MAFROUM);
