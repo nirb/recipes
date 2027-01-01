@@ -15064,7 +15064,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
 });
   EMBEDDED_RECIPES.push({
   "id": "chocolate-filling-yeast-cakes",
-  "category": "pastries",
+  "category": "desserts",
   "title": "מלית שוקולד לרוגלך, עוגת שמרים ולחמניות שוקולד",
   "ingredients": [
     {
