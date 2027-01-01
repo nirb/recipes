@@ -15709,13 +15709,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   "note": "המקור הוא צילום מסך של הודעת מתכון של תמרה אהרוני, וחלק משלבים 9 ו-10 מוסתר בו: ההפיכה ואפייה של כחצי שעה נוספת הן קריאה משוערת לפי החלק הגלוי, לא תמלול ודאי. הכמויות של העוף, הבצל ותפוחי האדמה וגודל התבנית לא צוינו.",
   "sourceText": "מקור: מתכון של תמרה אהרוני (@tamara.aharoni)",
   "dishPhoto": true,
-  "photo": "./assets/cola-chicken.jpg",
+  "photo": "./assets/cola-chicken-ai-2027-01-01.jpg",
   "alt": "צילום להמחשה: עוף בקולה עם תפוחי אדמה",
-  "credit": "צילום להמחשה · Aw58",
-  "creditUrl": "https://commons.wikimedia.org/wiki/File:Pieczone_udka_kurczaka_z_gotowanymi_ziemniakami_-_2023.07.29.jpg",
-  "creditTitle": "Pieczone udka kurczaka z gotowanymi ziemniakami - 2023.07.29.jpg",
-  "licenseText": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  "credit": "תמונה להמחשה שנוצרה ב-AI"
 });
   var AVI_LEVY_RECIPES = [
     {
