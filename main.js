@@ -15339,13 +15339,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   "sourceText": "מקור: טלי",
   "sourceTextOnly": true,
   "dishPhoto": true,
-  "photo": "./assets/tali-cheesecake-wikimedia-2027-01-01.jpg",
-  "alt": "עוגת גבינה אפויה עם תותים פרוסים",
-  "credit": "צילום: Sally V, Wikimedia Commons",
-  "creditUrl": "https://commons.wikimedia.org/wiki/File:Begin_and_end_of_a_cheesecake.jpg",
-  "creditTitle": "התמונה בוויקישיתוף",
-  "licenseText": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  "photo": "./assets/tali-cheesecake-ai-2027-01-01.jpg",
+  "alt": "איור להמחשה: עוגת גבינה אפויה על בסיס פתי בר עם ציפוי שמנת",
+  "credit": "תמונה להמחשה שנוצרה ב-AI"
 });
   EMBEDDED_RECIPES.push({
   "id": "stuffed-grape-leaves-idit",
