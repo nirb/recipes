@@ -16523,13 +16523,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "sourceUrl": "https://www.tiktok.com/@shiranyy_/video/7435599030438137089",
     "note": "הערה על המקור: ברשימת המצרכים במקור כתוב ״כף אבקת מרק עוף״, ובשלב המרינדה כתוב ״כף גריל עוף״. בנוסח למעלה השתמשנו בגריל עוף לפי שלב ההכנה. הכמות של העוף אינה מצוינת. משתמשים בסיר שמתאים לתנור.",
     "dishPhoto": true,
-    "photo": "./assets/shiran-chicken-leek-mushrooms.jpg",
+    "photo": "./assets/shiran-chicken-leek-mushrooms-ai-2027-01-01.jpg",
     "alt": "צילום להמחשה: עוף בתנור עם בצל, כרישה ופטריות ברוטב טריאקי-סילאן",
-    "credit": "צילום להמחשה · Brücke-Osteuropa",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Coq_au_vin_1.jpg",
-    "creditTitle": "Coq au vin 1.jpg",
-    "licenseText": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    "credit": "תמונה להמחשה שנוצרה ב-AI"
   };
   INTERACTIVE_RECIPES.push(SHIRAN_CHICKEN_LEEK_MUSHROOMS);
   RECIPES.push(SHIRAN_CHICKEN_LEEK_MUSHROOMS);
