@@ -16614,7 +16614,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
 
   var EGGPLANT_CHARD_STEW_YOGURT_ROLLS = {
     "id": "eggplant-chard-stew-yogurt-rolls",
-    "category": "pastries",
+    "category": "sides",
     "title": "\u05ea\u05d1\u05e9\u05d9\u05dc \u05d7\u05e6\u05d9\u05dc\u05d9\u05dd \u05d5\u05de\u05e0\u05d2\u05d5\u05dc\u05d3 \u05e2\u05dd \u05dc\u05d7\u05de\u05e0\u05d9\u05d5\u05ea \u05d9\u05d5\u05d2\u05d5\u05e8\u05d8",
     "ingredients": [
       {
