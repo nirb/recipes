@@ -13600,13 +13600,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "sourceText": "\u05DE\u05E7\u05D5\u05E8: \u05D3\u05D5\u05E8 \u05DE\u05E9\u05D4 \xB7 \u05E4\u05D0\u05D9 \u05D1\u05E8\u05D9\u05D1\u05D5\u05E2",
       "bookTitle": "\u05E1\u05E4\u05E8 \u05D4\u05E2\u05D5\u05D2\u05D5\u05EA \u05E9\u05DC \u05E2\u05D9\u05E0\u05D1",
       "dishPhoto": true,
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Apple_caramel_cheesecake.jpg",
-      "licenseText": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "creditTitle": "Apple caramel cheesecake.jpg",
-      "photo": mascarpone_caramel_apple_cake_default,
+      "photo": "./assets/mascarpone-caramel-apple-cake-ai-2027-01-01.jpg",
       "alt": "\u05E6\u05D9\u05DC\u05D5\u05DD \u05DC\u05D4\u05DE\u05D7\u05E9\u05D4: \u05E2\u05D5\u05D2\u05EA \u05DE\u05E1\u05E7\u05E8\u05E4\u05D5\u05E0\u05D4 \u05E2\u05DD \u05EA\u05E4\u05D5\u05D7\u05D9\u05DD \u05D5\u05E7\u05E8\u05DE\u05DC \u05DE\u05DC\u05D5\u05D7",
-      "credit": "\u05E6\u05D9\u05DC\u05D5\u05DD \u05DC\u05D4\u05DE\u05D7\u05E9\u05D4 \xB7 Everett Mar",
+      "credit": "תמונה להמחשה שנוצרה ב-AI",
       "fact": "\u05EA\u05D1\u05E0\u05D9\u05EA \u05E2\u05D2\u05D5\u05DC\u05D4 \u05D1\u05E7\u05D5\u05D8\u05E8 24 \u05E1\u05F4\u05DE"
     },
     {
