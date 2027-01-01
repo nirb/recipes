@@ -16658,13 +16658,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "sourceTextOnly": true,
     "note": "\u05d4\u05de\u05e7\u05d5\u05e8 \u05d4\u05d5\u05d0 \u05e9\u05e0\u05d9 \u05e6\u05d9\u05dc\u05d5\u05de\u05d9 \u05de\u05e1\u05da \u05de\u05e1\u05d8\u05d5\u05e8\u05d9\u05d6 \u05d1\u05d0\u05d9\u05e0\u05e1\u05d8\u05d2\u05e8\u05dd \u05e9\u05dc @adishi, \u05dc\u05dc\u05d0 \u05e7\u05d9\u05e9\u05d5\u05e8 \u05dc\u05e4\u05d5\u05e1\u05d8. \u05d4\u05ea\u05de\u05e8\u05d9\u05dd \u05de\u05d5\u05e4\u05d9\u05e2\u05d9\u05dd \u05d1\u05e8\u05e9\u05d9\u05de\u05ea \u05d4\u05de\u05e6\u05e8\u05db\u05d9\u05dd \u05db\u05d0\u05e4\u05e9\u05e8\u05d5\u05ea \u05d1\u05dc\u05d1\u05d3. \u05d1\u05de\u05e7\u05d5\u05e8 \u05dc\u05d0 \u05de\u05e6\u05d5\u05d9\u05df \u05de\u05ea\u05d9 \u05dc\u05d4\u05d5\u05e1\u05d9\u05e3 \u05d0\u05d5\u05ea\u05dd.",
     "dishPhoto": true,
-    "photo": "./assets/eggplant-chard-stew-yogurt-rolls.jpg",
+    "photo": "./assets/eggplant-chard-stew-yogurt-rolls-ai-2027-01-01.jpg",
     "alt": "\u05e6\u05d9\u05dc\u05d5\u05dd \u05dc\u05d4\u05de\u05d7\u05e9\u05d4: \u05ea\u05d1\u05e9\u05d9\u05dc \u05d7\u05e6\u05d9\u05dc\u05d9\u05dd \u05d5\u05de\u05e0\u05d2\u05d5\u05dc\u05d3",
-    "credit": "\u05e6\u05d9\u05dc\u05d5\u05dd \u05dc\u05d4\u05de\u05d7\u05e9\u05d4 \u00b7 Arnaud 25",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Ratatouille_001.jpg",
-    "creditTitle": "Ratatouille 001.jpg",
-    "licenseText": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "credit": "תמונה להמחשה שנוצרה ב-AI"
   };
   INTERACTIVE_RECIPES.push(EGGPLANT_CHARD_STEW_YOGURT_ROLLS);
   RECIPES.push(EGGPLANT_CHARD_STEW_YOGURT_ROLLS);
