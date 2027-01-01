@@ -15627,13 +15627,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   "sourceText": "מקור: דור משה (@dor_moshe, סטורי באינסטגרם)",
   "sourceTextOnly": true,
   "dishPhoto": true,
-  "photo": "./assets/dor-moshe-iraqi-hummus-sambusak.jpg",
-  "alt": "צילום להמחשה: סמבוסק מטוגן בצלחת",
-  "credit": "צילום להמחשה · Miansari66, Wikimedia Commons",
-  "creditUrl": "https://commons.wikimedia.org/wiki/File:Sambousek.JPG",
-  "creditTitle": "Sambousek.JPG",
-  "licenseText": "CC0",
-  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  "photo": "./assets/iraqi-hummus-sambusak-ai-2027-01-01.jpg",
+  "alt": "איור להמחשה: סמבוסק מטוגן בצלחת עם מלית חומוס ובצל",
+  "credit": "תמונה להמחשה שנוצרה ב-AI"
 });
   EMBEDDED_RECIPES.push({
   "id": "jachnun-brown-butter",
