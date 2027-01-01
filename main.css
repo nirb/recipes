@@ -6559,6 +6559,13 @@ main.file-card:has(> .rcp-recipes)>.rcp-back .rcp-home-btn:has(.rcp-back-icon) {
   }
 }
 
+/* Recipe page: keep the chevron close to the recipe title, like the old compact pill. */
+main.file-card.rcp-recipe > .rcp-back {
+  display: flex;
+  align-items: center;
+  margin: 0 0 -30px;
+}
+
 .rcp-back .rcp-back-btn picture {
   display: block;
   width: 100%;
