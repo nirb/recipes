@@ -15408,13 +15408,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   "sourceText": "מקור: עידית",
   "sourceTextOnly": true,
   "dishPhoto": true,
-  "photo": "./assets/stuffed-grape-leaves-wikimedia-2027-01-01.jpg",
-  "alt": "עלי גפן ממולאים בצלחת עם יוגורט",
-  "credit": "צילום: Edsel Little, Wikimedia Commons",
-  "creditUrl": "https://commons.wikimedia.org/wiki/File:Zaytinya_-_1.jpg",
-  "creditTitle": "התמונה בוויקישיתוף",
-  "licenseText": "CC BY-SA 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  "photo": "./assets/stuffed-grape-leaves-idit-ai-2027-01-01.jpg",
+  "alt": "איור להמחשה: עלי גפן ממולאים במגש עם פלחי לימון",
+  "credit": "תמונה להמחשה שנוצרה ב-AI"
 });
   EMBEDDED_RECIPES.push({
   "id": "prazeriti",
