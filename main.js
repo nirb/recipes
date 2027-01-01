@@ -15148,13 +15148,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   ],
   "omitSource": true,
   "dishPhoto": true,
-  "photo": "./assets/rolled-cookies.jpg",
-  "alt": "צילום להמחשה: עוגיות מגולגלות במילוי ממרח",
-  "credit": "צילום להמחשה · Shisma",
-  "creditUrl": "https://commons.wikimedia.org/wiki/File:Pinwheel_cookies_2.jpg",
-  "creditTitle": "Pinwheel cookies 2.jpg",
-  "licenseText": "CC BY 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  "photo": "./assets/rolled-cookies-ai-2027-01-01.jpg",
+  "alt": "איור להמחשה: עוגיות מגולגלות במילוי שוקולד ואבקת סוכר",
+  "credit": "תמונה להמחשה שנוצרה ב-AI"
 });
   EMBEDDED_RECIPES.push({
   "id": "tuna-mousse",
