@@ -6088,6 +6088,43 @@ main.file-card.rcp-home.is-searching {
   box-shadow: 0 10px 30px rgba(42, 30, 24, 0.16), 0 2px 6px rgba(42, 30, 24, 0.08);
 }
 
+/* The home search row carries the total recipe count on its right (Nir, 1.1.2027). */
+.rcp-search-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 620px;
+  margin-inline: auto;
+}
+
+.rcp-search-row .rcp-search-wrap {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: none;
+  margin-inline: 0;
+}
+
+.rcp-total-count {
+  flex: none;
+  margin: 0;
+  padding-inline: 2px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ds-ink-2);
+  white-space: nowrap;
+}
+
+@media (max-width: 420px) {
+  .rcp-total-count {
+    font-size: 12px;
+  }
+
+  .rcp-search-row {
+    gap: 8px;
+  }
+}
+
 .rcp-search-icon {
   flex: none;
   color: var(--ds-ink-2);

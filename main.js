@@ -17535,7 +17535,10 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const { searchProps, text, filters, searching } = useRecipeSearch();
     const results = (0, import_react12.useMemo)(() => searching ? filterRecipes(LISTED_RECIPES, text, filters) : [], [searching, text, filters]);
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(cu, { className: searching ? "rcp-home is-searching" : "rcp-home", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(RecipeSearch, { ...searchProps, placeholder: "חיפוש מתכון או מרכיב…", label: "חיפוש מתכונים" }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "rcp-search-row", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "rcp-total-count", children: LISTED_RECIPES.length === 1 ? "\u05DE\u05EA\u05DB\u05D5\u05DF \u05D0\u05D7\u05D3" : `${LISTED_RECIPES.length} \u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD` }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(RecipeSearch, { ...searchProps, placeholder: "חיפוש מתכון או מרכיב…", label: "חיפוש מתכונים" })
+      ] }),
       !searching ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(CategoryTiles, { categories: HOME_CATEGORIES, label: "קטגוריות" }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("section", { className: "rcp-search-results", "aria-live": "polite", children: [
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "rcp-search-status", children: results.length === 0 ? "\u05DC\u05D0 \u05E0\u05DE\u05E6\u05D0\u05D5 \u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD \u05DE\u05EA\u05D0\u05D9\u05DE\u05D9\u05DD" : results.length === 1 ? "\u05DE\u05EA\u05DB\u05D5\u05DF \u05D0\u05D7\u05D3 \u05E0\u05DE\u05E6\u05D0" : `${results.length} \u05DE\u05EA\u05DB\u05D5\u05E0\u05D9\u05DD \u05E0\u05DE\u05E6\u05D0\u05D5` }),
         results.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "rcp-recipes rcp-search-grid", children: results.map((r) => {
