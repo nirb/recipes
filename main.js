@@ -15550,13 +15550,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   "sourceText": "מקור: מתוך המחברת של עינב",
   "sourceTextOnly": true,
   "dishPhoto": true,
-  "photo": "./assets/honey-paprika-turkey-pastrami-wikimedia-2027-01-01.jpg",
-  "alt": "צילום להמחשה: פרוסות פסטרמה",
-  "credit": "צילום להמחשה · Stilfehler, Wikimedia Commons",
-  "creditUrl": "https://commons.wikimedia.org/wiki/File:Pastrami.jpg",
-  "creditTitle": "Pastrami.jpg",
-  "licenseText": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  "photo": "./assets/honey-paprika-turkey-pastrami-ai-2027-01-01.jpg",
+  "alt": "איור להמחשה: פסטרמה הודו בדבש, פרוסה לצד הנתח השלם",
+  "credit": "תמונה להמחשה שנוצרה ב-AI"
 });
   EMBEDDED_RECIPES.push({
   "id": "eyal-shani-green-beans",
