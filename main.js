@@ -15172,12 +15172,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ],
       "sourceText": "רותם ליברזון באינסטגרם",
       "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/commons-antipasti-preserved-lemon.jpg",
-      "credit": "צילום להמחשה: אנטי פסטי של ירקות צלויים בגרסה אחרת. צילום: \u2066Liat Portal / HaJunkiyada\u2069, ויקישיתוף (הוקטן לתצוגה)",
-      "alt": "צילום להמחשה: אנטי פסטי של ירקות צלויים בגרסה אחרת",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Roasted_Antipasti_Vegetables.jpg",
-      "licenseText": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "photo": "./assets/rottem-antipasti-preserved-lemon-ai-2027-01-01.jpg",
+      "credit": "תמונה להמחשה שנוצרה ב-AI",
+      "alt": "צילום להמחשה: אנטי פסטי של ירקות צלויים בגרסה אחרת"
     },
     {
       "id": "rottem-leek-sesame-salad",
