@@ -16553,6 +16553,57 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   };
   INTERACTIVE_RECIPES.push(PASSOVER_CHOCOLATE_CAKE);
   RECIPES.push(PASSOVER_CHOCOLATE_CAKE);
+
+  var SHIRAN_CHICKEN_LEEK_MUSHROOMS = {
+    "id": "shiran-chicken-leek-mushrooms",
+    "category": "stews",
+    "title": "עוף בתנור עם בצל, כרישה ופטריות ברוטב טריאקי-סילאן (העוף של שירן)",
+    "ingredients": [
+      {
+        "label": "מצרכים",
+        "items": [
+          "עופות (כרעיים או רבעים; הכמות לא מצוינת במקור)",
+          "2 בצלים בינוניים פרוסים",
+          "כרישה פרוסה",
+          "סלסלת פטריות פרוסות",
+          "עלי טימין טריים",
+          "1 כף טריאקי",
+          "2 כפות סילאן",
+          "1 כף סויה",
+          "1 כף צ'ילי מתוק",
+          "1 כפית צ'ילי גרוס (לא חובה)",
+          "1 כפית שום גבישי",
+          "1 כף אבקת גריל עוף",
+          "1 כפית מלח",
+          "חצי כוס מים חמים",
+          "שמן זית"
+        ]
+      }
+    ],
+    "steps": [
+      "מטגנים את העופות בשמן זית מכל הצדדים עד שהם מקבלים צבע ומוציאים לצלחת.",
+      "באותו סיר מטגנים בצל פרוס וכרישה עד להזהבה. מוסיפים פטריות פרוסות, כף טריאקי וכף סילאן, נותנים כמה דקות ומערבבים מדי פעם.",
+      "מניחים את העופות מעל הירקות.",
+      "מכינים מרינדה: 2 כפות שמן זית, כף סילאן, כף סויה, כף צ'ילי מתוק, כפית צ'ילי גרוס, כפית שום גבישי, כף גריל עוף, כפית מלח וחצי כוס מים חמים. מערבבים ושופכים מעל העופות.",
+      "מפזרים כמה עלי טימין טריים, סוגרים את הסיר ומבשלים כשעה.",
+      "אחרי שעה משקים את העופות מהרוטב, מכסים בנייר אפייה רטוב ומכניסים לתנור על 180 מעלות טורבו ל-40 דקות.",
+      "מסירים את נייר האפייה ומחזירים לעוד 15 דקות."
+    ],
+    "sourceText": "מקור: שירן כהן בנימינוב (@shiranyy_)",
+    "sourceUrl": "https://www.tiktok.com/@shiranyy_/video/7435599030438137089",
+    "note": "הערה על המקור: ברשימת המצרכים במקור כתוב ״כף אבקת מרק עוף״, ובשלב המרינדה כתוב ״כף גריל עוף״. בנוסח למעלה השתמשנו בגריל עוף לפי שלב ההכנה. הכמות של העוף אינה מצוינת. משתמשים בסיר שמתאים לתנור.",
+    "dishPhoto": true,
+    "photo": "./assets/shiran-chicken-leek-mushrooms.jpg",
+    "alt": "צילום להמחשה: עוף בתנור עם בצל, כרישה ופטריות ברוטב טריאקי-סילאן",
+    "credit": "צילום להמחשה · Brücke-Osteuropa",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Coq_au_vin_1.jpg",
+    "creditTitle": "Coq au vin 1.jpg",
+    "licenseText": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  };
+  INTERACTIVE_RECIPES.push(SHIRAN_CHICKEN_LEEK_MUSHROOMS);
+  RECIPES.push(SHIRAN_CHICKEN_LEEK_MUSHROOMS);
+
   var EGGPLANT_CHARD_STEW_YOGURT_ROLLS = {
     "id": "eggplant-chard-stew-yogurt-rolls",
     "category": "pastries",
@@ -16878,6 +16929,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "baked-chicken-rice-fresh-herbs": ["meat"],
     "kubbeh-matfuniya-semolina": ["meat"],
     "cast-iron-lemon-herb-chicken": ["meat", "low-carb"],
+    "shiran-chicken-leek-mushrooms": ["meat"],
     "one-pot-rice-ground-beef": ["meat"],
     "honey-mustard-chicken-potatoes": ["meat"],
     "stuffed-cabbage-beef-rice": ["meat"],
