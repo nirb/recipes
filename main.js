@@ -16287,13 +16287,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "sourceText": "\u05de\u05e7\u05d5\u05e8: \u05d1\u05df \u05db\u05e1\u05e4\u05d9\u05ea (@bencaspit5) \u00b7 \u05e4\u05d5\u05e1\u05d8 \u05de\u05de\u05d5\u05de\u05df \u05d1\u05e9\u05d9\u05ea\u05d5\u05e3 @newpan_il",
     "note": "\u05e6\u05d9\u05dc\u05d5\u05dd \u05de\u05e1\u05da \u05e9\u05dc \u05e4\u05d5\u05e1\u05d8 \u05d1\u05d0\u05d9\u05e0\u05e1\u05d8\u05d2\u05e8\u05dd, \u05dc\u05d0 \u05e0\u05de\u05e1\u05e8 \u05e7\u05d9\u05e9\u05d5\u05e8 \u05dc\u05e4\u05d5\u05e1\u05d8. \u05d4\u05de\u05e8\u05db\u05d9\u05d1\u05d9\u05dd \u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05e9\u05de\u05e0\u05ea \u05d7\u05de\u05d5\u05e6\u05d4, \u05d0\u05d1\u05dc \u05d1\u05d4\u05d5\u05e8\u05d0\u05d5\u05ea \u05e9\u05d1\u05e6\u05d9\u05dc\u05d5\u05dd \u05dc\u05d0 \u05db\u05ea\u05d5\u05d1 \u05de\u05ea\u05d9 \u05dc\u05d4\u05d5\u05e1\u05d9\u05e3 \u05d0\u05d5\u05ea\u05d4. \u05d0\u05d9\u05df \u05d1\u05de\u05e7\u05d5\u05e8 \u05d4\u05d5\u05e8\u05d0\u05d5\u05ea \u05dc\u05d4\u05db\u05e0\u05ea \u05d4\u05e9\u05d8\u05e8\u05d5\u05d9\u05d6\u05dc \u05d4\u05d0\u05d5\u05e4\u05e6\u05d9\u05d5\u05e0\u05dc\u05d9.",
     "dishPhoto": true,
-    "photo": "./assets/blueberry-muffins.jpg",
+    "photo": "./assets/blueberry-muffins-ai-2027-01-01.jpg",
     "alt": "\u05e6\u05d9\u05dc\u05d5\u05dd \u05dc\u05d4\u05de\u05d7\u05e9\u05d4: \u05de\u05d0\u05e4\u05d9\u05e0\u05e1 \u05d0\u05d5\u05db\u05de\u05e0\u05d9\u05d5\u05ea",
-    "credit": "\u05e6\u05d9\u05dc\u05d5\u05dd \u05dc\u05d4\u05de\u05d7\u05e9\u05d4 \u00b7 Famartin",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:2019-11-25_08_15_34_A_plate_full_of_homemade_blueberry_muffins_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
-    "creditTitle": "2019-11-25 08 15 34 A plate full of homemade blueberry muffins in the Dulles section of Sterling, Loudoun County, Virginia.jpg",
-    "licenseText": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "credit": "תמונה להמחשה שנוצרה ב-AI"
   };
   INTERACTIVE_RECIPES.push(BLUEBERRY_MUFFINS);
   RECIPES.push(BLUEBERRY_MUFFINS);
