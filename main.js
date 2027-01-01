@@ -15734,13 +15734,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "sourceText": "מקור: עדישי, ליאורוש ולוקסי - מבשלים לכם ארוחה מפסקת, ערב כיפור ספטמבר 2020, עמ׳ 1",
     "sourceTextOnly": true,
     "dishPhoto": true,
-    "photo": "./assets/challah-preserved-lemon-zaatar.jpg",
-    "alt": "צילום להמחשה: חלה קלועה על משטח אפייה",
-    "credit": "צילום להמחשה · Rakoon, Wikimedia Commons",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:20260213_Challah.jpg",
-    "creditTitle": "20260213 Challah.jpg",
-    "licenseText": "CC0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    "photo": "./assets/challah-preserved-lemon-zaatar-ai-2027-01-01.jpg",
+    "alt": "איור להמחשה: חלה קלועה עם לימון כבוש, זעתר ושומשום",
+    "credit": "תמונה להמחשה שנוצרה ב-AI"
   });
   EMBEDDED_RECIPES.push({
     "id": "adishi-salad",
