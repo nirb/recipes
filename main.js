@@ -17649,7 +17649,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "red-lentil-nachos",
     "upside-down-pear-goat-cheese-pastry",
     "crispy-baked-tofu-crunch",
-    "roasted-potatoes-feta-parmesan",
     "rottem-keto-cabbage-salad"
   ]);
   Object.assign(EINAV_BOOK_RECIPES.find((recipe) => recipe.id === "thai-curry-chicken-thighs"), {
@@ -18479,7 +18478,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "photo": "./assets/potato-feta-ai-2027-01-02.webp",
     "alt": "איור להמחשה: תפוחי אדמה צלויים עם פטה מגוררת ופרמזן בתבנית",
     "credit": "תמונה להמחשה שנוצרה ב-AI",
-    "note": "פרטים שלא נמסרו במקור ולא הושלמו: לא צוינו כמויות לאף מצרך (משקל תפוחי האדמה, כמות הפטה, שמן הזית, מיץ הלימון והתבלינים), ולא צוינו גודל תבנית או מספר מנות. המקור הוא וידאו שמכין גם סטייק; כאן הובא רק חלק תפוחי האדמה. הטמפרטורה והזמנים שצוינו במקור נשמרו: 190 מעלות (375°F) ו־45 דקות עד שעה."
+    "note": "פרטים שלא נמסרו במקור ולא הושלמו: לא צוינו כמויות לאף מצרך (משקל תפוחי האדמה, כמות הפטה, שמן הזית, מיץ הלימון והתבלינים), ולא צוינו גודל תבנית או מספר מנות. הטמפרטורה והזמנים שצוינו במקור נשמרו: 190 מעלות (375°F) ו־45 דקות עד שעה."
   };
   INTERACTIVE_RECIPES.push(ROASTED_POTATOES_FETA_PARMESAN);
   RECIPES.push(ROASTED_POTATOES_FETA_PARMESAN);
