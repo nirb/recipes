@@ -17648,7 +17648,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "cast-iron-meat-stuffed-bread",
     "red-lentil-nachos",
     "upside-down-pear-goat-cheese-pastry",
-    "crispy-baked-tofu-crunch"
+    "crispy-baked-tofu-crunch",
+    "rottem-keto-cabbage-salad"
   ]);
   Object.assign(EINAV_BOOK_RECIPES.find((recipe) => recipe.id === "thai-curry-chicken-thighs"), {
     photo: "./assets/thai-curry-chicken-thighs-ai-2026-12-26.webp",
