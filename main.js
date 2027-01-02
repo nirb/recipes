@@ -16614,6 +16614,57 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   "alt": "צילום להמחשה: עוף בקולה עם תפוחי אדמה",
   "credit": "תמונה להמחשה שנוצרה ב-AI"
 });
+  EMBEDDED_RECIPES.push({
+  "id": "potato-boyos",
+  "category": "pastries",
+  "title": "בויוס",
+  "fact": "בויוס במילוי תפוחי אדמה ובצל מטוגן, מגולגל לרולדה ושבלול, נמרח בביצה ומפוזר בשומשום. 10 עד 14 יחידות.",
+  "ingredients": [
+    {
+      "label": "לבצק",
+      "items": [
+        "1 ק״ג קמח מנופה",
+        "כף חומץ",
+        "כף שמן",
+        "חצי כף מלח",
+        "2¾ כוסות מים חמימים"
+      ]
+    },
+    {
+      "label": "למילוי",
+      "items": [
+        "3 תפוחי אדמה מבושלים",
+        "2 כפות בצל מטוגן",
+        "¼ כפית כורכום",
+        "¼ כפית פלפל שחור",
+        "כף שטוחה קמח",
+        "ביצה אחת בגודל L",
+        "פטרוזיליה קצוצה דק (הכמות לא צוינה במקור)"
+      ]
+    },
+    {
+      "label": "להרכבה ולאפייה",
+      "items": [
+        "שמן למגש (הכמות לא צוינה במקור)",
+        "ביצה להברשה (הכמות לא צוינה במקור)",
+        "שומשום לפיזור (הכמות לא צוינה במקור)"
+      ]
+    }
+  ],
+  "steps": [
+    "מועכים את תפוחי האדמה, מוסיפים את שאר מרכיבי המילוי ומערבבים.",
+    "לשים את מרכיבי הבצק במיקסר 8 דקות, עד שהוא אחיד ורך אך לא דביק.",
+    "מחלקים ל־10 עד 14 כדורים ומניחים לשעה במגש עם שמן.",
+    "פותחים כל כדור לעלה דק מאוד, שמים מילוי בקצה, מגלגלים לרולדה ואז לשבלול.",
+    "מברישים בביצה, מפזרים שומשום ואופים ב־180 מעלות עד להזהבה."
+  ],
+  "note": "2¾ כוסות המים הן קריאת הכמות עם המקף בצילום המקור. סרטון העיצוב שאליו מפנה המקור לא סופק, ושלב פתיחת הכדורים והגלגול כתוב כאן כפי שהוא מופיע בצילום. המקור נותן מוכנות לפי גוון הזהבה ולא לפי דקות, ולכן לא צוין זמן אפייה.",
+  "sourceText": "מקור: צילום מתכון שסיפקה עינב",
+  "dishPhoto": true,
+  "photo": "./assets/potato-boyos-ai-2027-01-02.webp",
+  "alt": "איור להמחשה: בויוס מגולגל לשבלול עם שומשום על מגש אפייה",
+  "credit": "תמונה להמחשה שנוצרה ב-AI"
+});
   var AVI_LEVY_RECIPES = [
     {
       "id": "avi-levy-white-bean-soup",
@@ -17832,6 +17883,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "phyllo-leek-spinach-cheese-pie": ["vegetarian", "dairy"],
     "phyllo-burekas-cheese-sun-dried-tomatoes": ["vegetarian", "dairy"],
     "cheese-or-mushroom-spinach-boyos": ["vegetarian", "dairy"],
+    "potato-boyos": ["vegetarian", "pareve"],
     "pasta-tomato-peach-cream": ["vegetarian", "vegan", "pareve"],
     "chicago-deep-dish-pizza": ["meat", "dairy"],
     "urfali-lahmacun": ["meat"],
