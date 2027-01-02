@@ -14422,7 +14422,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var SALADS_HUB = { id: "salads-hub", path: "/c/salads", name: "סלטים ורטבים", image: "./assets/cat-salads.jpg", children: ["salads", "dressings"] };
   var STEWS_HUB = { id: "stews-hub", path: "/c/stews", name: "\u05EA\u05D1\u05E9\u05D9\u05DC\u05D9\u05DD", image: "./assets/cat-stews.jpg", children: ["chicken", "beef", "fish", "veg"] };
   var CATEGORIES = [
-    { id: "chicken", path: "/c/stews/chicken", parent: STEWS_HUB, name: "\u05E2\u05D5\u05E3", image: "./assets/cat-chicken-supplied.webp" },
+    { id: "chicken", path: "/c/stews/chicken", parent: STEWS_HUB, name: "\u05E2\u05D5\u05E3", image: "./assets/cat-chicken-supplied-2.webp" },
     { id: "beef", path: "/c/stews/beef", parent: STEWS_HUB, name: "\u05D1\u05E7\u05E8", image: "./assets/cat-beef-supplied.webp" },
     { id: "fish", path: "/c/stews/fish", parent: STEWS_HUB, name: "\u05D3\u05D2\u05D9\u05DD", image: "./assets/cat-fish-ai-2027-01-02.webp" },
     { id: "veg", path: "/c/stews/veg", parent: STEWS_HUB, name: "\u05E6\u05DE\u05D7\u05D5\u05E0\u05D9", image: "./assets/cat-veg-supplied.webp" },
