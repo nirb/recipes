@@ -17787,6 +17787,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "rottem-raw-broccoli-salad": ["vegetarian", "pareve", "low-carb"],
     "elad-levi-jahjah-salad": ["vegetarian", "dairy"],
     // sides
+    "omer-miller-vodka-pasta": ["vegetarian", "dairy"],
     "rice-surprises": ["vegetarian", "vegan", "pareve"],
     "eyal-shani-green-beans": ["vegetarian", "vegan", "pareve", "low-carb"],
     "honey-paprika-turkey-pastrami": ["meat"],
@@ -18390,6 +18391,49 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   };
   INTERACTIVE_RECIPES.push(NEW_YORK_STYLE_CHEESECAKE);
   RECIPES.push(NEW_YORK_STYLE_CHEESECAKE);
+
+  var OMER_MILLER_VODKA_PASTA = {
+    "id": "omer-miller-vodka-pasta",
+    "category": "sides",
+    "title": "פסטה וודקה של עומר מילר",
+    "ingredients": [
+      {
+        "label": "מצרכים",
+        "items": [
+          "שום",
+          "שמן זית",
+          "עגבניות שרי",
+          "שאטה גרוס",
+          "פלפל אדום חריף",
+          "עלי מרווה",
+          "שוט של וודקה",
+          "מלח",
+          "פלפל",
+          "שמנת מתוקה",
+          "פסטה (במקור: פנה קצר)"
+        ]
+      }
+    ],
+    "steps": [
+      "מטגנים שום בשמן זית.",
+      "מוסיפים עגבניות שרי חצויות.",
+      "מכסים ומבשלים על אש גבוהה שבע דקות.",
+      "מסירים מכסה, מועכים את העגבניות ומבשלים עוד עשר דקות.",
+      "מעבירים הכל לבלנדר וטוחנים לקרם חלק.",
+      "במחבת מאדים שום, מוסיפים קוביות עגבנייה, שאטה גרוס, פרוסות דקיקות של פלפל אדום חריף, עלי מרווה ושוט של וודקה, ומאדים לחלוטין.",
+      "מוסיפים קרם עגבניות שרי, מלח ופלפל, ומוסיפים שמנת מתוקה.",
+      "מבשלים כמה דקות.",
+      "מוסיפים פסטה (במקור זה היה עם פנה קצר)."
+    ],
+    "sourceText": "עומר מילר והסטורי שלו",
+    "dishPhoto": true,
+    "photo": "./assets/vodka-pasta-omer-ai-2027-01-02.webp",
+    "alt": "איור להמחשה: פנה ברוטב וודקה שמנתי של עגבניות עם פלפל חריף ועלי מרווה",
+    "credit": "תמונה להמחשה שנוצרה ב-AI",
+    "note": "פרטים שלא נמסרו במקור ולא הושלמו: לא צוינו כמויות לאף מצרך מלבד שוט הוודקה, ולא צוין מספר מנות או משקל פסטה. הזמנים שצוינו במקור נשמרו: שבע דקות על אש גבוהה עם מכסה, עשר דקות נוספות בלי מכסה, ו״עוד כמה דקות״ אחרי הוספת השמנת."
+  };
+  INTERACTIVE_RECIPES.push(OMER_MILLER_VODKA_PASTA);
+  RECIPES.push(OMER_MILLER_VODKA_PASTA);
 
   var LISTED_RECIPES = RECIPES
     .filter((r) => !UNLISTED_RECIPE_IDS.has(r.id))
