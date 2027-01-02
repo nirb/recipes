@@ -14425,7 +14425,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     { id: "chicken", path: "/c/stews/chicken", parent: STEWS_HUB, name: "\u05E2\u05D5\u05E3", image: "./assets/cat-chicken-ai-2027-01-02.webp" },
     { id: "beef", path: "/c/stews/beef", parent: STEWS_HUB, name: "\u05D1\u05E7\u05E8", image: "./assets/cat-beef-ai-2027-01-02.webp" },
     { id: "fish", path: "/c/stews/fish", parent: STEWS_HUB, name: "\u05D3\u05D2\u05D9\u05DD", image: "./assets/cat-fish-ai-2027-01-02.webp" },
-    { id: "veg", path: "/c/stews/veg", parent: STEWS_HUB, name: "\u05E6\u05DE\u05D7\u05D5\u05E0\u05D9", image: "./assets/cat-veg-ai-2027-01-02.webp" },
+    { id: "veg", path: "/c/stews/veg", parent: STEWS_HUB, name: "\u05E6\u05DE\u05D7\u05D5\u05E0\u05D9", image: "./assets/cat-veg-supplied.webp" },
     { id: "soups", name: "\u05DE\u05E8\u05E7\u05D9\u05DD", image: "./assets/cat-soups.jpg" },
     { id: "salads", path: "/c/salads/salads", parent: SALADS_HUB, name: "\u05E1\u05DC\u05D8\u05D9\u05DD", image: "./assets/cat-salads.jpg" },
     { id: "dressings", path: "/c/salads/dressings", parent: SALADS_HUB, name: "רטבים", image: dressing_category_default },
