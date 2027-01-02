@@ -14420,11 +14420,12 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   // src/App.tsx
   var import_jsx_runtime28 = __toESM(require_jsx_runtime());
   var SALADS_HUB = { id: "salads-hub", path: "/c/salads", name: "סלטים ורטבים", image: "./assets/cat-salads.jpg", children: ["salads", "dressings"] };
+  var STEWS_HUB = { id: "stews-hub", path: "/c/stews", name: "\u05EA\u05D1\u05E9\u05D9\u05DC\u05D9\u05DD", image: "./assets/cat-stews.jpg", children: ["chicken", "beef", "fish", "veg"] };
   var CATEGORIES = [
-    { id: "chicken", name: "\u05E2\u05D5\u05E3", image: "./assets/cat-chicken-ai-2027-01-02.webp" },
-    { id: "beef", name: "\u05D1\u05E7\u05E8", image: "./assets/cat-beef-ai-2027-01-02.webp" },
-    { id: "fish", name: "\u05D3\u05D2\u05D9\u05DD", image: "./assets/cat-fish-ai-2027-01-02.webp" },
-    { id: "veg", name: "\u05E6\u05DE\u05D7\u05D5\u05E0\u05D9", image: "./assets/cat-veg-ai-2027-01-02.webp" },
+    { id: "chicken", path: "/c/stews/chicken", parent: STEWS_HUB, name: "\u05E2\u05D5\u05E3", image: "./assets/cat-chicken-ai-2027-01-02.webp" },
+    { id: "beef", path: "/c/stews/beef", parent: STEWS_HUB, name: "\u05D1\u05E7\u05E8", image: "./assets/cat-beef-ai-2027-01-02.webp" },
+    { id: "fish", path: "/c/stews/fish", parent: STEWS_HUB, name: "\u05D3\u05D2\u05D9\u05DD", image: "./assets/cat-fish-ai-2027-01-02.webp" },
+    { id: "veg", path: "/c/stews/veg", parent: STEWS_HUB, name: "\u05E6\u05DE\u05D7\u05D5\u05E0\u05D9", image: "./assets/cat-veg-ai-2027-01-02.webp" },
     { id: "soups", name: "\u05DE\u05E8\u05E7\u05D9\u05DD", image: "./assets/cat-soups.jpg" },
     { id: "salads", path: "/c/salads/salads", parent: SALADS_HUB, name: "\u05E1\u05DC\u05D8\u05D9\u05DD", image: "./assets/cat-salads.jpg" },
     { id: "dressings", path: "/c/salads/dressings", parent: SALADS_HUB, name: "רטבים", image: dressing_category_default },
@@ -14433,7 +14434,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     { id: "sides", name: "\u05EA\u05D5\u05E1\u05E4\u05D5\u05EA", image: "./assets/cat-sides.jpg" }
   ];
   var SALAD_SUBCATEGORIES = CATEGORIES.filter((c) => c.parent === SALADS_HUB);
-  var HOME_CATEGORIES = CATEGORIES.filter((c) => c.id !== "dressings").map((c) => c.parent || c);
+  var STEW_SUBCATEGORIES = CATEGORIES.filter((c) => c.parent === STEWS_HUB);
+  var HOME_CATEGORIES = CATEGORIES.filter((c) => c.id !== "dressings").map((c) => c.parent || c).filter((c, i, all) => all.indexOf(c) === i);
   function categoryPath(category) {
     return CATEGORIES.find((c) => c.id === category)?.path || `/c/${category}`;
   }
@@ -18532,7 +18534,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   }
   function CategoryTiles({ categories, label, subcategories = false }) {
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("nav", { className: subcategories ? "rcp-grid rcp-subcategory-grid" : "rcp-grid", "aria-label": label, children: categories.map((c) => {
-      const n = LISTED_RECIPES.filter((r) => c.children ? c.children.includes(r.category) : recipeInCategory(r, c.id)).length;
+      const n = LISTED_RECIPES.filter((r) => c.children ? c.children.some((child) => recipeInCategory(r, child)) : recipeInCategory(r, c.id)).length;
       return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Link, { to: c.path || categoryPath(c.id), className: c.children ? "rcp-tile rcp-tile--group" : "rcp-tile", children: [
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "rcp-tile-media", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("img", { className: "rcp-tile-img", src: c.image, alt: "", loading: "eager", decoding: "async" }) }),
         /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "rcp-tile-meta", children: [
@@ -18572,6 +18574,13 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(CategoryBack, {}),
       /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Fo, { title: SALADS_HUB.name }),
       /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(CategoryTiles, { categories: SALAD_SUBCATEGORIES, label: SALADS_HUB.name, subcategories: true }),
+    ] });
+  }
+  function StewsHub() {
+    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(cu, { className: "rcp-category rcp-cat-stews rcp-category-hub", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(CategoryBack, {}),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Fo, { title: STEWS_HUB.name }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(CategoryTiles, { categories: STEW_SUBCATEGORIES, label: STEWS_HUB.name, subcategories: true }),
     ] });
   }
   function Category({ id: id2 }) {
@@ -18884,6 +18893,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Routes, { children: [
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: "/", element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Home, {}) }),
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: SALADS_HUB.path, element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(SaladsHub, {}) }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: STEWS_HUB.path, element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(StewsHub, {}) }),
         CATEGORIES.map((c) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: categoryPath(c.id), element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Category, { id: c.id }, c.id) }, c.id)),
         LEGACY_RECIPES.map((r) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: `/r/${r.id}`, element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(RecipePage, { id: r.id }) }, r.id)),
         INTERACTIVE_RECIPES.map((r) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: `/r/${r.id}`, element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(BookRecipePage, { recipe: r, categoryName: CATEGORIES.find((c) => c.id === r.category).name }, r.id) }, r.id))

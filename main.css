@@ -6470,6 +6470,7 @@ body:has(.rcp-category) {
   min-height: 100dvh;
 }
 
+body:has(.rcp-cat-stews),
 body:has(.rcp-cat-chicken),
 body:has(.rcp-cat-beef),
 body:has(.rcp-cat-fish),
