@@ -13178,38 +13178,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "note": "\u05DC\u05E4\u05D9 \u05D4\u05EA\u05D9\u05E7\u05D5\u05DF \u05E9\u05DC \u05E2\u05D9\u05E0\u05D1, \u05DE\u05E9\u05EA\u05DE\u05E9\u05D9\u05DD \u05D1\u05BE4 \u05D1\u05D9\u05E6\u05D9\u05DD \u05D5\u05DC\u05D0 \u05D1\u05BE3.",
       "fact": "\u05EA\u05D1\u05E0\u05D9\u05EA \u05D1\u05E7\u05D5\u05D8\u05E8 24 \u05E1\u05F4\u05DE"
     },
-    {
-      "id": "poppy-walnut-passover-cake",
-      "category": "desserts",
-      "title": "\u05E2\u05D5\u05D2\u05EA \u05E4\u05E8\u05D2 \u05D5\u05D0\u05D2\u05D5\u05D6\u05D9 \u05DE\u05DC\u05DA \u05DC\u05E4\u05E1\u05D7",
-      "ingredients": [
-        {
-          "label": "\u05DC\u05DE\u05EA\u05DB\u05D5\u05DF",
-          "items": [
-            "6 \u05D1\u05D9\u05E6\u05D9\u05DD L",
-            "\u05E7\u05D5\u05E8\u05D8 \u05DE\u05DC\u05D7",
-            "300 \u05D2\u05E8\u05DD \u05E1\u05D5\u05DB\u05E8 (1\xBD \u05DB\u05D5\u05E1\u05D5\u05EA)",
-            "200 \u05D2\u05E8\u05DD \u05E4\u05E8\u05D2 \u05D8\u05D7\u05D5\u05DF \u05D8\u05E8\u05D9",
-            "200 \u05D2\u05E8\u05DD \u05D0\u05D2\u05D5\u05D6\u05D9 \u05DE\u05DC\u05DA \u05D8\u05D7\u05D5\u05E0\u05D9\u05DD \u05D2\u05E1",
-            "2 \u05DB\u05E4\u05D5\u05EA \u05E9\u05DE\u05DF",
-            "\u05D0\u05D5\u05E4\u05E6\u05D9\u05D5\u05E0\u05DC\u05D9: \u05DB\u05E3 \u05D1\u05E8\u05E0\u05D3\u05D9 \u05D5\u05D0\u05D1\u05E7\u05EA \u05E1\u05D5\u05DB\u05E8"
-          ]
-        }
-      ],
-      "steps": [
-        "\u05DE\u05E7\u05E6\u05D9\u05E4\u05D9\u05DD \u05D1\u05D9\u05E6\u05D9\u05DD \u05D5\u05DE\u05DC\u05D7, \u05DE\u05D5\u05E1\u05D9\u05E4\u05D9\u05DD \u05E1\u05D5\u05DB\u05E8 \u05D1\u05D4\u05D3\u05E8\u05D2\u05D4 \u05D5\u05DE\u05E7\u05E6\u05D9\u05E4\u05D9\u05DD \u05E2\u05D5\u05D3 10 \u05D3\u05E7\u05D5\u05EA \u05E2\u05D3 \u05DC\u05E7\u05E6\u05E3 \u05D1\u05D4\u05D9\u05E8 \u05D5\u05EA\u05E4\u05D5\u05D7 \u05DE\u05D0\u05D5\u05D3.",
-        "\u05DE\u05D7\u05DE\u05DE\u05D9\u05DD \u05EA\u05E0\u05D5\u05E8 \u05DC\u05BE180 \u05DE\u05E2\u05DC\u05D5\u05EA \u05D8\u05D5\u05E8\u05D1\u05D5 \u05D5\u05DE\u05E8\u05E4\u05D3\u05D9\u05DD \u05D0\u05EA \u05D4\u05EA\u05D1\u05E0\u05D9\u05EA \u05D1\u05E0\u05D9\u05D9\u05E8 \u05D0\u05E4\u05D9\u05D9\u05D4. \u05DE\u05E7\u05E4\u05DC\u05D9\u05DD \u05E4\u05E0\u05D9\u05DE\u05D4 \u05D0\u05EA \u05D4\u05E4\u05E8\u05D2 \u05D5\u05D4\u05D0\u05D2\u05D5\u05D6\u05D9\u05DD \u05D1\u05DB\u05DE\u05D4 \u05E1\u05D1\u05D1\u05D9\u05DD.",
-        "\u05DE\u05E2\u05E8\u05D1\u05D1\u05D9\u05DD 2 \u05DB\u05E4\u05D5\u05EA \u05D1\u05DC\u05D9\u05DC\u05D4 \u05E2\u05DD \u05D4\u05E9\u05DE\u05DF \u05D1\u05E7\u05E2\u05E8\u05D4 \u05E0\u05E4\u05E8\u05D3\u05EA, \u05DE\u05D7\u05D6\u05D9\u05E8\u05D9\u05DD \u05DC\u05D1\u05DC\u05D9\u05DC\u05D4 \u05D5\u05DE\u05E7\u05E4\u05DC\u05D9\u05DD. \u05D0\u05E4\u05E9\u05E8 \u05DC\u05E7\u05E4\u05DC \u05E4\u05E0\u05D9\u05DE\u05D4 \u05D2\u05DD \u05D1\u05E8\u05E0\u05D3\u05D9.",
-        "\u05D0\u05D5\u05E4\u05D9\u05DD 30 \u05E2\u05D3 40 \u05D3\u05E7\u05D5\u05EA, \u05E2\u05D3 \u05E9\u05E7\u05D9\u05E1\u05DD \u05D9\u05D5\u05E6\u05D0 \u05E0\u05E7\u05D9 \u05D0\u05D5 \u05E2\u05DD \u05DE\u05E2\u05D8 \u05E4\u05D9\u05E8\u05D5\u05E8\u05D9\u05DD. \u05DE\u05DB\u05D1\u05D9\u05DD \u05D5\u05E4\u05D5\u05EA\u05D7\u05D9\u05DD \u05DE\u05E2\u05D8 \u05D0\u05EA \u05D4\u05D3\u05DC\u05EA. \u05DB\u05E9\u05D4\u05EA\u05E0\u05D5\u05E8 \u05DE\u05EA\u05E7\u05E8\u05E8 \u05DE\u05D5\u05E6\u05D9\u05D0\u05D9\u05DD \u05D5\u05DE\u05E6\u05E0\u05E0\u05D9\u05DD \u05DC\u05D8\u05DE\u05E4\u05E8\u05D8\u05D5\u05E8\u05EA \u05D4\u05D7\u05D3\u05E8. \u05D0\u05E4\u05E9\u05E8 \u05DC\u05E4\u05D3\u05E8 \u05D1\u05D0\u05D1\u05E7\u05EA \u05E1\u05D5\u05DB\u05E8."
-      ],
-      "sourceText": "\u05DE\u05E7\u05D5\u05E8: \u05DC\u05D9\u05D0\u05D5\u05E8 \u05DE\u05E9\u05D9\u05D7 \xB7 \u05DC\u05D0\u05E9\u05D4 / ynet",
-      "bookTitle": "\u05E1\u05E4\u05E8 \u05D4\u05E2\u05D5\u05D2\u05D5\u05EA \u05E9\u05DC \u05E2\u05D9\u05E0\u05D1",
-      "dishPhoto": true,
-      "photo": "./assets/poppy-walnut-passover-cake.jpg",
-      "alt": "\u05D0\u05D9\u05D5\u05E8 \u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D9\u05EA \u05E7\u05D9\u05E0\u05D5\u05D7\u05D9\u05DD",
-      "credit": "\u05D0\u05D9\u05D5\u05E8 \u05E7\u05D8\u05D2\u05D5\u05E8\u05D9\u05D4",
-      "fact": "\u05EA\u05D1\u05E0\u05D9\u05EA \u05E7\u05E4\u05D9\u05E6\u05D9\u05EA \u05D1\u05E7\u05D5\u05D8\u05E8 20 \u05E2\u05D3 24 \u05E1\u05F4\u05DE"
-    },
+    
     {
       "id": "apricot-yogurt-cake",
       "category": "desserts",
@@ -16441,40 +16410,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "alt": "איור להמחשה: סלט תפוחי אדמה (אוליבייה)",
       "note": "אפשר להכין בלי העוף."
     },
-    {
-      "id": "rottem-keto-cabbage-salad",
-      "category": "salads",
-      "title": "סלט כרוב קטוגני",
-      "ingredients": [
-        {
-          "label": "לסלט",
-          "items": [
-            "חצי כרוב קטן",
-            "קולורבי גדול",
-            "בצל סגול",
-            "אבוקדו גדול"
-          ]
-        },
-        {
-          "label": "לתיבול",
-          "items": [
-            "שמן זית",
-            "מיץ לימון",
-            "מלח",
-            "פלפל"
-          ]
-        }
-      ],
-      "steps": [
-        "חותכים את הכרוב, הקולורבי, הבצל והאבוקדו לקוביות.",
-        "מתבלים בשמן זית, לימון, מלח ופלפל."
-      ],
-      "sourceText": "רותם ליברזון באינסטגרם",
-      "sourceUrl": "https://www.instagram.com/p/DgH9NmgiKWG/",
-      "photo": "./assets/rottem-keto-cabbage-salad.jpg",
-      "credit": "תמונה להמחשה",
-      "alt": "תמונה להמחשה: סלט כרוב קטוגני"
-    },
+    
     {
       "id": "rottem-spicy-eggplant-salad",
       "category": "salads",
@@ -17649,8 +17585,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "red-lentil-nachos",
     "upside-down-pear-goat-cheese-pastry",
     "crispy-baked-tofu-crunch",
-    "poppy-walnut-passover-cake",
-    "rottem-keto-cabbage-salad"
   ]);
   Object.assign(EINAV_BOOK_RECIPES.find((recipe) => recipe.id === "thai-curry-chicken-thighs"), {
     photo: "./assets/thai-curry-chicken-thighs-ai-2026-12-26.webp",
@@ -17684,7 +17618,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "red-cabbage-mayo-silan",
     "rottem-beet-cucumber-salad",
     "rottem-cucumber-sumac-mint",
-    "rottem-keto-cabbage-salad",
     "rottem-leek-sesame-salad",
     "rottem-mexican-corn-salad",
     "rottem-olivier-potato-salad",
@@ -17732,7 +17665,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "krembo-cake",
     "passover-chocolate-cake",
     "plum-lime-polenta-cake",
-    "poppy-walnut-passover-cake",
     "tahini-maple-pecan-cookies",
     "white-sangria-apples-cinnamon",
     "white-sangria-soda-fruit",
@@ -17784,7 +17716,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "rottem-oven-matbucha": ["vegetarian", "vegan", "pareve", "low-carb"],
     "rottem-white-cabbage-salad": ["vegetarian", "vegan", "pareve"],
     "rottem-olivier-potato-salad": ["meat"],
-    "rottem-keto-cabbage-salad": ["vegetarian", "vegan", "pareve", "low-carb"],
     "rottem-spicy-eggplant-salad": ["vegetarian", "vegan", "pareve", "low-carb"],
     "rottem-raw-broccoli-salad": ["vegetarian", "pareve", "low-carb"],
     "elad-levi-jahjah-salad": ["vegetarian", "dairy"],
@@ -17925,7 +17856,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "passover-chocolate-cake": ["vegetarian", "pareve"],
     "retro-chocolate-roulade": ["vegetarian", "dairy"],
     "orange-coconut-cake": ["vegetarian", "pareve"],
-    "poppy-walnut-passover-cake": ["vegetarian", "pareve"],
     "apricot-yogurt-cake": ["vegetarian", "dairy"],
     "vanilla-layer-cake-base": ["vegetarian", "dairy"],
     "coffee-cocoa-coconut-marble-cake": ["vegetarian", "dairy"],
