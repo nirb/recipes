@@ -17722,6 +17722,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "potato-gratin",
     "quick-lemon-pickles",
     "roasted-cauliflower-caesar",
+    "roasted-potatoes-feta-parmesan",
     "rottem-antipasti-preserved-lemon",
     "rottem-green-beans-parmesan",
     // desserts
@@ -17787,6 +17788,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "rottem-raw-broccoli-salad": ["vegetarian", "pareve", "low-carb"],
     "elad-levi-jahjah-salad": ["vegetarian", "dairy"],
     // sides
+    "roasted-potatoes-feta-parmesan": ["vegetarian", "dairy"],
     "omer-miller-vodka-pasta": ["vegetarian", "dairy"],
     "rice-surprises": ["vegetarian", "vegan", "pareve"],
     "eyal-shani-green-beans": ["vegetarian", "vegan", "pareve", "low-carb"],
@@ -18434,6 +18436,52 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   };
   INTERACTIVE_RECIPES.push(OMER_MILLER_VODKA_PASTA);
   RECIPES.push(OMER_MILLER_VODKA_PASTA);
+
+  var ROASTED_POTATOES_FETA_PARMESAN = {
+    "id": "roasted-potatoes-feta-parmesan",
+    "category": "sides",
+    "title": "תפוחי אדמה צלויים עם פטה ופרמזן",
+    "fact": "תפוחי אדמה חתוכים גס שנצלים בתנור על גוש פטה עם שום, שמן זית, לימון ועשבי תיבול, ומערבבים לקרמי עם פרמזן ובצל ירוק.",
+    "ingredients": [
+      {
+        "label": "מצרכים",
+        "items": [
+          "גוש פטה",
+          "תפוחי אדמה צהובים, חתוכים גס",
+          "כמה שיני שום טריות",
+          "שמן זית, בנדיבות",
+          "מעט מיץ לימון",
+          "מלח",
+          "פלפל שחור",
+          "אורגנו יבש",
+          "אבקת שום",
+          "טימין יבש",
+          "פתיתי צ׳ילי אדום",
+          "רוזמרין טרי",
+          "פרמזן מגורר, מעל בסוף",
+          "בצל ירוק קצוץ, מעל בסוף"
+        ]
+      }
+    ],
+    "steps": [
+      "מניחים גוש פטה בתחתית התבנית.",
+      "מוסיפים מעל תפוחי אדמה חתוכים גס ושיני שום טריות.",
+      "מזלפים בנדיבות שמן זית ומעט מיץ לימון.",
+      "מתבלים במלח, פלפל שחור, אורגנו יבש, אבקת שום, טימין יבש, פתיתי צ׳ילי אדום ורוזמרין טרי.",
+      "אופים ב־190 מעלות (375°F) בין 45 דקות לשעה, עד שתפוחי האדמה מוכנים לגמרי.",
+      "מוציאים את ענפי הרוזמרין, ומערבבים את תפוחי האדמה עם הפטה שנמסה עד שמתקבל מרקם קרמי.",
+      "מגררים פרמזן טרי מעל ומפזרים בצל ירוק קצוץ."
+    ],
+    "sourceText": "מקור: The Shaba Kitchen (פייסבוק)",
+    "sourceUrl": "https://www.facebook.com/TheShabaKitchen/videos/1444474133024831/",
+    "dishPhoto": true,
+    "photo": "./assets/potato-feta-ai-2027-01-02.webp",
+    "alt": "איור להמחשה: תפוחי אדמה צלויים עם פטה מגוררת ופרמזן בתבנית",
+    "credit": "תמונה להמחשה שנוצרה ב-AI",
+    "note": "פרטים שלא נמסרו במקור ולא הושלמו: לא צוינו כמויות לאף מצרך (משקל תפוחי האדמה, כמות הפטה, שמן הזית, מיץ הלימון והתבלינים), ולא צוינו גודל תבנית או מספר מנות. המקור הוא וידאו שמכין גם סטייק; כאן הובא רק חלק תפוחי האדמה. הטמפרטורה והזמנים שצוינו במקור נשמרו: 190 מעלות (375°F) ו־45 דקות עד שעה."
+  };
+  INTERACTIVE_RECIPES.push(ROASTED_POTATOES_FETA_PARMESAN);
+  RECIPES.push(ROASTED_POTATOES_FETA_PARMESAN);
 
   var LISTED_RECIPES = RECIPES
     .filter((r) => !UNLISTED_RECIPE_IDS.has(r.id))
