@@ -12964,7 +12964,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     {
       "id": "notebook-coriander-soy-dressing",
       "category": "dressings",
-      "title": "\u05E8\u05D5\u05D8\u05D1 \u05DB\u05D5\u05E1\u05D1\u05E8\u05D4 \u05D5\u05E1\u05D5\u05D9\u05D4 \u05DE\u05D4\u05DE\u05D7\u05D1\u05E8\u05EA",
+      "title": "\u05E8\u05D5\u05D8\u05D1 \u05E9\u05DC \u05D4\u05D2\u05D9\u05E8\u05E3",
       "ingredients": [
         {
           "label": "\u05DC\u05E8\u05D5\u05D8\u05D1",
