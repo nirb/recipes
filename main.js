@@ -17462,13 +17462,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "sourceUrl": "https://www.instagram.com/reel/C5_abtzIF-m/",
     "note": "\u05d1\u05de\u05e7\u05d5\u05e8 \u05d4\u05e2\u05d5\u05d2\u05d4 \u05de\u05d5\u05e6\u05d2\u05ea \u05db\u05db\u05e9\u05e8\u05d4 \u05dc\u05e4\u05e1\u05d7 \u05d5\u05dc\u05dc\u05d0 \u05d2\u05dc\u05d5\u05d8\u05df. \u05d4\u05de\u05ea\u05db\u05d5\u05df \u05de\u05e9\u05ea\u05de\u05e9 \u05d1\u05e7\u05de\u05d7 \u05db\u05e8\u05d2\u05d9\u05dc, \u05dc\u05d0 \u05d1\u05e7\u05de\u05d7 \u05d7\u05d9\u05d8\u05d4 \u05e8\u05d2\u05d9\u05dc. \u05dc\u05de\u05d9 \u05e9\u05d6\u05e7\u05d5\u05e7 \u05dc\u05db\u05da, \u05d9\u05e9 \u05dc\u05d1\u05d3\u05d5\u05e7 \u05d0\u05ea \u05e1\u05d9\u05de\u05d5\u05df \u05d4\u05db\u05e9\u05e8\u05d5\u05ea \u05dc\u05e4\u05e1\u05d7 \u05d5\u05d4\u05d9\u05e2\u05d3\u05e8 \u05d4\u05d2\u05dc\u05d5\u05d8\u05df \u05e2\u05dc \u05d4\u05d0\u05e8\u05d9\u05d6\u05d5\u05ea \u05e9\u05dc \u05d4\u05de\u05d5\u05e6\u05e8\u05d9\u05dd \u05e9\u05d1\u05d4\u05dd \u05de\u05e9\u05ea\u05de\u05e9\u05d9\u05dd.",
     "dishPhoto": true,
-    "photo": "./assets/passover-chocolate-cake.jpg",
-    "alt": "\u05e6\u05d9\u05dc\u05d5\u05dd \u05dc\u05d4\u05de\u05d7\u05e9\u05d4: \u05e2\u05d5\u05d2\u05ea \u05e9\u05d5\u05e7\u05d5\u05dc\u05d3 \u05dc\u05e4\u05e1\u05d7",
-    "credit": "\u05e6\u05d9\u05dc\u05d5\u05dd \u05dc\u05d4\u05de\u05d7\u05e9\u05d4 \u00b7 Horacio Cambeiro",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Homemade_vanilla_sponge_cake_with_dark_chocolate_frosting_and_shredded_coconut.jpg",
-    "creditTitle": "Homemade vanilla sponge cake with dark chocolate frosting and shredded coconut.jpg",
-    "licenseText": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    "photo": "./assets/passover-chocolate-cake-ai-2027-01-02.webp",
+    "alt": "\u05D0\u05D9\u05D5\u05E8 \u05DC\u05D4\u05DE\u05D7\u05E9\u05D4: \u05E2\u05D5\u05D2\u05EA \u05E9\u05D5\u05E7\u05D5\u05DC\u05D3 \u05DC\u05E4\u05E1\u05D7",
+    "credit": "\u05EA\u05DE\u05D5\u05E0\u05D4 \u05DC\u05D4\u05DE\u05D7\u05E9\u05D4 \u05E9\u05E0\u05D5\u05E6\u05E8\u05D4 \u05D1-AI"
   };
   INTERACTIVE_RECIPES.push(PASSOVER_CHOCOLATE_CAKE);
   RECIPES.push(PASSOVER_CHOCOLATE_CAKE);
