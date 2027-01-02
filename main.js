@@ -17394,13 +17394,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "extraSourceUrl": "https://www.instagram.com/reel/C5TbQ5XIht3/",
     "note": "\u05d8\u05d9\u05e4\u05d9\u05dd \u05de\u05d4\u05de\u05e7\u05d5\u05e8: \u05d4\u05e1\u05d9\u05e8\u05d5\u05e4 \u05e9\u05e0\u05e9\u05d0\u05e8 \u05de\u05d4\u05ea\u05d5\u05ea\u05d9\u05dd \u2014 \u05dc\u05de\u05d6\u05d5\u05d2 \u05e2\u05dc \u05d4\u05de\u05d0\u05e4\u05d9\u05dd \u05d4\u05d0\u05e4\u05d5\u05d9\u05d9\u05dd \u05dc\u05e4\u05e0\u05d9 \u05d4\u05d4\u05d2\u05e9\u05d4. \u05dc\u05d0 \u05dc\u05d5\u05d5\u05ea\u05e8 \u05e2\u05dc \u05d4\u05ea\u05e4\u05d7\u05d4 \u05e9\u05de\u05db\u05e4\u05d9\u05dc\u05d4 \u05d0\u05ea \u05d4\u05e0\u05e4\u05d7. \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d4\u05d7\u05dc\u05d9\u05e3 \u05d0\u05ea \u05d4\u05ea\u05d5\u05ea\u05d9\u05dd \u05d1\u05d0\u05d5\u05db\u05de\u05e0\u05d9\u05d5\u05ea \u05d0\u05d5 \u05d1\u05e4\u05d9\u05e8\u05d5\u05ea \u05e7\u05d9\u05e5.",
     "dishPhoto": true,
-    "photo": "./assets/yeast-pastry-strawberry-cheese-cream.jpg",
-    "alt": "\u05e6\u05d9\u05dc\u05d5\u05dd \u05dc\u05d4\u05de\u05d7\u05e9\u05d4: \u05de\u05d0\u05e4\u05d4 \u05e9\u05de\u05e8\u05d9\u05dd \u05e2\u05dd \u05e7\u05e8\u05dd \u05d2\u05d1\u05d9\u05e0\u05d4 \u05d5\u05ea\u05d5\u05ea\u05d9\u05dd",
-    "credit": "\u05e6\u05d9\u05dc\u05d5\u05dd \u05dc\u05d4\u05de\u05d7\u05e9\u05d4 \u00b7 Willis Lam",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:B_patisserie_Sugar_Brioche_Tart_with_Strawberry_(31502973376).jpg",
-    "creditTitle": "B patisserie Sugar Brioche Tart with Strawberry (31502973376).jpg",
-    "licenseText": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    "photo": "./assets/yeast-pastry-strawberry-ai-2027-01-02.webp",
+    "alt": "איור להמחשה: מאפה שמרים עם קרם פטיסייר ותותים",
+    "credit": "תמונה להמחשה שנוצרה ב-AI"
   };
   INTERACTIVE_RECIPES.push(YEAST_PASTRY_STRAWBERRY_CHEESE_CREAM);
   RECIPES.push(YEAST_PASTRY_STRAWBERRY_CHEESE_CREAM);
