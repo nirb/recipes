@@ -17006,9 +17006,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "note": "בסרטון לא צוינו כמויות התבלינים לרוטב או כמות האורז. בסרטון העוף מסיים להתבשל ברוטב; בגרסה זו מבשלים אותו עד הסוף כבר בשלב הצריבה.",
     "sourceText": "מקור: הסרטון של Aussie Fitness (עיבוד בעברית)",
     "sourceTextOnly": true,
-    "photo": "./assets/aussie-fitness-butter-chicken.jpg",
-    "credit": "צילום מסך מהסרטון: Aussie Fitness (@aussiefitness)",
-    "alt": "באטר צ׳יקן ברוטב עגבניות עם זילוף שמנת, מתוך הסרטון של Aussie Fitness"
+    "photo": "./assets/aussie-fitness-butter-chicken-ai-2027-01-02.webp",
+    "credit": "תמונה להמחשה שנוצרה ב-AI",
+    "alt": "איור להמחשה: באטר צ׳יקן ברוטב עגבניות עם זילוף שמנת"
   };
   INTERACTIVE_RECIPES.push(AUSSIE_FITNESS_BUTTER_CHICKEN);
   RECIPES.push(AUSSIE_FITNESS_BUTTER_CHICKEN);
