@@ -15926,7 +15926,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   EMBEDDED_RECIPES.push({
     "id": "butter-nut-crescent-cookies",
     "category": "desserts",
-    "title": "עוגיות חמאה ואגוזים לשבירת הצום",
+    "title": "\u05E2\u05D5\u05D2\u05D9\u05D5\u05EA \u05D7\u05DE\u05D0\u05D4 \u05D5\u05D0\u05D2\u05D5\u05D6\u05D9\u05DD",
     "fact": "עוגיות חמאה עם אגוזים טחונים בצורת סהרונים, מצופות בסוכר וניל או אבקת סוכר. כ־25 עוגיות.",
     "ingredients": [
       {
